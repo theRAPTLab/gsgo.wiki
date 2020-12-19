@@ -14,7 +14,7 @@ Updated 2020-12/18
     Name: gemstep-2020-ubuntu-s-1vcpu-1gb-nyc3-01
 
 To SSH in:    
-    ssh -i ~/.ssh/<yourkey> root@64.225.25.168
+    `ssh -i ~/.ssh/<yourkey> root@64.225.25.168`
 
 # Install Repo
     git clone https://gitlab.com/stepsys/gem-step/gsgo.git
@@ -22,8 +22,8 @@ To SSH in:
     git checkout dev
 
 # Install NVM / Node
-    https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04
-    (Follow the NVM instructions)
+[DO Instructions setting up Node](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04)
+(Follow the NVM instructions)
 
     sudo apt-get update
     curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash
@@ -36,7 +36,8 @@ To SSH in:
     nvm install v12.14.1
         
 # Open Ports
-    https://www.digitalocean.com/community/questions/how-to-open-port-in-nodejs-ubuntu-server-for-ssl
+[DO Instructions for opening a port in node](https://www.digitalocean.com/community/questions/how-to-open-port-in-nodejs-ubuntu-server-for-ssl)
+
     ufw enable
     ufw allow from 50.78.100.230 to any port 22
     ufw allow 80
