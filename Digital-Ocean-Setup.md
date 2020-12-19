@@ -1,0 +1,51 @@
+Rough instructions for setting up a Digital Ocean Server to run GEM-STEP.
+
+Updated 2020-12/18
+
+# Create a project
+
+# Create a Droplet
+
+    Ubuntu 20.04 x64
+    Starter: Standard
+    $5/mo
+    Data Center Region: NYC3
+    Use an ssh key
+    Name: gemstep-2020-ubuntu-s-1vcpu-1gb-nyc3-01
+
+To SSH in:    
+    ssh -i ~/.ssh/<yourkey> root@64.225.25.168
+
+# Install Repo
+    git clone https://gitlab.com/stepsys/gem-step/gsgo.git
+    cd gsgo
+    git checkout dev
+
+# Install NVM / Node
+    https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04
+    (Follow the NVM instructions)
+
+    sudo apt-get update
+    curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash
+    
+    Log out and back in to set environment vars, or
+        export NVM_DIR="$HOME/.nvm"
+        [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+        [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+    nvm install v12.14.1
+        
+# Open Ports
+    https://www.digitalocean.com/community/questions/how-to-open-port-in-nodejs-ubuntu-server-for-ssl
+    ufw enable
+    ufw allow from 50.78.100.230 to any port 22
+    ufw allow 80
+    ufw allow 2525/tcp
+    ufw allow 2929/tcp
+    ufw allow 2930/tcp
+    ufw allow 3030/tcp
+    
+# Init and Start
+    npm ci
+    npm run bootstrap
+    npm start
