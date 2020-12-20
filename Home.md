@@ -1,3 +1,3 @@
 # CONTENTS
 
-* Setting up a [Digital Ocean Server](do-setup).
+* Setting up a [Digital Ocean Setup](Digital-Ocean-Setup).
