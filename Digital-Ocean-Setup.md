@@ -46,7 +46,50 @@ To SSH in:
     ufw allow 2930/tcp
     ufw allow 3030/tcp
     
+Use `ufw status` to check your settings.
+
 # Init and Start
     npm ci
     npm run bootstrap
     npm start
+
+
+# Set up a start script
+
+Create a script `do-start.sh`:
+
+    #!/bin/bash
+    
+    echo "Starting GEM-STEP..."
+    npm run gem
+
+Make it executable
+
+    chmod u+x do-script.sh
+
+Start it up with pm2 and set it load on reboot
+
+    npm install pm2@latest -g
+    pm2 start do-start.sh
+    pm2 startup systemd
+    pm2 save
+
+Helpful commands:
+
+    pm2 status -- Lists status of programs
+    pm2 reload do-start.sh
+    pm2 reload all
+    
+Make sure it's running
+
+    reboot
+    systemctl status pm2-root
+
+
+# Updates
+
+The `do-start.sh` script only runs `npm run gem`.  So if you update the code, make sure you do all necessary cleaning/installing, e.g.
+
+    npm ci
+    npm run bootstrap
+    pm2 reload all
