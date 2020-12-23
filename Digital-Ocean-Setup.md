@@ -1,5 +1,7 @@
 Rough instructions for setting up a Digital Ocean Server to run GEM-STEP.
 
+**IMPORTANT: GEM-STEP was designed to work on a Local Area Network.  While it's possible to run the server across a Wide Area Network ala Digital Ocean, performance and security can be problematic.**
+
 Updated 2020-12/18
 
 # Create a project
