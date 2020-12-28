@@ -1,27 +1,13 @@
 # PAGES
 
 * [Installation](/Developer-Manual/Installation)
-* [Reporting Bugs]((/Developer-Manual/Bugs)
+* [Reporting Bugs](/Developer-Manual/Bugs)
 
 
 # RESOURCES
 
 * Setting up a [Digital Ocean Server](Digital-Ocean-Setup).
 
-
-## Installation
-
-### First Time Installation
-
-If you have not installed the development tools required to run the project, you'll have to do this once. Follow the guide in [`docs/20-tooling/20-dev-install.md`](docs/20-tooling/20-dev-install.md). 
-
-Currently we support MacOS Mojave or later, with plans to test on Linux.
-
-### Running the System
-
-After you've installed the development environment, follow the guide in [`docs/20-tooling/20-dev-running.md`](docs/20-tooling/20-dev-running.md).
-
-This guide covers running, updating, and switching different development branches.
 
 ## Reporting Bugs
 
