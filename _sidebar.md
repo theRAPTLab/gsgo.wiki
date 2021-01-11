@@ -1,3 +1,3 @@
-* [DEVELOPER MANUAL](Developer-Manual/TOC)
-* [USER MANUAL](User-Manual/TOC)
+* [DEVELOPER MANUAL](Developer-Manual/Developer-Manual-Index)
+* [USER MANUAL](User-Manual/User-Manual-Index)
 
