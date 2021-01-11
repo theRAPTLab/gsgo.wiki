@@ -1,2 +1,2 @@
 
-* [Working with GemScript](Working-With-GemScript)
+* [Working with GemScript](Script-Reference/Working-With-GemScript)
