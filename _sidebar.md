@@ -7,5 +7,5 @@ Click on the MAIN TITLES to jump to the subject index, or click one of the SHORT
 * [Readme first](Developer-Manual/Readme)
 * [Reporting bugs](Developer-Manual/Reporting-Bugs)
 
-#### [SCRIPTING MANUAL](Script-Manual/Script-Manual-Index) 
-* [Getting Started](Working-With-GemScript)
+#### [SCRIPT REFERENCE](Script-Reference/Script-Reference-Index) 
+* [Getting Started](Script-Reference/Working-With-GemScript)
