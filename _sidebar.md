@@ -1,8 +1,6 @@
-#### SUBJECT INDEX
+**[DEVELOPERS](Developer-Manual/Developer-Manual-Index)**
+* [Readme first](Developer-Manual/Readme)
+* [Reporting bugs](Developer-Manual/Reporting-Bugs)
 
-[DEVELOPER MANUAL](Developer-Manual/Developer-Manual-Index)
-* [readme first](Developer-Manual/Readme)
-* [reporting bugs](Developer-Manual/Reporting-Bugs)
-
-[USER MANUAL](User-Manual/User-Manual-Index)
+**[USERS](User-Manual/User-Manual-Index)**
 
