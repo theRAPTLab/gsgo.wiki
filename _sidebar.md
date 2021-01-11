@@ -6,6 +6,7 @@ Click on the MAIN TITLES to jump to the subject index, or click one of the SHORT
 #### [DEVELOPER MANUAL](Developer/Developer-Manual-Index)
 
 * [Readme first](Developer/Readme)
+* [Installation](Developer/Installation)
 * [Reporting bugs](Developer/Reporting-Bugs)
 
 #### [SCRIPT REFERENCE](Script/Script-Reference-Index) 
