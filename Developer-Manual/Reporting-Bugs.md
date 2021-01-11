@@ -1,5 +1,3 @@
-## Reporting Bugs
-
 Report bugs either by:
 
 1. Creating a new Issue in GitLab, or
