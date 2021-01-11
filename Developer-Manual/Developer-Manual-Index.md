@@ -1,6 +1,6 @@
 # PAGES
-* [ReadMe](/Developer-Manual/1.-ReadMe) -- READ THIS FIRST!!
-* [Installation](/Developer-Manual/2.-Installation)
+* [ReadMe](/Developer-Manual/Readme) -- READ THIS FIRST!!
+* [Installation](/Developer-Manual/Installation)
 * [Reporting Bugs](/Developer-Manual/Reporting-Bugs)
 
 # RESOURCES
