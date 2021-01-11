@@ -4,4 +4,4 @@
 
 **[USERS](User-Manual/User-Manual-Index)**
 
-**[SCRIPTING](Script-Manual/Script-Manual-Index)
+**[SCRIPTING](Script-Manual/Script-Manual-Index)**
