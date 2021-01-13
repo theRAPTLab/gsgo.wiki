@@ -1,2 +1,2 @@
 * Starting the App
-* Reporting Bugs
+* [Reporting Bugs](Developer/Reporting-Bugs)
