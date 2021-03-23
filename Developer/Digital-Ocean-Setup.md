@@ -50,6 +50,11 @@ To SSH in:
     
 Use `ufw status` to check your settings.
 
+# Expand the number of required iNotify wachers
+_ (see https://github.com/guard/listen/blob/master/README.md for an explanation)_
+    sudo sh -c "echo fs.inotify.max_user_watches=524288 >> /etc/sysctl.conf"
+    sudo sysctl -p
+
 # Init and Start
     npm ci
     npm run bootstrap
