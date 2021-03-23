@@ -51,7 +51,7 @@ To SSH in:
 Use `ufw status` to check your settings.
 
 # Expand the number of required iNotify wachers
-[Explanation here](https://github.com/guard/listen/blob/master/README.md)
+[Explanation here](https://github.com/guard/listen/blob/master/README.md#increasing-the-amount-of-inotify-watchers)
     
     sudo sh -c "echo fs.inotify.max_user_watches=524288 >> /etc/sysctl.conf"
     sudo sysctl -p
