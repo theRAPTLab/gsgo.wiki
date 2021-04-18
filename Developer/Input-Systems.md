@@ -89,3 +89,20 @@ The example above uses the `getController(controlName)` API method to return a `
 Note: the `getInputs()` function has no parameters, as it is made to return the specific named control "markers" when you called `API.getController('markers')` This guarantees that all the control data objects will be an array of the same format. 
 
 As a device may implement more than one named control, you will have to fetch a `getInputs()` function for each name.
+
+---
+
+### OTHER NOTES
+
+The input system manages the collection of devices by itself so you don't have to. You shouldn't have to worry about asynchronous read/write operations or collating data from multiple sources. 
+
+The Control Data Object format is designed to mirror our other major module data types. These data types share the same `id` value, so it is easy to cross look-up associated entities in `DATACORE`. For example, if you know the `id` of an agent, you can also look-up its corresponding sprite and display object if they are defined locally.  
+
+* instance definitions
+* agents
+* display objects
+* sprites
+
+These datatypes are also compatible with `DifferenceCache` and `SyncMap` which use the unique `id` string values in to automatically manage changes in data sets.
+
+The input system is a subset of the larger  **Device Identity** and **Device I/O** specifications. The common data structure is defined in `class-udevice.js`. Also see the [Input System DR01](https://whimsical.com/input-system-dr01-Y2xuF7r1N1kxNJ2MyfzqZY) diagram to see how all the data structures fit together.
