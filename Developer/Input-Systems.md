@@ -55,7 +55,7 @@ These code examples are pulled from `Tracker.jsx` during `componentDidMount`
 Instead of subscribing to devices by name or address, URSYS uses a "device specification" object that will return the list of all matching devices. Each device spec defines filter functions to help you get what you need:
 
 * `selectify = (device)=>true/false` - if this device is part of what you want, return true. The device parameter is a `UDevice` that contains numerous properties that you can inspect. 
-* `quantify = deviceList=>filteredDeviceList` - all passing devices from `selectify` can be counted or processed by this method. This is where you would check for minimum quantities
+* `quantify = deviceList=>filteredDeviceList` - all passing devices from `selectify` can be counted or processed by this method. This is where you would check for minimum required devices, limit their number, or perform additional filtering.
 * `notify = (event) => { }` - when a change in conditions as defined by the `selectify` and `quantity` filters, your callback will be notified
 
 ```js
