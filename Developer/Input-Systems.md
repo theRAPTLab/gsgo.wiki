@@ -74,7 +74,7 @@ Note: you can subscribe to more than one device at a time in a single Device Spe
 
 ### 4. Reading Inputs from a Device Subscription
 
-You use the `API` device to fetch functions that help you read/write/control the devices you have subscribed to via the Device Spec. The API has several methods, but the main one you need is `getController(controlName)`. You use this method to specify which named control (e.g. "markers") you want.
+You use the `API` device to fetch functions that help you read/write/control the devices you have subscribed to via the Device Spec. The API has several methods, but the main one you need is `getController(controlName)`. You use this method to specify which named control (e.g. "markers") you want to read.
 ```js
 // Tracker.jsx componentDidMount
 const { getInputs } = API.getController('markers');
@@ -84,7 +84,7 @@ const ReadInputs = () => {
 }
 setInterval(ReadInputs, 100);
 ```
-The example above uses the `getController(controlName)` API method to return a `getInputs()` function. Whenever you call this function, it will return a single array of ALL control data objects from the devices specified by your Device Spec. Each `id` in the cdObjs, though, is rewritten to be predictably unique (it uses the URNET AddressNumber).
+The example above uses the `getController(controlName)` API method to return a `getInputs()` function. Whenever you call this function, it will return a single array of ALL control data objects from the devices specified by your Device Spec. Each `id` in the cdObjs, though, is rewritten to be predictably unique (it prepends the URNET AddressNumber to each id).
 
 Note: the `getInputs()` function has no parameters, as it is made to return the specific named control "markers" when you called `API.getController('markers')` This guarantees that all the control data objects will be an array of the same format. 
 
