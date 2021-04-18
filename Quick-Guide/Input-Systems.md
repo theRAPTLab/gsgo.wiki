@@ -4,7 +4,7 @@ _version dr01 Apr16-2021_
 This reference diagram will be useful as you work through the code examples below:
 * [Input System DR01](https://whimsical.com/input-system-dr01-Y2xuF7r1N1kxNJ2MyfzqZY)
 
-## Creating Devices
+## 1. Creating Devices
 
 These examples are taken from `mod-charcontrol-ui.js`, which is the module that supports `CharControl.jsx`.
 
@@ -29,7 +29,7 @@ Note that you can declare multiple devices in the same application.
 
 We save `DEVICE_UDID` and `MARKER_FRAMER` for use later. The `udid` is an "ursys device id" that is assigned by the system, and can be used to look-up devices. 
 
-### Emitting Data from a Device
+### 2. Emitting Data from a Device
 
 Devices can emit "control data", which is a named array consisting of "control data objects" with an `id` property. Other than the `id` requirement, these data objects can contain any JSON-compatible data you want.
 
@@ -46,7 +46,7 @@ We created `MARKER_FRAMER` in the first block of code declaring the device. The 
 
 These code examples are pulled from `Tracker.jsx` during `componentDidMount`
 
-### Subscribing to a Device Specification
+### 3. Subscribing to a Device Specification
 
 Instead of subscribing to devices by name or address, URSYS uses a "device specification" object that will return the list of all matching devices. Each device spec defines filter functions to help you get what you need:
 
@@ -68,7 +68,7 @@ This example filters for any devices with the device class 'CharControl', and pa
 
 Note: you can subscribe to more than one device at a time in a single Device Spec. You can also subscribe to the same device multiple times using multiple Device Specs. Since each Device may implement different controls, this is useful for aggregating different pools of devices.
 
-### Reading Inputs from a Device Subscription
+### 4. Reading Inputs from a Device Subscription
 
 You use the `API` device to fetch functions that help you read/write/control the devices you have subscribed to via the Device Spec. The API has several methods, but the main one you need is `getController(controlName)`. You use this method to specify which named control (e.g. "markers") you want.
 ```js
