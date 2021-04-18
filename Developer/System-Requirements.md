@@ -15,5 +15,3 @@ System Requirements
 * centralized asset storage
 * centralized logging, session management, and session data storage
 * script language implementing core GEMscript ideas of `when` conditions with good runtime performance
-
-
