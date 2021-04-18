@@ -4,6 +4,8 @@ _version dr01 Apr16-2021_
 This reference diagram will be useful as you work through the code examples below:
 * [Input System DR01](https://whimsical.com/input-system-dr01-Y2xuF7r1N1kxNJ2MyfzqZY)
 
+Note that **notify** is not yet implemented in the first draft, but will be coming shortly.
+
 ## 1. Creating Devices
 
 These examples are taken from `mod-charcontrol-ui.js`, which is the module that supports `CharControl.jsx`.
@@ -58,8 +60,8 @@ Instead of subscribing to devices by name or address, URSYS uses a "device speci
 // Tracker.jsx componentDidMount
 const spec = {};
 spec.selectify = (device) => device.meta.uclass === 'CharControl';
-spec.quantify = deviceList => deviceList;
-spec.notify = changes => {
+spec.quantify = (deviceList) => deviceList;
+spec.notify = (changes) => {
   const { valid, updated, added, removed } = changes;
 };
 API = UR.SubscribeDeviceSpec(spec);
