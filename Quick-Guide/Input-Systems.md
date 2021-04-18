@@ -89,4 +89,3 @@ The example above uses the `getController(controlName)` API method to return a `
 Note: the `getInputs()` function has no parameters, as it is made to return the specific named control "markers" when you called `API.getController('markers')` This guarantees that all the control data objects will be an array of the same format. 
 
 As a device may implement more than one named control, you will have to fetch a `getInputs()` function for each name.
----
