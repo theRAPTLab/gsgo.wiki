@@ -21,7 +21,7 @@ Here is a minimal code example that registers a device of type 'CharControl' on 
 async function Initialize(reactRoot) {
   const device = UR.NewDevice('CharControl');
   // change other device parameters here
-  const { udid, status, error } = await UR.RegisterDevice(dev)
+  const { udid, status, error } = await UR.RegisterDevice(device)
   // status is set if success, error if not
   DEVICE_UDID = udid;
   MARKER_FRAMER = device.getControlFramer('markers');
