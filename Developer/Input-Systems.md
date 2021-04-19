@@ -30,7 +30,7 @@ async function Initialize(reactRoot) {
 ```
 When using `NewDevice()`, you pass a "device class name". There is a built-in template named `CharControl` that's defined in `class-udevice` in `DEVICE_CLASS_TEMPLATES`, which defines what inputs and outputs are supported by this device. In the case of device class "CharControl", this defines "inputs" named "markers" which is an array of `{ id, x, y }` "control data objects". "Control Data" is the general term for any i/o related data that is sent/received by the device.
 
-We save `DEVICE_UDID` and `MARKER_FRAMER` for use later. The `udid` is an "unique device id" that is assigned by the system, and is used to lookup devices in the device directory.
+We save `DEVICE_UDID` and `MARKER_FRAMER` for use later. The `udid` is an "unique device id" that is assigned by the system, and is used to lookup devices in the device directory. `MARKER_FRAMER` is a function that accepts an array of object and wraps them in a `controlFrame` that is distributed across the network; we use it in section 4 below.
 
 ## 2. Emitting Data from a Device
 
