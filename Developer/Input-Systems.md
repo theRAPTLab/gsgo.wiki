@@ -8,11 +8,11 @@ Note that **notify** is not yet implemented in the first draft, but will be comi
 ~~~
 # Quick Guide to Input Systems
 
-The input system has the notion of **device sources** and **device subscribers** that are declared by any webapp that is on the URSYS network. 
+The input system has the notion of **device sources** and **device subscribers** that are declared by any webapp that is on the URSYS network. All webapps maintain a copy of the network wide **device directory**. 
 
 A device is a kind of interface, and webapps can host more than one device easily. Likewise, subscribers can hold multiple subscription to groups of devices if neccessary.
 
-Irregardless of being a source of a subscriber, devices communicate by sending **control data objects**. These are simply objects that have an `id` field and other properties. 
+Irregardless of being a source of a subscriber, devices communicate by sending **control data objects**. These are simply objects that have an `id` field and other properties, and conceptually the sending mechanism is similar to PTrack "tracks". 
 
 ## 1. Creating Devices
 
@@ -33,11 +33,13 @@ When using `NewDevice()`, you pass a "device class name". There is a built-in te
 
 Note that you can declare multiple devices in the same application.
 
-We save `DEVICE_UDID` and `MARKER_FRAMER` for use later. The `udid` is an "ursys device id" that is assigned by the system, and can be used to look-up devices. 
+We save `DEVICE_UDID` and `MARKER_FRAMER` for use later. The `udid` is an "unique device id" that is assigned by the system, and is used to lookup devices in the device directory.
 
 ## 2. Emitting Data from a Device
 
-Devices can emit "control data", which is a named array consisting of "control data objects" with an `id` property. Other than the `id` requirement, these data objects can contain any JSON-compatible data you want.
+Devices emit "control data", which is a named array consisting of "control data objects" with an `id` property. Other than the `id` requirement, these data objects can contain any JSON-compatible data you want. 
+
+The control data is contained in a **control frame**, an object with a `udid` property to identify itself and a number of **controls** that are array properties. The arrays are of control data objects.
 
 For our CharControl example, we are generating `id`, `x`, and `y` from the circle elements on the GUI. We package this into an array of control data objects to send. Here's minimal code that emits the cData objects.
 ``` js
