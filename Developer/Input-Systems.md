@@ -14,6 +14,8 @@ A device is a kind of **interface**, and webapps can host more than one. Likewis
 
 Irregardless of being a source of a subscriber, devices communicate by sending **control data objects**. These are simply objects that have an `id` field and other properties, and conceptually the sending mechanism is similar to PTrack "tracks". 
 
+This [Input System Diagram](https://whimsical.com/input-system-dr01-Y2xuF7r1N1kxNJ2MyfzqZY) may be helpful to use as a reference for the following 4 sections of this document.
+
 ## 1. Creating Devices
 
 You can create one or more device interfaces with two lines. 
