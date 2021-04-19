@@ -10,11 +10,13 @@ Note that **notify** is not yet implemented in the first draft, but will be comi
 
 The input system has the notion of **device sources** and **device subscribers** that are declared by any webapp that is on the URSYS network. All webapps maintain a copy of the network wide **device directory**. 
 
-A device is a kind of interface, and webapps can host more than one device easily. Likewise, subscribers can hold multiple subscription to groups of devices if neccessary.
+A device is a kind of **interface**, and webapps can host more than one. Likewise, subscribers can hold multiple subscription to groups of devices if necessary.
 
 Irregardless of being a source of a subscriber, devices communicate by sending **control data objects**. These are simply objects that have an `id` field and other properties, and conceptually the sending mechanism is similar to PTrack "tracks". 
 
 ## 1. Creating Devices
+
+You can create one or more device interfaces with two lines. 
 
 Here is a minimal code example that registers a device of type 'CharControl' on the network.
 ```js
@@ -28,7 +30,9 @@ async function Initialize(reactRoot) {
   MARKER_FRAMER = device.getControlFramer('markers');
 }
 ```
-When using `NewDevice()`, you pass a "device class name". There is a built-in template named `CharControl` that's defined in `class-udevice` in `DEVICE_CLASS_TEMPLATES`, which defines what inputs and outputs are supported by this device. In the case of device class "CharControl", this defines "inputs" named "markers" which is an array of `{ id, x, y }` "control data objects". "Control Data" is the general term for any i/o related data that is sent/received by the device.
+There is a built-in template named `CharControl` that's defined in `class-udevice` in `DEVICE_CLASS_TEMPLATES`, which defines what **inputs** and **outputs** are supported by this type of device. In the case of device class "CharControl", this defines "inputs" named "markers" which is an array of `{ id, x, y }` "control data objects". "Control Data" is the general term for any i/o related data that is sent/received by the device.
+
+See Appendix A for how to create custom device interfaces.
 
 We save `DEVICE_UDID` and `MARKER_FRAMER` for use later. The `udid` is an "unique device id" that is assigned by the system, and is used to lookup devices in the device directory. `MARKER_FRAMER` is a function that accepts an array of object and wraps them in a `controlFrame` that is distributed across the network; we use it in section 4 below.
 
@@ -83,6 +87,66 @@ The example above uses the `getController(controlName)` API method to return a `
 Note: the `getInputs()` function has no parameters, as it is made to return the specific named control "markers" when you called `API.getController('markers')` This guarantees that all the control data objects will be an array of the same format. 
 
 As a device may implement more than one named control, you will have to fetch a `getInputs()` function for each name.
+
+# Appendix A: Creating a Custom Interface
+
+If you are not using one of the templated control types (e.g. `CharControl`), setting up Device is a little different. You need to define the **inputs** and **outputs** data structures, so clients can inspect this information through the network-wide device directory.
+
+The contents of these arrays are **ControlDefs** (cDefs), which are object that declare the names of controls and the structure of their **Control Data Objects** (cDataObj for single object, cData for an array of objects). For example, here is the declaration for the `CharControl` device class.
+
+```
+// in class-udevice
+const TEMPLATES = {
+    CharControl: {
+        inputs: { 'markers': { x: 'axis', y: 'axis' } },
+        outputs: { 'setGroup': { groups: 'array' } }
+    }
+}
+```
+The important part is the `inputs` and `outputs` declaration. This syntax means: "define a control named "markers", which will contain an array of objects with "x" and "y" properties encoded as 'axis' data types.
+
+Here's the code to create this structure without using the `CharControl` template, while also adding a second control named "sliders".
+``` js
+// get a new UDevice instance
+async () => {
+    const device = UR.NewDevice('MyCharControl');
+    device.addInputDef('markers',{ x:'axis', y:'axis' });
+    device.addInputDef('sliders',{ name:'string', value:'float' }); 
+    const { udid, status, error } = await UR.RegisterDevice(device)
+}
+```
+Currently the system checks for a valid **encoding type** (e.g. the 'axis', 'float'), but does not enforce them. 
+
+We currently have these types defined for anticipated future use, but they are more descriptions of the expected type of data at this time.
+``` js
+// basic types 
+'int',     // an integer
+'float',   // a floating-point value
+'string',  // an arbitrary string
+'uint',    // positive integers only
+'ufloat',  // positive floats only
+'byte',    // 8-bit byte (hex)
+'word',    // 16-bit word (hex)
+'dword',   // 32-bit word (hex)
+'qword',   // 64-bit word (hex)
+{},        // "shape" of an object type
+[],        // array of "shape" of object type
+
+// special types
+'axis',    // a floating-point value between -1 and 1     
+'vec2',    // a 2D vector [x y]                           
+'vec3',    // a 3D vector [x y z]                         
+'matrix3', // a 3D matrix (array of 9 floats)          
+'matrix4', // a 4D matrix (array of 16 floats)         
+'bistate', // a 0/1 continuous boolean signal          
+'edge+',   // a momentary transition from 0 to 1 (bool)  
+'edge-',   // a momentary transition from 1 to 0 (bool)  
+'enum',    // one of a particular set of symbols (string)
+'bits',    // an array of bits (hex)
+'bits2',   // a 2D array of bits [hex-row, ...]
+'fix2',    // fixed-point 2 decimal places (string)
+'fix3',    // fixed-point 3 decimal places (string)
+```
 
 ---
 
