@@ -117,7 +117,7 @@ async () => {
 ```
 Currently the system checks for a valid **encoding type** (e.g. the 'axis', 'float'), but does not enforce them. 
 
-We currently have these types defined for anticipated future use, but they are more descriptions of the expected type of data at this time.
+We currently have these types defined for anticipated future use, but they are more descriptions of the expected type of data at this time. A goal of the encoding types is to ensure they can be represented by the shortest possible data representation; in the future we may add binary protocols for greater network efficiency as it becomes necessary.
 ``` js
 // basic types 
 'int',     // an integer
@@ -130,7 +130,7 @@ We currently have these types defined for anticipated future use, but they are m
 'dword',   // 32-bit word (hex)
 'qword',   // 64-bit word (hex)
 {},        // "shape" of an object type
-[],        // array of "shape" of object type
+[],        // array of encoding type or "shape" of object type
 
 // special types
 'axis',    // a floating-point value between -1 and 1     
