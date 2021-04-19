@@ -30,15 +30,11 @@ async function Initialize(reactRoot) {
 ```
 When using `NewDevice()`, you pass a "device class name". There is a built-in template named `CharControl` that's defined in `class-udevice` in `DEVICE_CLASS_TEMPLATES`, which defines what inputs and outputs are supported by this device. In the case of device class "CharControl", this defines "inputs" named "markers" which is an array of `{ id, x, y }` "control data objects". "Control Data" is the general term for any i/o related data that is sent/received by the device.
 
-Note that you can declare multiple devices in the same application.
-
 We save `DEVICE_UDID` and `MARKER_FRAMER` for use later. The `udid` is an "unique device id" that is assigned by the system, and is used to lookup devices in the device directory.
 
 ## 2. Emitting Data from a Device
 
 Devices emit "control data", which is a named array consisting of "control data objects" with an `id` property. Other than the `id` requirement, these data objects can contain any JSON-compatible data you want. 
-
-The control data is contained in a **control frame**, an object with a `udid` property to identify itself and a number of **controls** that are array properties. The arrays are of control data objects.
 
 For our CharControl example, we are generating `id`, `x`, and `y` from the circle elements on the GUI. We package this into an array of control data objects to send. Here's minimal code that emits the cData objects.
 ``` js
