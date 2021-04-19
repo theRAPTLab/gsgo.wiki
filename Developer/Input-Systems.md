@@ -150,7 +150,7 @@ We currently have these types defined for anticipated future use, but they are m
 
 ---
 
-### OTHER NOTES
+# Appendix B: Miscellaneous Notes
 
 The input system manages the collection of devices by itself so you don't have to. You shouldn't have to worry about asynchronous read/write operations or collating data from multiple sources. 
 
