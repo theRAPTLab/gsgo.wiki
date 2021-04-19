@@ -72,6 +72,7 @@ You use the `API` device to fetch functions that help you read/write/control the
 // Tracker.jsx componentDidMount
 const { getInputs } = API.getController('markers');
 
+// periodically read inputs from our controller
 const ReadInputs = () => {
   const cobjs = getInputs();
 }
