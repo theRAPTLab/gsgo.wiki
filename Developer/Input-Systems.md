@@ -58,9 +58,7 @@ Instead of subscribing to devices by name or address, URSYS uses a "device speci
 const spec = {};
 spec.selectify = (device) => device.meta.uclass === 'CharControl';
 spec.quantify = (deviceList) => deviceList;
-spec.notify = (changes) => {
-  const { valid, updated, added, removed } = changes;
-};
+spec.notify = (changes) => console.log('notify is not supported yet');
 API = UR.SubscribeDeviceSpec(spec);
 ```
 This example filters for any devices with the device class 'CharControl', and passes the deviceList as-is. The `SubscribeDeviceSpec()` call returns a "device API" which we save in a global variable `API` for later use.
