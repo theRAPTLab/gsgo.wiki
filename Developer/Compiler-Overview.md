@@ -11,7 +11,7 @@ graph LR
 classDef OutNode color:red,stroke-width:2px,stroke:#ff0000
 classDef Block fill:#fff0d0
 subgraph ALL[OUTLINE]
-  T[text] -.-> CB([CompileBlueprint]) -.-> SL[script lines]
+  T[text] -.-> CB([LineParser]) -.-> SL[script lines]
   SL -.-> ST([ScriptLine Tokenizer]) -.-> SU[script units]
   SU -.-> SC([ScriptUnit Compiler]) -.-> SMC[SMC functions]
   class CB OutNode
