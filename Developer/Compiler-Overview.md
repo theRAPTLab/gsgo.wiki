@@ -222,7 +222,7 @@ class GAgent {
     });
     return state.stack;
   }
-	.
+  .
   .
 }
 ```
@@ -325,5 +325,4 @@ instance.forEach as specObj
       AGENT_DICT is a Map of Map
       store agent instance id by blueprint name
   
-   
 ```
