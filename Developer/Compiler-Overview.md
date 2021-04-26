@@ -269,32 +269,32 @@ Pseudocode follows:
 ```
 // CONVERTING TEXT TO BLUEPRINT
 scriptUnits = ScriptifyText( text )
-	lines = text.split('\n');
-	scriptUnits = scriptifier.tokenize(lines)
-	return scriptUnits
+  lines = text.split('\n');
+  scriptUnits = scriptifier.tokenize(lines)
+  return scriptUnits
 bundle = CompileBlueprint( scriptUnits )
   bundle = new ProgramBundle();
   check scriptUnits[0] is 'blueprint' pragma
   scriptUnits.forEach as unit
-  	check unit[0] is pragma and process
-  	check unit[0] is not duplicate 'blueprint' pragma
+    check unit[0] is pragma and process
+    check unit[0] is not duplicate 'blueprint' pragma
     objcode = r_CompileUnit(unit)
       unit = r_ExpandArgs(unit)
-      	unit.forEach as item
-       	  if item.expr, return ParseExpression(expr)
-       	  if item.objref, return as-is for proc at runtime
-       	  if item.program, return GetProgram(program) 
-       	  if item.block:
-       	    blockScript = scriptifier.tokenize(block)
-       	    blockObjcode = r_CompileBlock(blockScript)
-       	      blockObjcode = []
-       	      blockScript.forEach as blockUnit
-       	      	skip directives and comments
-       	      	blcode = r_CompileUnit(blockUnit) -- recursive call
-       	      	blockObjcode.push(blcode);
-       	        return blockObjcode      	      	
-       	    return blockObjcode
-       	  if anything else, return arg as-is
+        unit.forEach as item
+          if item.expr, return ParseExpression(expr)
+          if item.objref, return as-is for proc at runtime
+          if item.program, return GetProgram(program) 
+          if item.block:
+            blockScript = scriptifier.tokenize(block)
+            blockObjcode = r_CompileBlock(blockScript)
+              blockObjcode = []
+              blockScript.forEach as blockUnit
+                skip directives and comments
+                blcode = r_CompileUnit(blockUnit) -- recursive call
+                blockObjcode.push(blcode);
+                return blockObjcode      	      	
+            return blockObjcode
+          if anything else, return arg as-is
       keyword = unit[0]
       unitCompiler = GetKeyword(keyword)
       return unitCompiler(compile(unit))
@@ -304,17 +304,17 @@ bundle = CompileBlueprint( scriptUnits )
  
  // ADDING AN INSTANCE DEFINITION
  instanceDef =  DefineInstance( specObj ) 
-	 { blueprint:string, init:TSMCProgram, name:string } from spec
-	 INSTANCES if a Map of Array<specObj>
-	 store instance defs by blueprint name
-	 specObj.id = INSTANCE_COUNTER++
-	 INSTANCES.get(blueprint).push(specObj);
+   { blueprint:string, init:TSMCProgram, name:string } from spec
+   INSTANCES if a Map of Array<specObj>
+   store instance defs by blueprint name
+   specObj.id = INSTANCE_COUNTER++
+   INSTANCES.get(blueprint).push(specObj);
 
 // CREATING AGENTS FROM ALL INSTANCE DEFINITIONS
 instances = GetAllInstances()
 instance.forEach as specObj
-	MakeAgent(spec)
- 		{ blueprint:string, name:string } from specObj  -- this is instance name
+  MakeAgent(spec)
+     { blueprint:string, name:string } from specObj  -- this is instance name
     bundle = GetBlueprint(blueprint)
     agent = new GAgent(name)
     agent.setBlueprint(bundle)
@@ -322,8 +322,8 @@ instance.forEach as specObj
       agent.exec(bundle.define);
       agent.exec(bundle.init);
     return SaveAgent(agent)
-    	AGENT_DICT is a Map of Map
-		  store agent instance id by blueprint name
-	
- 	
+      AGENT_DICT is a Map of Map
+      store agent instance id by blueprint name
+  
+   
 ```
