@@ -11,6 +11,7 @@ linode plan:   Nanode 1GB $5/mo 1GB 1CPU 25GB Shared
 ssh key:       add an existing public key
 extras:        check PRIVATE IP
 ```
+![Linode_Control_Panel](uploads/39089bc96d6fcd6421fd6cf6e6da2928/Linode_Control_Panel.png)
 
 ## Install Repo
 ```
