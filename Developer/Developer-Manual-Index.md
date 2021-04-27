@@ -15,3 +15,4 @@
 #### TECHNICAL RESOURCES
 
 * Setting up a [Digital Ocean Server](Developer/Digital-Ocean-Setup)
+* Setting up a [Linode Server](Developer/Linode-Setup)
