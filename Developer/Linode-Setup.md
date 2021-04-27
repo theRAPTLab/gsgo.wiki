@@ -1,1 +1,1 @@
-Trying a different service: [Linode](https://www.linode.com/docs/guides/getting-started/), which has been around for a while.
+Trying a different service: [Linode](https://www.linode.com/docs/guides/getting-started/), which has been around for a while. The cost is comparable to Digital Ocean.
