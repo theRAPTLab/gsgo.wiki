@@ -1,8 +1,14 @@
 ## Collection of Memory and Display Issues
 
-Compiling them under one entry because they may share interrelated causes
+Compiling them under one entry because they may have interrelated causes!
 
-* [Devices out of SYnc](#102)
+### Networking
+* [Devices out of Sync](#102)
+
+### Graphics
 * [Agent Loses Texture](#103)
-* [Out of Memory on Digital Ocean](#111)
 * [WebGL Context Lost](#112)
+
+### Memory
+* [Out of Memory on Digital Ocean](#111)
+
