@@ -337,9 +337,3 @@ The `GFeature` base class in `lib/class-gfeature` contains utility class methods
 In the simplest case, you can use `GFeature` to add any code in Javascript that does something interesting by reading/modifying existing `GAgent` properties and reacting to them. However, you do also need to know *WHEN* and *HOW* to run your code during the correct Simulation Phase otherwise you will destabilize the simulator.
 
 *we'll develop this section further as we get deep into adding new capabilities to GEMSTEP in 2021*
-
-
-
-
-
-
