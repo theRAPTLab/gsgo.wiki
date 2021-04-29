@@ -86,6 +86,4 @@ In summary:
 The Compiler and Runtime Engine use different function to do argument expansion:
 
 * TRANSPILER does expansion from tokens into blocks, expression, and objref as it processes all the lines of the ScriptText. This conversion is handled automatically by the engine.
-* EXPR-EVALUATOR does argument expansion via the utilty method `EvalUnitArgs()` and `EvalArg()` , which must be called explicitly from the keyword's `compile()` function if expects to handle extended types. 
-
-
+* EXPR-EVALUATOR does argument expansion via the utilty method `EvalUnitArgs()` and `EvalArg()` , which must be called explicitly from the keyword's `compile()` function if expects to handle extended types.
