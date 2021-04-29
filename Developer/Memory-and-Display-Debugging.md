@@ -12,3 +12,23 @@ Compiling them under one entry because they may have interrelated causes!
 ### Memory
 * [Out of Memory on Digital Ocean](#111)
 
+```
+RAW DUMP OF THOUGHTS FROM 4/29
+
+Texture loss may be due to:
+* running out of GPU resources/memory
+* * Chromebooks probably have less GPU than our laptops
+* memory leak in use of GPU resources
+* failure to deallocate all elements that use GPU resources
+
+WebGL Context Loss
+* This sounds like a disappearing texture buffer as a result of a PIXIJS call.
+* Instrument the calls to PIXIJS to see if they get any errors
+* Check the Chrome Performance monitoring tab to see GPU uses
+
+Devices out of Sync
+* Check the Chrome Performance monitoring to see if frames are colliding
+* Backpressure on sockets not being processed fast enough on client
+
+Out of Memory on Server
+```
