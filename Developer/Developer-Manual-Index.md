@@ -11,6 +11,8 @@
 * `TBD` [Display Systems](Developer/Display-Systems) 
 * `NEW` [Input Systems](Developer/Input-Systems)
 
+#### DEBUGGING NOTES
+* [Debugging Memory, Display Issues](Developer/Memory-and-Display-Debugging)
 
 #### TECHNICAL RESOURCES
 
