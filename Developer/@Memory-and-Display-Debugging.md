@@ -36,3 +36,10 @@ Out of Memory on Server
 
 ## Attempted Fixes
 * Reduce inspector update frequency to once per second should reduce traffic 30x.  f4279f8a2774e9cc8072c0bcc54fb2f3bb55da70
+
+--- 
+# Reference
+
+* [Backpressure Explained](https://medium.com/@jayphelps/backpressure-explained-the-flow-of-data-through-software-2350b3e77ce7) - for a refresher
+* [Implementing Streams handling backpressure](https://medium.com/swlh/using-streams-efficiently-in-nodejs-3ef0d9df7a0e) - Has some source code to investigate, though it doesn't quite handle our situation
+* [Terminal Kit](https://github.com/cronvel/terminal-kit) - This is an ncurses-free implementation of color + row/column addressable terminal which will be useful in instrumenting our sockets to observe backpressure in real time
