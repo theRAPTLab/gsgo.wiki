@@ -12,7 +12,7 @@
 * [Input Systems](Developer/Input-Systems)
 
 #### DEBUGGING NOTES
-* [Debugging Memory, Display Issues](Developer/Memory-and-Display-Debugging)
+* [Debugging Memory, Display Issues](Developer/@Memory-and-Display-Debugging)
 
 #### TECHNICAL RESOURCES
 
