@@ -32,3 +32,7 @@ Devices out of Sync
 
 Out of Memory on Server
 ```
+
+
+## Attempted Fixes
+* Reduce inspector update frequency to once per second should reduce traffic 30x.  f4279f8a2774e9cc8072c0bcc54fb2f3bb55da70
