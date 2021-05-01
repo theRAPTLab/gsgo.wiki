@@ -96,19 +96,16 @@ end
 class PAR Block
 ```
 
-### Phase 2.1: ArgNode Conversion
+### Phase 2.1: Token Conversion
 
-The ScriptUnit array is converted from an array of Tokens to an array of Arg. This converted ScriptUnit is the input to the SMC Function generator.
-
-A typical ArgNode looks like `{ property: value }` and must be converted into a Javascript object that can be used at runtime. 
-
+The ScriptUnit array is converted from an array of `Token` to an array of `Arg`. An arg is an "expanded" version of a ScriptUnit where types that can be represented as Javascript types (literals and identifiers) are taken out of their Token wrapper. The converted Tokens are the input to the SMC Function generator.
 
 ```mermaid
 graph LR
 classDef OutNode color:red,stroke-width:2px,stroke:#ff0000
 classDef Block fill:#fff0d0
-subgraph CEXP[Phase 2.1. ArgNode Conversion]
-  C2[keyword, argNode1, ...] --> C4([Process Args])
+subgraph CEXP[Phase 2.1. Token Conversion]
+  C2[keyword, token, ...] --> C4([Process Args])
   C4 -.-> C41[primitive] -.- |pass as-is|C5A[javascript literal] -.-> C5
   C4 -.-> |special|C42[expression string] -.- |convert|C5B[AST for expr-evaluator] -.-> C5
   C4 -.-> |special|C43[code block] -.- |recursive compile|C5C[array of SMC Functions] -.-> C5
@@ -298,7 +295,7 @@ bundle = CompileBlueprint( scriptUnits )
       keyword = unit[0]
       unitCompiler = GetKeyword(keyword)
       return unitCompiler(compile(unit))
-    AddToBundle(bundle,objcode)
+    AddToBundle(bundle,objcode)A
     return bundle    
  RegisterBlueprint( bundle )
  
