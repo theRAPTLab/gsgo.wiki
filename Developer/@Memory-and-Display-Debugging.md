@@ -36,6 +36,12 @@ Out of Memory on Server
 
 ## Attempted Fixes
 * Reduce inspector update frequency to once per second should reduce traffic 30x.  f4279f8a2774e9cc8072c0bcc54fb2f3bb55da70
+* Add PIXI texture cache reporter to debug WEBGL errors. 01d9310607e2b7c39577c15872d22996a68cbfb9
+* Explicitly destroy text textures when updating text.  Otherwise textures accumulate over time.  (Each new text update requires a new texture, you can't just update the old texture).  This should reduce texture memory increase at the rate of 1 texture per agent (with a text label) per second. 72a2d5c1f4ea10b13f42307f29d0b0ce59f9944f
+* Explicitly destroy meter textures when removing them.  This is relatively minor because in practice meters were rarely removed.  a2328d3dd3aaa35ff549ae9709188016bf109bf9
+* Explicitly destroy vobj sprites when agents are removed.  The old method merely removed children but left textures in memory.  So over time, the number of textures increase even if agents are removed. 69ce02366f2f66688fd27a37f1dbbfdbddd49efb
+* Explicitly remove children and clear class-visual pixi objects. While `destroy()` does clear the texture, js objects remain.  e1f1afbc791b31c976c96cb88d99c7f5e5bdd0b7
+
 
 --- 
 # Reference
