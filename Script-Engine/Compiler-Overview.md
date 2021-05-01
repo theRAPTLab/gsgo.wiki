@@ -80,7 +80,7 @@ classDef ArgFill fill:#cfc
 subgraph PAR[SCRIPTUNIT COMPILER]
   B4[ScriptUnit Array] -.-> B5([ScriptUnit Compiler])
   B5 -.-> SU[keyword, argNode1, ...]
-  SU --> |step 1|B6([Convert ArgNodes to Args])
+  SU --> |step 1|B6([Convert Tokens to Args])
   SU -.-> |step 2|B7([Compile Keyword with Args])
   B6 -.-> B8[Args]
   B7 -.-> B9[SMC Function]
@@ -98,7 +98,7 @@ class PAR Block
 
 ### Phase 2.1: ArgNode Conversion
 
-The ScriptUnit array is converted from an array of ArgNodes to an array of actual values. This converted ScriptUnit is the input to the SMC Function generator.
+The ScriptUnit array is converted from an array of Tokens to an array of Arg. This converted ScriptUnit is the input to the SMC Function generator.
 
 A typical ArgNode looks like `{ property: value }` and must be converted into a Javascript object that can be used at runtime. 
 
@@ -108,7 +108,7 @@ graph LR
 classDef OutNode color:red,stroke-width:2px,stroke:#ff0000
 classDef Block fill:#fff0d0
 subgraph CEXP[Phase 2.1. ArgNode Conversion]
-  C2[keyword, argNode1, ...] --> C4([Process ArgNodes])
+  C2[keyword, argNode1, ...] --> C4([Process Args])
   C4 -.-> C41[primitive] -.- |pass as-is|C5A[javascript literal] -.-> C5
   C4 -.-> |special|C42[expression string] -.- |convert|C5B[AST for expr-evaluator] -.-> C5
   C4 -.-> |special|C43[code block] -.- |recursive compile|C5C[array of SMC Functions] -.-> C5
