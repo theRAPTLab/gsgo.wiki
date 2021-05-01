@@ -79,7 +79,7 @@ classDef ArgFill fill:#cfc
 
 subgraph PAR[SCRIPTUNIT COMPILER]
   B4[ScriptUnit Array] -.-> B5([ScriptUnit Compiler])
-  B5 -.-> SU[keyword, argNode1, ...]
+  B5 -.-> SU[keyword, token, ...]
   SU --> |step 1|B6([Convert Tokens to Args])
   SU -.-> |step 2|B7([Compile Keyword with Args])
   B6 -.-> B8[Args]
