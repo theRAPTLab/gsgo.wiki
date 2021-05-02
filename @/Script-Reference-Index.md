@@ -1,2 +1,2 @@
-* [Working with GemScript](Script/Working-With-GemScript)
+* [Working with GemScript](Scripting/Working-With-GemScript)
 * [ZIndex](Scripting/ZIndex)
