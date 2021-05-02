@@ -42,6 +42,7 @@ Out of Memory on Server
 * Explicitly destroy vobj sprites when agents are removed.  The old method merely removed children but left textures in memory.  So over time, the number of textures increase even if agents are removed. 69ce02366f2f66688fd27a37f1dbbfdbddd49efb
 * Explicitly remove children and clear class-visual pixi objects. While `destroy()` does clear the texture, js objects remain.  e1f1afbc791b31c976c96cb88d99c7f5e5bdd0b7
 * With 0013afc90a9c46d9d170b5c97b1e46a41c152611, texture counts return to base levels after creating and removing 100 entities suggesting we are properly destroying unused pixi objects.
+* Only send dobj parameters if the corresponding agent parameter has been set.  This should reduce most dobjs by half.  55ff169ef18b5061dcb993529cd1b062c8f1406d
 
 --- 
 # Reference
