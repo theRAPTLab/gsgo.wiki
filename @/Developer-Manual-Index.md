@@ -18,3 +18,5 @@
 
 * Setting up a [Digital Ocean Server](Deployment/unsupported:-Digital-Ocean-Setup)
 * Setting up a [Linode Server](Deployment/unsupported:-Linode-Setup)
+
+* [Tagging Versions](Deployment/tagging) 
