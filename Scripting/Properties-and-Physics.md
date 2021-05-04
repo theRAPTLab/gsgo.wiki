@@ -9,6 +9,107 @@ If you want to use `touches`:
 2. Instead, set size / scale via Physics so the system can maintain both the visual size and the physics body size.
 
 
+--- 
+Raw notes from !89
+
+This is a complete revamp of the Physics GFeature to calculate and set size and scale of both the physics body and agent visual during the PHYSICS phase of the game loop.
+
+This change was needed in order to allow calculated expressions to be used to set scale.
+
+The research team wanted to dynamically set agent sizes based on a calculated value, e.g.
+```
+featCall Physics setSize {{ (agent.getProp('energyLevel').value / 100)* 2}}
+```
+But of course expressions cannot be used like this.  In order to use expressions, we needed to stack operations.  And in order to use stack operations with GFeatures, we needed to be able to change scale from being a method to a featProp.
+
+
+## Key Points
+
+* `scale` is now a featProp instead of a featMethod, so it can be easily updated via a `featPropPop` call.
+
+* Dimensions are now split into three types of featProps:
+
+  1. User-defined `width` and `height` -- These are set via GEMSCRIPT.  By default they are set to the costume width and height.
+  2. Costume `costumeWidth` and `costumeHeight` -- These are the dimensions of the first frame of the currently selected Costume.  They are the base size from which every other calculation is made.  Students should not need to touch this.
+  3. Physics body `bodyWidth` and `bodyHeight` -- These are calculated dimensions based on an application of `scale` to the user-define width and height.  These dimensions are used for calculating touches.  Students should not need to touch this.
+
+
+* `scale` and `width`/`height`work harmoniously together.  Scale is applied to the user-defined width and height.  In general, set the base size you want to work with via width and height, then use scale to dynamically resize the agent during runtime.
+
+* The calculation of physics bounds and the application of sizing and scaling to the agent visual happen during the PHYSICS phase of the gameloop (and pre-run loop).
+
+* `setSize` is a convenience function that allows users to set width and height with one method call.
+
+* `getBounds` now explicitly uses physics body bounds
+
+
+## How to Use It
+
+1. Define the costume first:
+  ```
+  # PROGRAM DEFINE
+  useFeature Costume
+  featCall Costume setCostume 'algae.json' 0
+  ```
+
+2. Add Physics feature:
+```
+useFeature Physics
+```
+
+3. Init the Physics feature to read the costume size.  
+   This is necessary any time the costume size changes.  All sizing and scaling operations rely on the base costume size.
+```
+featCall Physics init
+```
+
+4. Set the size (before setting scale).
+   Scale will be applied to the base size.  You can change the shape of the sprite by using specific sizes, e.g. in this example we set the Algae to be taller than it is wide.
+```
+featCall Physics setSize 16 32
+```
+
+5. Set the scale via stack operations.
+   e.g. this will update the size based on `energyLevel` every second:
+```
+every 1 runAtStart [[
+  prop energyLevel sub 1
+
+  // update size
+  exprPush {{ agent.getProp('energyLevel').value / 100 * 2}}
+  featPropPop agent.Physics scale
+]]
+```
+
+## Testing
+
+1. `git fetch && git checkout dev-bl/physics-scale`
+2. `npm run bootstrap && npm run gem`
+3. Load Main: `http://localhost/app/missioncontrol?model=aquatic`
+4. Load CharControl: `http://localhost/app/charcontrol`
+5. Click "GO".
+
+The following should work:
+* Algae should be tall and narrow.
+* Lightbeam should be tall and narrow.
+* When you press GO, Algae should not suddenly change size.
+* Lightbeam goes across the screen, as it hits Algae, Algae should light up and increase its energyLevel.  As its energyLevel increases, it should increase in size.
+* As fish touch Algae, algae should decrease in energyLevel and decrease in size.
+
+
+## Under the Hood: How it Works
+
+When an agent is instantiated, as it adds the featProps during `decorate`, it also registers with the feature as an agent that needs to be updated during the PHYSICS phase of the game loop.  Then during each phase (which occurs early in the game loop), the current settings for size and scale are calculated and applied to the physics body and the agent visual. 
+
+In addition:
+
+* `featProp` was fixed to pass the proper context.  It should support `featProp Physics ...`, `featProp agent.Physics ...` and `featProp Algae Physics ...` calls now.  Previously it had been broken.
+* `featPropPop` was also fixed to pass the proper context.  Previously it had been broken.
+
+
+Addresses #145.
+
+
 ---
 
 Raw notes from !64
