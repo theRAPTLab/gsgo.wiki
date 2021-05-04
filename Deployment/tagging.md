@@ -11,3 +11,26 @@ To be on the safe side, you might test first by creating a branch off of the cur
 I think there's also a way to preview it without committing.
 
 If you use lerna version --help you'll see the options...I think we can do --no-push
+
+
+---
+
+On Ben's machine have to use `npx` to run `lerna`.
+
+To Test with `master-test2` branch
+On GitLab: Create `master-test2` branch
+On Local:
+```
+git fetch
+git checkout master-test2
+git merge dev
+npx lerna version 'preminor' --no-push --allow-branch master-test2
+```
+
+To release to master
+```
+git checkout master
+git merge dev
+npx lerna version 'preminor'
+```
+Used `preminor` to bump `0.0.1-alpha9` to `0.1.0-alpha0`.
