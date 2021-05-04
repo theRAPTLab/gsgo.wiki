@@ -17,9 +17,11 @@ If you use lerna version --help you'll see the options...I think we can do --no-
 
 On Ben's machine have to use `npx` to run `lerna`.
 
-To Test with `master-test2` branch
-On GitLab: Create `master-test2` branch
-On Local:
+To Test with `master-test2` branch:
+
+1. On GitLab: Create `master-test2` branch
+
+2. On Local:
 ```
 git fetch
 git checkout master-test2
@@ -27,7 +29,7 @@ git merge dev
 npx lerna version 'preminor' --no-push --allow-branch master-test2
 ```
 
-To release to master
+3. To release to master:
 ```
 git checkout master
 git merge dev
