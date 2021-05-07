@@ -3,7 +3,7 @@
 When scripting character types, pay attention to when particular pragmas and conditionals are called and how often they are called.  This has a profound effect on character behaviors.
 
 ## Agent Initialization 
-Each time SETUP is called or SAVED:
+Each time SETUP is called or SAVED, or the "RESET STAGE" is pushed, or script is submitted while Main is not in SETUP:
 1. `# PROGRAM DEFINE`
 2. `# PROGRAM INIT`
 3. Instance Editor Properties / Instance spec `initScript`
