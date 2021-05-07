@@ -16,10 +16,10 @@ Each time "GO" is pressed
       onEvent Tick [[..]]` -- Called every second
 1. `# PROGRAM UPDATE` -- Called each loop (30 times a second)
 1. `# PROGRAM UPDATE
-      when xxx touches yyy [[ .. ]] ` -- Called each loop (30 times a second)
+      when xxx touches yyy [[ .. ]] ` -- Called each loop (30 times a second) whenever xxx touches yyy
 1. `# PROGRAM UPDATE
       when xxx touches yyy [[ 
-         every 1 [[...]]` -- Called every second when xxx touches yy
+         every 1 [[...]]` -- Called every second whenever xxx touches yyy
 
 
 
