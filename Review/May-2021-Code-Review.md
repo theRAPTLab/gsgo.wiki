@@ -10,6 +10,7 @@ keeping some informal notes as I look at the current codebase in detail.
 * [ ] Again: master clock !== simulation clock
 * [ ] The units of the master clock is currently frames, because these are integer types. We probably need something that converts the framecounter to actual time, as well as maintaining the sim timer.
 * [ ] There are PHASEMACHINE hooks to the UR loop, and they are also used to trigger the simulator initially. The unexpected use of PROJECT-DATA to _also_ control the simulator compounds the issues with controlling the simulator
+* [ ] `monitor_Step()` also hooks into the RXJS stream that drives `m_step()`. Dunno if that is intentional or being clever about subscribers.
 
 ## PROJECT-DATA
 
