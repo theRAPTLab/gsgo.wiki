@@ -1,4 +1,32 @@
-Sprites: gs_packages/gem-srv/src/app/static/sprites
+# Call Order
+
+## Agent Initialization 
+Each time SETUP is called or SAVED:
+1. `# PROGRAM DEFINE`
+2. `# PROGRAM INIT`
+3. Instance Editor Properties / Instance spec `initScript`
+
+## Simulation Start
+Each time "GO" is pressed
+1. `# PROGRAM EVENT
+      onEvent Start [[..]]` -- Called once on "GO"
+1. `# PROGRAM EVENT
+      onEvent Tick [[..]]` -- Called every second
+1. `# PROGRAM UPDATE` -- Called each loop
+1. `# PROGRAM UPDATE
+      when xxx touches yyy [[ .. ]] ` -- Called each loop
+1. `# PROGRAM UPDATE
+      when xxx touches yyy [[ 
+         every 1 [[...]]` -- Called every second when xxx touches yy
+
+
+
+
+---
+
+
+
+# Sprites: gs_packages/gem-srv/src/app/static/sprites
 
 * bunny.json
 * Bee.json (fly = 0-3, walk = 4-5)
@@ -8,7 +36,7 @@ Sprites: gs_packages/gem-srv/src/app/static/sprites
 * algae.json
 * lightbeam.json
 
-Example Commands
+# Example Commands
 
 * setProp x -200
 * setProp y 100
