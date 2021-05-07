@@ -1,4 +1,4 @@
-keeping some notes as I look at the current codebase in detail.
+keeping some informal notes as I look at the current codebase in detail.
 
 ## API-SIM 
 
@@ -12,4 +12,4 @@ keeping some notes as I look at the current codebase in detail.
 
 ## PROJECT-DATA
 
-* [ ] This module unexpected also controls the simulator through API-SIM, invoking the `Reset()`, `Start()`, and `End()` methods.  
+* [ ] This module unexpected also controls the simulator through API-SIM, invoking the `Reset()`, `Start()`, and `End()` methods.
