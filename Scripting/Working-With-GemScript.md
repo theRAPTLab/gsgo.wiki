@@ -9,15 +9,16 @@ Each time SETUP is called or SAVED:
 3. Instance Editor Properties / Instance spec `initScript`
 
 ## Simulation Start
-Each time "GO" is pressed
-1. `# PROGRAM EVENT
+Each time "GO" is pressed.  Depending on the EVENT, `# PROGRAM EVENT` may or may not fire before `# PROGRAM UPDATE`.
+
+* `# PROGRAM EVENT
       onEvent Start [[..]]` -- Called once on "GO"
-1. `# PROGRAM EVENT
+* `# PROGRAM EVENT
       onEvent Tick [[..]]` -- Called every second
-1. `# PROGRAM UPDATE` -- Called each loop (30 times a second)
-1. `# PROGRAM UPDATE
+* `# PROGRAM UPDATE` -- Called each loop (30 times a second)
+* `# PROGRAM UPDATE
       when xxx touches yyy [[ .. ]] ` -- Called each loop (30 times a second) whenever xxx touches yyy
-1. `# PROGRAM UPDATE
+* `# PROGRAM UPDATE
       when xxx touches yyy [[ 
          every 1 [[...]]` -- Called every second whenever xxx touches yyy
 
