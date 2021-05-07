@@ -1,5 +1,7 @@
 # Call Order
 
+When scripting character types, pay attention to when particular pragmas and conditionals are called and how often they are called.  This has a profound effect on character behaviors.
+
 ## Agent Initialization 
 Each time SETUP is called or SAVED:
 1. `# PROGRAM DEFINE`
@@ -12,9 +14,9 @@ Each time "GO" is pressed
       onEvent Start [[..]]` -- Called once on "GO"
 1. `# PROGRAM EVENT
       onEvent Tick [[..]]` -- Called every second
-1. `# PROGRAM UPDATE` -- Called each loop
+1. `# PROGRAM UPDATE` -- Called each loop (30 times a second)
 1. `# PROGRAM UPDATE
-      when xxx touches yyy [[ .. ]] ` -- Called each loop
+      when xxx touches yyy [[ .. ]] ` -- Called each loop (30 times a second)
 1. `# PROGRAM UPDATE
       when xxx touches yyy [[ 
          every 1 [[...]]` -- Called every second when xxx touches yy
