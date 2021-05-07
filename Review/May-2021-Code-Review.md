@@ -2,6 +2,7 @@ keeping some informal notes as I look at the current codebase in detail.
 
 ## API-SIM 
 
+* [ ] GLOOP_LOAD is probably a vestigial phase group
 * [ ] the implementation of GLOOP_PRERUN doesn't quite fit the simulation model; it's being used to imperatively execute a series of commands instead of reflecting exclusive state event
 * [ ] GLOOP_PRERUN is also missing UPDATE; in practice this should be an alternative version of GLOOP without the AI and game logic bits
 * [ ] Instead of thinking in terms of "starting" and "stopping" the simulation, you want to control active feature sets based on control flags running off the master clock. The master clock should always be running. The simulation start/stop controls just tell the simulation to stop running the ai; elapsed simulation time is a separate property.
