@@ -8,6 +8,7 @@
 * [ScriptEngine Concepts](Script Engine/Engine-Concepts)
 * * [Compiler Overview](Script Engine/Compiler-Overview)
 * * [Compiler Keyword Cookbook](Scripting/Keyword-Cookbook)
+* * [Feature Development](Script-Engine/Feature-Development)
 * [Display Systems](Developer/Display-Systems) 
 * [Input Systems](Developer/Input-Systems)
 
@@ -19,4 +20,4 @@
 * Setting up a [Digital Ocean Server](Deployment/unsupported:-Digital-Ocean-Setup)
 * Setting up a [Linode Server](Deployment/unsupported:-Linode-Setup)
 
-* [Tagging Versions](Deployment/tagging) 
+* [Tagging Versions](Deployment/tagging)
