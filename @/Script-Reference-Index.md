@@ -3,4 +3,5 @@
 
 #### Features
 * [Physics, Touches](Scripting/Properties-and-Physics)
-* [AgentWidgets](Scripting/AgentWidgets)
+* [AgentWidgets](Scripting/AgentWidgets) -- text, meter
+* [Population](Scripting/Population) -- createAgent
