@@ -2,7 +2,7 @@
 * [Working with GemScript](Scripting/Working-With-GemScript)
 
 #### Numbers
-* [Number Methods](Scripting/Number-Methods)
+* [Number Methods](Scripting/Number-Methods) -- addRnd, subRnd
 
 #### Agent Properties
 * [ZIndex](Scripting/ZIndex)
