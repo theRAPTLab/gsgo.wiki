@@ -1,4 +1,10 @@
+#### Overview
 * [Working with GemScript](Scripting/Working-With-GemScript)
+
+#### Numbers
+* [Number Methods](Scripting/Number-Methods)
+
+#### Agent Properties
 * [ZIndex](Scripting/ZIndex)
 
 #### Features
