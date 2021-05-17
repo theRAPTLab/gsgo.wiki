@@ -1,4 +1,8 @@
+**COSTUME FEATURE CONTENTS**
 
+[[_TOC_]]
+
+---
 
 # `setColorize`
 
