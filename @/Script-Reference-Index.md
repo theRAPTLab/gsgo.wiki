@@ -8,6 +8,7 @@
 * [ZIndex](Scripting/ZIndex)
 
 #### Features
+* [Costume](Scripting/Costume) -- setColorize
 * [Physics, Touches](Scripting/Properties-and-Physics)
 * [AgentWidgets](Scripting/AgentWidgets) -- text, meter
 * [Population](Scripting/Population) -- createAgent
