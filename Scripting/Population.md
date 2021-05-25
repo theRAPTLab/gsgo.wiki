@@ -35,3 +35,46 @@ every 1 runAtStart [[
   ]]
 ]]
 ```
+
+---
+
+
+
+# `removeAgent`
+The `removeAgent` Population method will remove agents on the stage, for example, if a predator eats a moth, this will remove the moth.
+
+## Syntax
+`featCall Population removeAgent`
+
+* The agent to be removed is the agent running the script.
+
+
+## How to Use It
+1. `useFeature Population`
+2. Specify an existing agent to remove, e.g. `featCall Population removeAgent`
+
+Typically this will be used in a conditional, so you would also pass the agent context, e.g. `featCall Moth.Population removeAgent`
+
+Example:
+```
+# BLUEPRINT Moth
+# PROGRAM DEFINE
+// support removal by Predator
+useFeature Population
+```
+```
+# BLUEPRINT Predator
+# PROGRAM UPDATE
+when Predator touches Moth [[
+  featCall Moth.Costume setGlow 1
+  every 2 [[
+    featCall Moth.Population removeAgent
+  ]]
+]]
+
+```
+
+NOTES:
+
+* Note that this script is in `Predator`, but the `Moth` has to have added the `Population` feature.
+* The idea behind `every` is to delay the removal by 2 seconds so have to hold the position and it doesn't immediately disappear.  This becomes especially important with jittery PTrack inputs.
