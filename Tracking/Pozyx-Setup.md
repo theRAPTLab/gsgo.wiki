@@ -28,6 +28,8 @@ Wearable Tags
 
 The key is to change the "Aloha TODA Settings" "Update rate" to `15` hz, which matches our CharControl rate.  Everything else is default.
 
+2021-06-01 Update: This is not shown on the screenshot, but setting Accelerometer update rate to 25Hz is also helpful.
+
 ![2021-05-28_pozyx_tag](uploads/12657b6b0685c54ec2df0305e6c1748a/2021-05-28_pozyx_tag.png)
 
 
