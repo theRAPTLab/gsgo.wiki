@@ -40,6 +40,11 @@ See !93 and !89.
 
 ---
 
+# Principles
+
+* touching physics body boundaries vs touching centers
+
+
 # `firstTouches` condition
 See [Conditions](Scripting/Conditions#firsttouches-condition)
 
