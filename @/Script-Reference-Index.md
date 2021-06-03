@@ -11,8 +11,9 @@
 * [AgentWidgets](Scripting/AgentWidgets) -- text, meter
 * [Costume](Scripting/Costume) -- setColorize
 * [Movement](Scripting/Movement)
-* [Physics, Touches](Scripting/Properties-and-Physics)
+* [Physics](Scripting/Properties-and-Physics)
 * [Population](Scripting/Population) -- createAgent
+* [Touches](Scripting/Touches)
 * [Vision](Scripting/Vision)
 
 #### Conditions
