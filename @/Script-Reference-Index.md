@@ -10,6 +10,7 @@
 #### Features
 * [AgentWidgets](Scripting/AgentWidgets) -- text, meter
 * [Costume](Scripting/Costume) -- setColorize
+* [Movement](Scripting/Movement)
 * [Physics, Touches](Scripting/Properties-and-Physics)
 * [Population](Scripting/Population) -- createAgent
-* [Vision](Scripting/Vision) -- visionable
+* [Vision](Scripting/Vision)
