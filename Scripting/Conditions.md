@@ -16,3 +16,11 @@ This works better for sprites (such as bees) that have a rather large bounding b
 
 #### Syntax
 `when <blueprintA> isCenteredOn <blueprintB> [[ ... ]]`
+
+
+
+## `firstTouches` condition
+See [Conditions](Scripting/Conditions#firsttouches-condition)
+
+## `lastTouches` condition
+See [Conditions](Scripting/Conditions#lasttouches-condition)
