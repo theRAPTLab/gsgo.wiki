@@ -164,3 +164,13 @@ when Predator touchesCenterOf Moth [[
   featCall Moth.Movement jitterRotate
 ]]
 ```
+
+
+## `setRandomStartPosition` method
+
+Sets a random position for an agent within a rectangle centered around 0,0.
+
+#### Syntax
+`featCall Movement setRandomStartPosition <width> <height>`
+
+where `<width>` and `<height>` define a rectangle centered on 0,0.  For example `featCall Movement setRandomStartPosition 100 100` will randomly place the agent somewhere within 50 units of 0,0.
