@@ -4,6 +4,23 @@
 
 ---
 
+# `flipX` and `flipY` property
+
+Flip the sprite texture either along the x-axis or y-axis during Physics updates.
+
+## Syntax
+`featProp Costume flipX setTo <boolean>`
+where `<boolean>` is `true` or `false`.
+
+Flipping is implemented by PIXIjs via a negative scale setting.  Setting this property to true will tell the Physics feature to use a negative scale when sizing the sprite.
+
+Currently most Costume updates are handled by other Features, so setting this property will have no immediate effect.  We need to rewrite Costume do its own phase loop processing in order to do that.
+
+## To Use
+1. Make sure Physics feature is enabled.
+2. Set the property 
+
+
 # `setColorize`
 
 ## Syntax
