@@ -1,4 +1,30 @@
-# Movement Feature
+# Overview
+
+In general, there are two ways to move a character:
+
+1. Set x/y directly
+2. Use a Movement Feature
+
+---
+
+## 1. Set x/y Directly
+
+If you set agent x/y directly, then you are responsible for updating and monitoring all agent movement, including: 
+* set new moved x/y position with each frame update
+* edge / boundary detection
+* edge wrapping
+* calculating movement-related statistics like speed and whether the agent is moving
+
+## 2. Use Movement Feature
+
+The Movement feature can take care of the basics of agent movement for you.  But it means you need to route ALL movement requests through the Movement feature, otherwise the best case is your request is ignored, worse case it causes glitchy Movement.
+
+
+
+---
+## Movement Feature Merge Request
+
+(Raw Notes)
 
 Movement has been almost completely rewritten to properly make use of gameloop phases for FEATURES_UPDATE, FEATURES_THINK, and FEATURES_EXEC.  Now instead of actions executing immediately upon request, they are queued and executed during a specific phase.  This is more efficient (reduces extra looping) and better coordinates features.
 
