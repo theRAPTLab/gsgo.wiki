@@ -46,7 +46,7 @@ Again, the order is important: See [this demo](https://www.mathsisfun.com/algebr
 
 Therefore in OUR `scale -> rotate -> translate` matrix,  the effect is translate, rotate, then scale: the correct order for aligning the PTrack coordinate system. This is because each subsequent multiplication affects the previous one in entirety:
 
-* `translate` is operating on `scale` and `rotate
+* `translate` is operating on `scale` and `rotate`
 * `rotate` is operating on `scale`
 * `scale` is the first operation
 
