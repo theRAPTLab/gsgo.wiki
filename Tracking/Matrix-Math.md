@@ -19,7 +19,7 @@ The PTrack system produces coordinates within a space where the origin and axis 
 
 #### PTrack Calibration Steps
 
-_Taken from [How to Calibrate](https://gitlab.com/stepsys/plae/PLAE/-/wikis/USER-MANUAL:-How-to-calibrate-tracking-and-video-overlay) wiki for PLAE_
+_Based on [How to Calibrate](https://gitlab.com/stepsys/plae/PLAE/-/wikis/USER-MANUAL:-How-to-calibrate-tracking-and-video-overlay) wiki for PLAE_
 
 0. `offset x, y` - **Set the Origin** - Have someone in the space as a "marker". Have the marker stand where you want "dead center" to be. This will be the origin 0,0. Adjust offset X,Y until the dot is at 0,0. **MARK WITH TAPE** so you can find the origin later.
 
