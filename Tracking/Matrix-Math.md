@@ -1,5 +1,3 @@
-## MATRIX MATH REFRESHER
-
 To refresh our memory on matrix operations in computer graphics, a free online reference is [Intro to Computer Graphics](http://math.hws.edu/graphicsbook)
 
 From [bottom of this page](http://math.hws.edu/graphicsbook/c2/s3.html), this is the **2D** transform:
