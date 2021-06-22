@@ -2,7 +2,7 @@ To refresh our memory on matrix operations in computer graphics, a free online r
 
 From [bottom of this page](http://math.hws.edu/graphicsbook/c2/s3.html), this is the **2D** transform:
 ```
-TRANSLATE   SCALE      ROTATE
+TRANSLATE   SCALE       ROTATE
 
 1 0 a       a 0 0       cos(d) -sin(d) 0
 0 1 b       0 b 0       sin(d)  cos(d) 0
