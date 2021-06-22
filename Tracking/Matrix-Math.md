@@ -58,5 +58,5 @@ This corresponds to doing the following operations one-by-one:
 
 This is the order of operations of the calibration procedure. To recreate it as a single matrix, `M = S * R * T`
 
-
+DIZZYING! Just remember to read matrix operations from right to left.
 
