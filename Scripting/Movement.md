@@ -206,6 +206,8 @@ where `<width>` and `<height>` define a rectangle centered on 0,0.  For example 
 
 Agent will wander until their bounds are inside the bounds of the target agent type.
 
+`wanderUntilInside` reliese on a new Physics feature method `isBoundedBy`
+
 #### Syntax
 
 featCall Movement wanderUntilInside <blueprint>
