@@ -14,7 +14,7 @@ Vision is implemented as a polygonal "cone" cast in front of the agent's current
 
 Sets a flag that makes an agent visible or invisible to a vision cone.  Use this for example to detect whether a moth can be seen by a predator and therefore targeted during SeekAgent.
 
-IMPORTANT: Any agent that wants to be "seen" needs to
+IMPORTANT: Any agent that wants to be "seen" needs to add the Vision Feature.  e.g. if a Moth prey can be seen by a predator, both the Predator and the Moth need to use Vision.
 ```
 useFeature Vision
 ```
