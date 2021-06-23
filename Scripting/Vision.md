@@ -2,6 +2,12 @@
 
 Any agent that needs to see another agent needs to use the new Vision feature.  
 
+IMPORTANT: Any agent that wants to be "seen" ALSO needs to add the Vision Feature.  e.g. if a Moth prey can be seen by a predator, both the Predator and the Moth need to use Vision.
+```
+useFeature Vision
+```
+
+
 Vision is implemented as a polygonal "cone" cast in front of the agent's current direction.  
 * Direction is set by movement: it is the angle between the agent's last point and the current point.
 * The width of the cone is hardcoded in the `agent.prop.Vision._viewAngle` property.  It's currently set to 90 degrees, 45 degrees to the left and right of the middle.
@@ -14,10 +20,6 @@ Vision is implemented as a polygonal "cone" cast in front of the agent's current
 
 Sets a flag that makes an agent visible or invisible to a vision cone.  Use this for example to detect whether a moth can be seen by a predator and therefore targeted during SeekAgent.
 
-IMPORTANT: Any agent that wants to be "seen" needs to add the Vision Feature.  e.g. if a Moth prey can be seen by a predator, both the Predator and the Moth need to use Vision.
-```
-useFeature Vision
-```
 Using the feature will automatically set `visionable` to true.  If the agent does not `useFeature Vision`, then they will not be detectable by other agent vision cones.
 
 
