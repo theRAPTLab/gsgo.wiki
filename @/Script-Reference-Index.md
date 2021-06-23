@@ -11,6 +11,7 @@
 * [Global](Scripting/Global) -- global props
 * [AgentWidgets](Scripting/AgentWidgets) -- text, meter
 * [Costume](Scripting/Costume) -- setColorize
+* [Cursor](Scripting/Cursor)
 * [Movement](Scripting/Movement)
 * [Physics](Scripting/Properties-and-Physics)
 * [Population](Scripting/Population) -- createAgent
