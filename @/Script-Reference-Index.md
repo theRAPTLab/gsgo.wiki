@@ -8,6 +8,7 @@
 * [ZIndex](Scripting/ZIndex)
 
 #### Features
+* [Global](Scripting/Global) -- global props
 * [AgentWidgets](Scripting/AgentWidgets) -- text, meter
 * [Costume](Scripting/Costume) -- setColorize
 * [Movement](Scripting/Movement)
