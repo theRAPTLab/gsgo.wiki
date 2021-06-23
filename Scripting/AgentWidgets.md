@@ -1,5 +1,6 @@
+See !92 !110
 
-# Agent Widgets
+[[ TOC ]]
 
 For this first pass, we are moving two properties from direct agent manipulation to Features: 
 1. text
@@ -8,6 +9,8 @@ For this first pass, we are moving two properties from direct agent manipulation
 One of the challenges of setting visual properties like text and meters is that they are sensitive to when they are updated.  In most cases, they need to be frequently updated.  This generally works fine during a simulation run, but during the SETUP phase, the lack of these updates can be confusing (see #166, where we were running into labels display the wrong or outdated values because of the lack of updates).
 
 To address this, the AgentWidgets feature handles updating the visual UI every cycle during both the PRERUN/SETUP phase and during the RUN phase.
+
+---
 
 ## Setting Text
 
@@ -49,6 +52,7 @@ featCall AgentWidgets bindTextTo energyLevel
 ```
 Now, whenever energyLevel changes, the text will automatically change, and there is no need to add an additional loop handler.
 
+---
 
 ## Setting Meters
 
@@ -95,4 +99,46 @@ Currently you still need to set meter colors via regular periodic script updates
 
 ---
 
-See !92 for original merge request.
+# Line Graphs
+
+## `bindGraphTo` property
+
+Like Meters, you can bind a graph to an agent property.  The graphs will then automatically update as the property changes.
+
+#### Syntax
+
+`featProp AgentWidgets bindGraphTo <property> <frequency>`
+
+where `<property>` is an agent property, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  
+
+We recommend using a frequency of no less than `30` -- this will plot a point once a second, since the simulation runs at 30 frames a second.  More frequent updates can impact performance.
+
+
+#### Example
+
+To use:
+```
+useFeature AgentWidgets
+featProp AgentWidgets bindGraphTo energyLevel 30
+```
+
+
+## `bindGraphToGlobal` property
+
+You can also bind a graph to a global property.  It works pretty much like `bindGraphTo`.  See the "Global Feature" for more information on how to set up a Global Property.
+
+#### Syntax
+
+`featProp AgentWidgets bindGraphToGlobal <property> <frequency>`
+
+where `<property>` is a global property, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  
+
+
+
+## `isLargeGraphic` property
+
+Use this agent property set a large size for the Meter or the Line Graph.
+
+#### Syntax
+
+`featProp AgentWidgets isLargeGraphic setTo true`
