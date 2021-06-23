@@ -10,6 +10,24 @@ Vision is implemented as a polygonal "cone" cast in front of the agent's current
 
 * Vision can be really difficult to debug, so we've hacked in a placeholder method that will draw the vision cone in front of the agent.  You can remove the vision cone by commenting out `feat-vision.ts:98`: `// agent.debug = visionPath;`
 
+## `visionable` property
+
+Sets a flag that makes an agent visible or invisible to a vision cone.  Use this for example to detect whether a moth can be seen by a predator and therefore targeted during SeekAgent.
+
+IMPORTANT: Any agent that wants to be "seen" needs to
+```
+useFeature Vision
+```
+Using the feature will automatically set `visionable` to true.  If the agent does not `useFeature Vision`, then they will not be detectable by other agent vision cones.
+
+
+#### Syntax
+`featProp Vision visionable setTo true`
+
+Default: `true`
+
+If an agent's `visionable` is false, then during the Vision feature m_update cycle, other agents will not be able to see the agent even if it is detectable within the vision cone.
+
 ## `monitor` method
 
 #### Syntax
