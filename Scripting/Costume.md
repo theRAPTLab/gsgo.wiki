@@ -21,6 +21,34 @@ Currently most Costume updates are handled by other Features, so setting this pr
 2. Set the property 
 
 
+## `colorHue`, `colorSaturation`, `colorValue` property
+
+Costumes now use HSV as the core color model.  You can now set these properties directly.  The agent color will be set automatically during the `SIM/VIS_UPDATE` phase based on the three values.
+
+All RGB and randomize colorization routines have been updated to set the HSV properties.
+
+The color feature properties make it easier to programmatically change color values without resorting to stack operations.
+
+#### Syntax
+`featProp Costume colorHue setTo <value>`
+`featProp Costume colorSaturation setTo <value>`
+`featProp Costume colorValue setTo <value>`
+
+where `<value>` is a number between 0 and 1.
+
+Since the properties are GVarNumbers, you can use any GVarNumber method.  
+
+#### Examples
+
+e.g. to darken, you might call
+`featProp Costume colorValue sub 0.1`
+
+e.g. to set a random darken you might call (this will darken the color by anywhere between 0 and 0.2)
+`featProp Costume colorValue subRnd 0.2`
+
+
+---
+
 # `setColorize`
 
 ## Syntax
