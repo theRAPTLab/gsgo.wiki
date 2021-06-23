@@ -59,6 +59,57 @@ With this call green will never be changed, but red and blue might vary by as mu
 You'll have to play with the values to determine what works best for a given sprite image.
 
 
+# `setColorizeHSV` method
+
+Colorizes the agent using Hue/Saturation/Value parameters.
+
+#### Syntax
+`featCall Costume setColorizeHSV <hue> <saturation> <value>`
+
+where `<hue>`, `<saturation>`, and `<value>` are numbers between 0 and 1.
+
+
+
+# `randomizeColorHSV` method
+
+Changes the existing colorization of the agent with a random value using Hue/Saturation/Value parameters.
+
+
+#### Syntax
+`featCall Costume randomizeColorHSV <hue> <saturation> <value>`
+
+where `<hue>`, `<saturation>`, and `<value>` are numbers between 0 and 1 representing the +/- range for random variation.  e.g. if `<hue>` was `0.2`, then the randomized color could have a hue of the current hue +/- 0.2.
+
+Notes:
+* Generally you'll want to set the color first, then use `randomizeColorHSV` to shift it.
+* To allow the full range of values, use a h/s/v of `1`.  To not allow any variation, use `0`.
+
+
+# `colorHSVWithinRange` method
+
+Tests whether the two passed colors are within range of each other.  For example, this is used to see if a moth color matches the tree color it is resting on.
+
+
+#### Syntax
+`featCall Costume colorHSVWithinRange <color1> <color2> <hue> <saturation> <value>`
+
+where
+* `<color1>` and `<color2>` are hex colors to be compared
+* `<hue>`, `<saturation>`, and `<value>` are numbers between 0 and 1 representing the +/- range for comparison.  e.g. if `<hue>` was `0.2`, and `<color1>` had a hue of `0.5` and `<color2>` had a hue of `0.7` then, `colorHSVWithinRange` would return true.  The test used is `<=` for each dimension, e.g. `Math.abs(<color1h> - <color2h>) <= <hue>`. 
+
+This is most likely used in an `ifExpr` expression, e.g.:
+```
+  ifExpr {{ Moth.callFeatMethod('Costume', 'colorHSVWithinRange', Moth.prop.color.value, TreeTrunk.prop.color.value, 0.2, 1, 0.2)}} [[
+    // make the moth invisilbe if the Moth color and TreeTrunk color are similar
+    featProp Vision visionable setTo false
+  ]]
+```
+Notes:
+* To ignore a dimension, use `1`.  For example, calling `colorHSVWithinRange` with `1 1 1` would match all colors, while calling t with `1 1 0.2` would match any two colors that were within a `<value>` of 0.2.
+* Using `0` for any h/s/v value would result in no colors ever matching.
+
+
+
 # How to Use It
 
 The colorize methods are all part of the Costume Feature.
