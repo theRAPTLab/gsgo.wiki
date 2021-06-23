@@ -39,7 +39,7 @@ This will remove the color overlay and adjustment filters and restore the sprite
 
 # `randomizeColor`
 
-# Syntax
+#### Syntax
 `featCall Costume randomizeColor <red> <green> <blue>`
 
 This will **change** the **existing** colorized color of the sprite by a random +/- <red> <green> <blue> amount.  The color values allow you to control how much the color should deviate from the original color.
