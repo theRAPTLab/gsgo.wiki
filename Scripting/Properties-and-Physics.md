@@ -36,9 +36,19 @@ when Fish touches Algae [[
 
 ```
 
-See !93 and !89.
+See !93 and !89 !109.
 
 
+## `isBoundedBy` method
+
+Tests whether the current agent context's bounds is inside the `targetagent` bounds.
+
+#### Syntax
+`featCall Physics isBoundedBy <targetagent>`
+
+Generally you would not call this method directly.  It is used by the Touches feature to set touch conditions.
+
+You can, however, use it in an `ifExpr`, keeping in mind you would need to be able to pass the target agent's context.  This usually means you need to use this inside a `when` conditional that is doing a pairwise comparison and passes the target agent context.
 
 
 ---
