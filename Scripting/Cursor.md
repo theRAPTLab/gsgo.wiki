@@ -1,0 +1,74 @@
+See !111
+
+[[_TOC_]]
+
+
+This adds the ability to have Pozyx (and PTrack) input entities work as cursors that can "inhabit" a character.
+
+Pozyx inputs appear initially as a randomly colored dot.  They can then move around the screen and walk through any uninhabited character to inhabit it and control it.  The character will remain inhabited until either the pozyx entity drops out or the character is made inert (killed).
+
+The cursor feature is necessary for the Moth activity: students controlling pozyx tags that persist across rounds need to selectively inhabit pre-spawned characters at the beginning of each round.  This allows the system to spawn agents and give the class time to inspect the agents before students take over the character and the simulation is run.  In contrast, the default Pozyx input behavior is to immediately spawn a new agent upon the appearance of the tag.
+
+---
+
+# How it works
+
+The Cursor Feature is actually implemented by injecting a special Cursor blueprint into the project.  Pozyx inputs are automatically mapped to these Cursor characters.  The Cursor characters then have the ability to take over the movement of other characters that have enabled Cursor inhabiting.  
+
+Check out `gs_packages/gem-srv/src/modules/sim/features/feat-cursor.ts` to see how it's done.   The actual position setting is handled by the Movement feature during `m_FeaturesThink`.
+
+You can even edit the Cursor blueprint if you want to change how it looks or behaves.
+
+```mermaid
+graph TD
+
+    subgraph Moth
+    J[GEMSCRIPT] --> K[SCRIPT_TO_INSTANCE]
+    K --> L[agent Moth]
+    L --> S[Movement Feature: position]
+    end
+
+    subgraph Cursor
+    M[pozyx] --> N[POZYX_TO_COBJ]
+    N --> O[COBJ_TO_INPUTDEF]
+    O --> P[INPUTDEF_TO_AGENT]
+    P --> Q[agent Cursor]
+    Q --> T[Movement Feature: position]
+    T --> S
+    end
+```
+
+## `useFeature Cursor`
+
+Making a character controllable via a cursor is very simple.  Just add `useFeature Cursor` to the character's blueprint.  This will automatically inject the special Cursor blueprint and make the character available for control by a cursor.
+
+Multiple blueprints per project may enable Cursor use.  e.g. you an enable cursors for both Moths and Predators.  With Pozyx's reliable ID, retaining the connection between a cursor and a character is fairly solid.  PTrack might be problematic.
+
+#### Requirements
+
+The `Cursor` feature requires `Movement`.
+
+#### Example
+
+```
+# BLUEPRINT Moth
+# PROGRAM DEFINE
+useFeature Movement
+useFeature Cursor
+```
+
+Things to watch out for:
+* Remove any unnecessary Movement methods from characters that are supposed to be controlled by a cursor.  Otherwise they may suddenly come to life and ignore the cursor controls.
+* Cursor controls around stage boundaries might be problematic, especially if there is bounce or wrapping active.
+
+
+## `releaseCursor` method
+
+Use this method when a character dies and you want to release the cursor so it can go pick up other characters.
+
+#### Syntax
+`featCall Cursor releaseCursor`
+
+This is generally made on the character that is inhabited.  e.g. if a Moth is being inhabited and dies, you would call this while setting the Moth inert.
+
+The released cursor is then free to pick up other characters.
