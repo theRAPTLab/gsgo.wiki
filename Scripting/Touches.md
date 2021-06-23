@@ -1,3 +1,6 @@
+See !93 !89 !106.
+
+
 # TLDR;
 
 If you want to use `touches`, you need to use the Physics feature:
@@ -12,6 +15,64 @@ If you want to use `touches`, you need to use the Physics feature:
    * `scale`
    * `scaleY`
 
+
+  This is a simpler and more efficient version of Touches that adds support
+  for different types of touches.
+
+  * There are three types of touches:
+    1. c2c -- Center to Center
+    2. c2b -- Center to Bounds
+    3. b2b -- Bounds to Bounds
+
+  * These correspond to new conditions tests:
+    1. c2c --> centerTouchesCenter
+    2. c2b --> centerTouches
+    3. b2b --> touches
+
+  * Each condition test also has a 'firstTouches' and 'lastTouches' variant.
+
+  * It hooks into SIM/AGENTS_UPDATE phase instead of using a rxjs interval timer
+    REVIEW: We're using AGENTS_UPDATE so it doesn't run during PRERUN
+            We might need a new phase or something that only runs when
+            the simulation is running and NOT during PRERUN.
+            It also needs to run BEFORE CONDITIONS_UPDATE, since the
+            conditions tests rely on the calculations.
+  * Most calculations are done during the update loop.
+  * The touch information is saved into agent.
+    --  agent.lastTouch -- touch info from the previous frame
+    --  agent.isTouching -- touch info from the current frame
+  * lastTouch/isTouching are dictionaries, keyed to the target id whose
+    values are the frame number of the detected touch types. e.g.:
+
+        agent.lastTouched[501] = {
+          c2c: 1534920,
+          c2b: undefined,
+          b2b: undefined
+        }
+
+  * There no feature properties.  The data is stored in agent.
+  * There are essentially no methods other than 'monitor'.  Use
+    conditions tests.
+
+
+# To Use
+
+  The key steps:
+  1. You have to register the type of touch you want to monitor.
+  2. Use the corresponding condition test
+
+  Example:
+```
+        useFeature Physics
+        useFeature Touches
+        featCall Touch monitor Algae b2b
+
+        when Fish touches Algae [[ ... ]]
+```
+
+
+#### Dependencies:
+* Physics Feature
 
 
 #### Example
@@ -36,7 +97,6 @@ when Fish touches Algae [[
 
 ```
 
-See !93 and !89.
 
 ---
 
