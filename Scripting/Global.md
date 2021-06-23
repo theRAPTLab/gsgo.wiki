@@ -5,7 +5,7 @@ In order to plot properties that span agents, e.g. summative properties like "nu
 
 This is still a very rough early take as we figure out how the Global Agent should and should not be used.  Expect this to change.
 
-## `addGlobalProp`
+## `addGlobalProp` method
 
 Adds a GVar property to the global agent.
 
@@ -15,7 +15,7 @@ Adds a GVar property to the global agent.
 where `<propertyName>` is the name of the property, e.g. "darkMoths", `<GVar Type>` is `Number`||`String`||`Boolean`, and `<value>` is the initial value to set the property to.
 
 
-## `globalProp`
+## `globalProp` method
 
 Access the GVar methods of the global property.
 
@@ -28,7 +28,7 @@ where `<propertyName>` is the name of the property, e.g. "darkMoths", `<GVar Met
 `featCall Global globalProp darkMoths add 1`
 
 
-## Full Example
+# Full Example
 
 The key to using Global Properties is figuring out where to define them.
 
