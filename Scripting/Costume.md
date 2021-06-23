@@ -1,6 +1,26 @@
+See [!108](/stepsys/gem-step/gsgo/-/merge_requests/108)
+
 **COSTUME FEATURE CONTENTS**
 
-[[_TOC_]]
+* [flipX and flipY property](#flipx-and-flipy-property)
+  * [Syntax](#syntax)
+  * [To Use](#to-use)
+  * [colorHue, colorSaturation, colorValue property](#colorhue-colorsaturation-colorvalue-property)
+    * [Syntax](#syntax-1)
+    * [Examples](#examples)
+* [setColorize](#setcolorize)
+  * [Syntax](#syntax-2)
+* [resetColorize](#resetcolorize)
+  * [Syntax](#syntax-3)
+* [randomizeColor](#randomizecolor)
+  * [Syntax](#syntax-4)
+* [setColorizeHSV method](#setcolorizehsv-method)
+  * [Syntax](#syntax-5)
+* [randomizeColorHSV method](#randomizecolorhsv-method)
+  * [Syntax](#syntax-6)
+* [colorHSVWithinRange method](#colorhsvwithinrange-method)
+  * [Syntax](#syntax-7)
+* [How to Use It](#how-to-use-it)
 
 ---
 
@@ -9,49 +29,46 @@
 Flip the sprite texture either along the x-axis or y-axis during Physics updates.
 
 ## Syntax
-`featProp Costume flipX setTo <boolean>`
-where `<boolean>` is `true` or `false`.
 
-Flipping is implemented by PIXIjs via a negative scale setting.  Setting this property to true will tell the Physics feature to use a negative scale when sizing the sprite.
+`featProp Costume flipX setTo <boolean>` where `<boolean>` is `true` or `false`.
 
-Currently most Costume updates are handled by other Features, so setting this property will have no immediate effect.  We need to rewrite Costume do its own phase loop processing in order to do that.
+Flipping is implemented by PIXIjs via a negative scale setting. Setting this property to true will tell the Physics feature to use a negative scale when sizing the sprite.
+
+Currently most Costume updates are handled by other Features, so setting this property will have no immediate effect. We need to rewrite Costume do its own phase loop processing in order to do that.
 
 ## To Use
-1. Make sure Physics feature is enabled.
-2. Set the property 
 
+1. Make sure Physics feature is enabled.
+2. Set the property
 
 ## `colorHue`, `colorSaturation`, `colorValue` property
 
-Costumes now use HSV as the core color model.  You can now set these properties directly.  The agent color will be set automatically during the `SIM/VIS_UPDATE` phase based on the three values.
+Costumes now use HSV as the core color model. You can now set these properties directly. The agent color will be set automatically during the `SIM/VIS_UPDATE` phase based on the three values.
 
 All RGB and randomize colorization routines have been updated to set the HSV properties.
 
 The color feature properties make it easier to programmatically change color values without resorting to stack operations.
 
 #### Syntax
-`featProp Costume colorHue setTo <value>`
-`featProp Costume colorSaturation setTo <value>`
-`featProp Costume colorValue setTo <value>`
+
+`featProp Costume colorHue setTo <value>` `featProp Costume colorSaturation setTo <value>` `featProp Costume colorValue setTo <value>`
 
 where `<value>` is a number between 0 and 1.
 
-Since the properties are GVarNumbers, you can use any GVarNumber method.  
+Since the properties are GVarNumbers, you can use any GVarNumber method.
 
 #### Examples
 
-e.g. to darken, you might call
-`featProp Costume colorValue sub 0.1`
+e.g. to darken, you might call `featProp Costume colorValue sub 0.1`
 
-e.g. to set a random darken you might call (this will darken the color by anywhere between 0 and 0.2)
-`featProp Costume colorValue subRnd 0.2`
-
+e.g. to set a random darken you might call (this will darken the color by anywhere between 0 and 0.2) `featProp Costume colorValue subRnd 0.2`
 
 ---
 
 # `setColorize`
 
 ## Syntax
+
 `featCall Costume setColorize <red> <green> <blue>`
 
 where `<red>`, `<green>`, and `<blue>` are values between 0 and 1.
@@ -61,6 +78,7 @@ This will apply both a ColorOverlay at 50% alpha, and an AdjustmentFilter to the
 # `resetColorize`
 
 ## Syntax
+
 `featCall Costume resetColorize`
 
 This will remove the color overlay and adjustment filters and restore the sprite to its original colors.
@@ -68,82 +86,88 @@ This will remove the color overlay and adjustment filters and restore the sprite
 # `randomizeColor`
 
 #### Syntax
+
 `featCall Costume randomizeColor <red> <green> <blue>`
 
-This will **change** the **existing** colorized color of the sprite by a random +/- <red> <green> <blue> amount.  The color values allow you to control how much the color should deviate from the original color.
+This will **change** the **existing** colorized color of the sprite by a random +/- amount. The color values allow you to control how much the color should deviate from the original color.
 
 For example, if you have a green sprite, and you want to randomize ONLY the green levels, you could call:
-```
+
+```plaintext
 featCall Costume randomizeColor 0 1 0
 ```
-With this call green might be changed by as much as 1.0.  But red and blue would never be changed.
+
+With this call green might be changed by as much as 1.0. But red and blue would never be changed.
 
 On the other hand, if you have a green sprite, and want only small changes in red and blue, you could call:
-```
+
+```plaintext
 featCall Costume randomizeColor 0.2 0 0.2
 ```
-With this call green will never be changed, but red and blue might vary by as much as 0.2 in either direction.  e.g. if the sprite's red color was originally 0.5, the 0.2 randomization value might set it to as low as 0.3 and as high as 0.7.
+
+With this call green will never be changed, but red and blue might vary by as much as 0.2 in either direction. e.g. if the sprite's red color was originally 0.5, the 0.2 randomization value might set it to as low as 0.3 and as high as 0.7.
 
 You'll have to play with the values to determine what works best for a given sprite image.
-
 
 # `setColorizeHSV` method
 
 Colorizes the agent using Hue/Saturation/Value parameters.
 
 #### Syntax
+
 `featCall Costume setColorizeHSV <hue> <saturation> <value>`
 
 where `<hue>`, `<saturation>`, and `<value>` are numbers between 0 and 1.
-
-
 
 # `randomizeColorHSV` method
 
 Changes the existing colorization of the agent with a random value using Hue/Saturation/Value parameters.
 
-
 #### Syntax
+
 `featCall Costume randomizeColorHSV <hue> <saturation> <value>`
 
-where `<hue>`, `<saturation>`, and `<value>` are numbers between 0 and 1 representing the +/- range for random variation.  e.g. if `<hue>` was `0.2`, then the randomized color could have a hue of the current hue +/- 0.2.
+where `<hue>`, `<saturation>`, and `<value>` are numbers between 0 and 1 representing the +/- range for random variation. e.g. if `<hue>` was `0.2`, then the randomized color could have a hue of the current hue +/- 0.2.
 
 Notes:
-* Generally you'll want to set the color first, then use `randomizeColorHSV` to shift it.
-* To allow the full range of values, use a h/s/v of `1`.  To not allow any variation, use `0`.
 
+* Generally you'll want to set the color first, then use `randomizeColorHSV` to shift it.
+* To allow the full range of values, use a h/s/v of `1`. To not allow any variation, use `0`.
 
 # `colorHSVWithinRange` method
 
-Tests whether the two passed colors are within range of each other.  For example, this is used to see if a moth color matches the tree color it is resting on.
-
+Tests whether the two passed colors are within range of each other. For example, this is used to see if a moth color matches the tree color it is resting on.
 
 #### Syntax
+
 `featCall Costume colorHSVWithinRange <color1> <color2> <hue> <saturation> <value>`
 
 where
+
 * `<color1>` and `<color2>` are hex colors to be compared
-* `<hue>`, `<saturation>`, and `<value>` are numbers between 0 and 1 representing the +/- range for comparison.  e.g. if `<hue>` was `0.2`, and `<color1>` had a hue of `0.5` and `<color2>` had a hue of `0.7` then, `colorHSVWithinRange` would return true.  The test used is `<=` for each dimension, e.g. `Math.abs(<color1h> - <color2h>) <= <hue>`. 
+* `<hue>`, `<saturation>`, and `<value>` are numbers between 0 and 1 representing the +/- range for comparison. e.g. if `<hue>` was `0.2`, and `<color1>` had a hue of `0.5` and `<color2>` had a hue of `0.7` then, `colorHSVWithinRange` would return true. The test used is `<=` for each dimension, e.g. `Math.abs(<color1h> - <color2h>) <= <hue>`.
 
 This is most likely used in an `ifExpr` expression, e.g.:
-```
+
+```plaintext
   ifExpr {{ Moth.callFeatMethod('Costume', 'colorHSVWithinRange', Moth.prop.color.value, TreeTrunk.prop.color.value, 0.2, 1, 0.2)}} [[
     // make the moth invisilbe if the Moth color and TreeTrunk color are similar
     featProp Vision visionable setTo false
   ]]
 ```
+
 Notes:
-* To ignore a dimension, use `1`.  For example, calling `colorHSVWithinRange` with `1 1 1` would match all colors, while calling t with `1 1 0.2` would match any two colors that were within a `<value>` of 0.2.
+
+* To ignore a dimension, use `1`. For example, calling `colorHSVWithinRange` with `1 1 1` would match all colors, while calling t with `1 1 0.2` would match any two colors that were within a `<value>` of 0.2.
 * Using `0` for any h/s/v value would result in no colors ever matching.
-
-
 
 # How to Use It
 
 The colorize methods are all part of the Costume Feature.
 
 Example:
-```
+
+```plaintext
 # PROGRAM DEFINE
 useFeature Costume
 featCall Costume setCostume 'bee.json' 0
@@ -160,4 +184,4 @@ when Moth touches Mushroom [[
 ]]
 ```
 
-See !97
+See [!97](/stepsys/gem-step/gsgo/-/merge_requests/97)
