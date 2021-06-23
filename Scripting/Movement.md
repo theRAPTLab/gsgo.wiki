@@ -200,3 +200,16 @@ Sets a random position for an agent within a rectangle centered around 0,0.
 `featCall Movement setRandomStartPosition <width> <height>`
 
 where `<width>` and `<height>` define a rectangle centered on 0,0.  For example `featCall Movement setRandomStartPosition 100 100` will randomly place the agent somewhere within 50 units of 0,0.
+
+
+## `wanderUntilInside` method
+
+Agent will wander until their bounds are inside the bounds of the target agent type.
+
+#### Syntax
+
+featCall Movement wanderUntilInside <blueprint>
+
+where `<blueprint>` is the name of an agent blueprint, e.g. featCall Movement wanderUntilInside TreeFoliage
+
+The "isInside" test runs during Movement's FEATURES_THINK phase.  This test relies on the touch properties set by Touches.
