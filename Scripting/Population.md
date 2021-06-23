@@ -1,5 +1,35 @@
----
+See !108
+
+
 # METHODS
+
+
+## `spawnChild` method
+
+The `spawnChild` method will essentially clone an agent and then run an initScript on the clone.
+
+All `agent.prop` properties are copied, as are all agent Features and Feature properties (though this may need a little more testing to make sure there aren't weird interactions).
+
+NOTE the inferred agent context in the spawnScript is the child agent, not the parent.  The child's properties will have already been set to the parent properties before the script is run.  This is so you can mutate the parent color.
+
+NOTE the parent agent is not removed.
+
+#### Syntax
+`featCall Population spawnChild [[ <spawnScript> ]]`
+
+where `<spawnScript>` is a script that will run in the child agent's context.
+
+
+#### Example
+````
+      featCall Population spawnChild [[
+        // context is child agent
+        // spawn randomly darker
+        featProp Costume colorValue subRnd 0.5
+        prop x addRnd -50 50
+        prop y addRnd -50 50
+      ]]
+````
 
 ## `createAgent`
 The `createAgent` Population method will create a new agent from any Blueprint.
@@ -40,16 +70,16 @@ every 1 runAtStart [[
 
 
 
-# `removeAgent`
+## `removeAgent`
 The `removeAgent` Population method will remove agents on the stage, for example, if a predator eats a moth, this will remove the moth.
 
-## Syntax
+#### Syntax
 `featCall Population removeAgent`
 
 * The agent to be removed is the agent running the script.
 
 
-## How to Use It
+#### How to Use It
 1. `useFeature Population`
 2. Specify an existing agent to remove, e.g. `featCall Population removeAgent`
 
