@@ -3,7 +3,7 @@ See !104
 
 ## I. Set up Pozyx
 1. Set up your enterprise server.
-2. Set up wearable tags.  See [pozyx setup](https://gitlab.com/stepsys/gem-step/gsgo/-/wikis/Tracking/Pozyx-Setup) in the wiki for tag configuration settings.
+2. Set up wearable tags.  See [pozyx setup](https://gitlab.com/stepsys/gem-step/gsgo/-/wikis/Tracking/Pozyx-Enterprise-Setup) in the wiki for tag configuration settings.
 3. Verify that mqtt server is sending data locally.  
 
 You should be able to go to `https://app.pozyx.io/`, select "Visualization" and see your anchors and active tags moving around. 
