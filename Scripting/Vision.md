@@ -61,11 +61,19 @@ Default: `90`
 
 ## `sees` condition
 
-#### Syntax
-`when <blueprintA> sees <blueprintB> [[ ... ]]`
-where `<blueprint>` is the name of another blueprint, e.g. `Moth`.
+True when the target bounds is within the vision cone of the source agent.
 
-This is a `when` condition test.  It requires that `<blueprintA>` have the `Vision` feature, otherwise `<blueprintB>` will never be seen.
+#### Syntax
+`when <sourceBlueprint> sees <targetBlueprint> [[ ... ]]`
+where `<sourceBlueprint>` is the name of agent doing the seeing (e.g. "Predator"), and `<targetBlueprint> is the target being seen, (e.g. "Moth").
+
+This is a `when` condition test.  
+
+#### Requirements
+
+* `<sourceBlueprint>` must have the `Vision` feature
+* `<targetBlueprint>` must also have the `Vision` feature
+* `<targetBlueprint>` `visionable` property must be true
 
 
 ## `doesNotSee` condition
