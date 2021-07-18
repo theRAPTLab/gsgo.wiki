@@ -28,6 +28,7 @@
 * [Movement](Scripting/Movement)
 * [Physics](Scripting/Properties-and-Physics)
 * [Population](Scripting/Population) -- createAgent
+* [Timer](Scripting/Timer)
 * [Touches](Scripting/Touches)
 * [Vision](Scripting/Vision)
 
