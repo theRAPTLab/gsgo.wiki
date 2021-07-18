@@ -14,6 +14,10 @@
 ---
 
 #### Agent Properties
+* alpha -- see Costume
+* color -- see Costume
+* isInert
+* visible
 * [ZIndex](Scripting/ZIndex)
 
 #### GFeatures
