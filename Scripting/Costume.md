@@ -161,6 +161,61 @@ Notes:
 * To ignore a dimension, use `1`. For example, calling `colorHSVWithinRange` with `1 1 1` would match all colors, while calling t with `1 1 0.2` would match any two colors that were within a `<value>` of 0.2.
 * Using `0` for any h/s/v value would result in no colors ever matching.
 
+---
+
+# Color Scale
+
+Agent colors can be assigned to a predefined series of colors in a graded scale.  To use this feature, you need to:
+1. Define the colorscale: `intHSVColorScale`
+2. Set a Costume property: `colorScaleIndex`
+
+See !113 Mini-Rounds for a full example.
+
+
+## `initHSVColorScale` method
+
+This defines the color scale, setting the basic starting color values (HSV), the color dimension to vary across the scale, and the number of steps in the scale.
+
+Currently you can vary only one scale type.  e.g. you can vary `value` but you can't also vary `saturation` at the same time.
+
+#### Syntax
+`featCall Costume initHSVColorScale <baseHue> <baseSaturation> <baseValue> <type> <count>`
+
+where
+* `<baseHue> <baseSaturation> <baseValue>` defines the starting color of the scale.
+* `<type>` defines the color dimension to vary: `hue`, `saturation`, or `value`
+* `<count>` is the number of steps in the scale.
+
+#### Example
+```
+featCall Costume initHSVColorScale 0 0 1 'value' 11
+```
+This will create a scale of 11 gray values.  `0 0 1` is white, since there is no saturation and value is maxed. 
+
+
+
+## `colorScaleIndex` property
+
+To set the agent to a color in the scale, just set the `colorScaleIndex` property.  The corresponding color will be automatically applied during the `VIS_UPDATE` cycle.
+
+`colorScaleIndex` is a GVarNumber, so you can use GVar math.
+
+We implemented this as a featProperty so that you can easily do math with it.
+
+For example, this will set the agent to the 9th color in the scale.
+```
+featProp Costume colorScaleIndex setTo 9
+```
+
+For example, this will change the `colorScaleIndex` value by a random value up to +/-2.
+```
+featProp Costume colorScaleIndex addRnd -2 2 true
+```
+
+
+
+---
+
 # How to Use It
 
 The colorize methods are all part of the Costume Feature.
