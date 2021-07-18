@@ -21,7 +21,7 @@ These are convenience methods for adding and subtracting random values to GVarNu
 
 #### Syntax
 
-`addRnd` and `subRnd` can take 0, 1, or 2 values.
+`addRnd` and `subRnd` can take 0, 1, 2, or 3 values.
 
 `prop colorValue addRnd <min> <max> <toInteger>`
 
@@ -29,6 +29,9 @@ These are convenience methods for adding and subtracting random values to GVarNu
 
 
 where `<toInteger>` is a boolean.  When true, the resulting randomized number will be **rounded** to the nearest integer.
+
+
+#### Example
 
 
 * `addRnd`
@@ -43,9 +46,9 @@ where `<toInteger>` is a boolean.  When true, the resulting randomized number wi
 
    returns a value between the first (minimum) and second (maximum) values.  e.g. `prop energyLevel addRnd -50 50` would add a number between -50 and 50 to energyLevel.
 
+* `addRnd <min> <max> <toInteger>`
 
-#### Example
-
+   returns an **integer** value between the min and max.  NOTE to use integers, you MUST set min and max.
 
 In order to support integer random numbers, we've introduced a new flag that can be used with the GVarNumber random number routines.  Passing `true` will force the random number to be an integer.
 
