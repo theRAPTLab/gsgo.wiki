@@ -1,6 +1,13 @@
-See !92 !110
+See !92 !110 !113
 
-[[ TOC ]]
+---
+
+**TABLE OF CONTENTS**
+
+[[_TOC_]]
+
+---
+
 
 For this first pass, we are moving two properties from direct agent manipulation to Features: 
 1. text
@@ -12,7 +19,7 @@ To address this, the AgentWidgets feature handles updating the visual UI every c
 
 ---
 
-## Setting Text
+# Text
 
 ##### Feature Properties
 * `text`
@@ -54,7 +61,7 @@ Now, whenever energyLevel changes, the text will automatically change, and there
 
 ---
 
-## Setting Meters
+# Meters
 
 ##### Feature Properties
 * `meter` -- number between 0 and 1
@@ -142,3 +149,25 @@ Use this agent property set a large size for the Meter or the Line Graph.
 #### Syntax
 
 `featProp AgentWidgets isLargeGraphic setTo true`
+
+---
+
+# Dialog
+
+
+## `showMessage` method
+
+`showMessage` will display a message in a popup modal dialog window with an "OK" button.
+
+If you send multiple messages before the user has clicked OK, each subsequent message will appear on a separate line in the dialog window.
+
+NOTE: No formatting is allowed in the message.  If you want separate lines, send a second message.
+
+#### Syntax
+`featCall AgentWidgets showMessage '<string>'`
+
+where `<string>` is your message.
+
+#### Example
+`featCall AgentWidgets showMessage 'Hello World'`
+
