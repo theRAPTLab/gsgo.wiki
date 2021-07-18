@@ -17,6 +17,8 @@ Rounds use a special Rounds timer that is defined at the project level and handl
 
 ## `stopRound` method
 
+See !113
+
 You can stop a running round via script using the `stopRound` method.
 
 For example, a Predator might need to stop the round after it eats all the prey.
