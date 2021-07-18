@@ -1,13 +1,22 @@
 #### Overview
 * [Working with GemScript](Scripting/Working-With-GemScript)
 
+---
+
 #### Numbers
 * [Number Methods](Scripting/Number-Methods) -- addRnd, subRnd
+
+---
+
+#### Project Definition
+* [Rounds](Scripting/Rounds) -- Defining simulation rounds
+
+---
 
 #### Agent Properties
 * [ZIndex](Scripting/ZIndex)
 
-#### Features
+#### GFeatures
 * [Global](Scripting/Global) -- global props
 * [AgentWidgets](Scripting/AgentWidgets) -- text, meter
 * [Costume](Scripting/Costume) -- setColorize
