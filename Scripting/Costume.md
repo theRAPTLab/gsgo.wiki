@@ -2,25 +2,7 @@ See [!108](/stepsys/gem-step/gsgo/-/merge_requests/108)
 
 **COSTUME FEATURE CONTENTS**
 
-* [flipX and flipY property](#flipx-and-flipy-property)
-  * [Syntax](#syntax)
-  * [To Use](#to-use)
-  * [colorHue, colorSaturation, colorValue property](#colorhue-colorsaturation-colorvalue-property)
-    * [Syntax](#syntax-1)
-    * [Examples](#examples)
-* [setColorize](#setcolorize)
-  * [Syntax](#syntax-2)
-* [resetColorize](#resetcolorize)
-  * [Syntax](#syntax-3)
-* [randomizeColor](#randomizecolor)
-  * [Syntax](#syntax-4)
-* [setColorizeHSV method](#setcolorizehsv-method)
-  * [Syntax](#syntax-5)
-* [randomizeColorHSV method](#randomizecolorhsv-method)
-  * [Syntax](#syntax-6)
-* [colorHSVWithinRange method](#colorhsvwithinrange-method)
-  * [Syntax](#syntax-7)
-* [How to Use It](#how-to-use-it)
+[[_TOC_]]
 
 ---
 
