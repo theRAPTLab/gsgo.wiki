@@ -49,5 +49,5 @@ where `<toInteger>` is a boolean.  When true, the resulting randomized number wi
 
 In order to support integer random numbers, we've introduced a new flag that can be used with the GVarNumber random number routines.  Passing `true` will force the random number to be an integer.
 
-e.g. `colorScaleIndex addRnd -2 2` might result in adding 1.8593234
-e.g. `colorScaleIndex addRnd -2 2 true` might result in rounding up 1.8593234 to 2.
+* e.g. `colorScaleIndex addRnd -2 2` might result in adding 1.8593234
+* e.g. `colorScaleIndex addRnd -2 2 true` might result in rounding up 1.8593234 to 2.
