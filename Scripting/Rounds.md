@@ -3,6 +3,8 @@
 
 Mini-Rounds support was built for the Moths activity.  It involves MANY features scattered across the system.
 
+See !113 Mini-Rounds for testing procedure.
+
 ---
 
 # Rounds
