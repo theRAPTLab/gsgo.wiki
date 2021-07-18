@@ -31,7 +31,7 @@ where `<spawnScript>` is a script that will run in the child agent's context.
       ]]
 ````
 
-## `createAgent`
+## `createAgent` method
 The `createAgent` Population method will create a new agent from any Blueprint.
 
 #### Syntax
@@ -70,7 +70,7 @@ every 1 runAtStart [[
 
 
 
-## `removeAgent`
+## `removeAgent` method
 The `removeAgent` Population method will remove agents on the stage, for example, if a predator eats a moth, this will remove the moth.
 
 #### Syntax
@@ -108,3 +108,45 @@ NOTES:
 
 * Note that this script is in `Predator`, but the `Moth` has to have added the `Population` feature.
 * The idea behind `every` is to delay the removal by 2 seconds so have to hold the position and it doesn't immediately disappear.  This becomes especially important with jittery PTrack inputs.
+
+
+---
+
+
+## `agentsForEach` method
+
+`agentsForEach` allows you to iterate over all agents of a given blueprint.  This is primarily intended for use in round scripts (`initScript` and `endScript`).
+
+NOTE: `agentsForEach` only operates on non-Inert agents.  It skips over inert agents.
+
+#### Syntax
+`featCall Population agentsForEach <blueprint> [[ <script> ]]`
+
+Where `<blueprint>` is a blueprint name, e.g. "Moth", and `<script>` is the GEMSCRIPT you want to run on each agent.
+
+#### Example
+This will darken all the non-inert TreeFoliage objects as part of an `initScript`.
+```
+featCall Population agentsForEach TreeFoliage [[
+  featProp Costume colorValue sub 0.1
+]]
+```
+
+## `getActiveAgentsCount` method
+
+Returns the number of active (non-inert) agents of a particular blueprint type.
+
+#### Syntax
+`featCall Population getActiveAgentsCount <blueprint>`
+
+where `<blueprint>` is the name of a blueprint, e.g. "Moth".
+
+Since this returns a value, most likely you'd use it in an `ifExpr`.  See the example below.
+
+#### Example
+```
+// Stop sim if no more agents
+ifExpr {{ Moth.callFeatMethod('Population', 'getActiveAgentsCount', 'Moth') < 1 }} [[
+  featCall Predator.Timer stopRound
+]]
+```
