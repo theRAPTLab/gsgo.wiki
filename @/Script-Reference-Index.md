@@ -1,3 +1,6 @@
+GENERAL TIP: Search merge requests for documentation of scripting in context.
+
+
 #### Overview
 * [Working with GemScript](Scripting/Working-With-GemScript)
 
