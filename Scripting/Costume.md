@@ -1,10 +1,13 @@
 See [!108](/stepsys/gem-step/gsgo/-/merge_requests/108)
 
-**COSTUME FEATURE CONTENTS**
+---
+
+**TABLE OF CONTENTS**
 
 [[_TOC_]]
 
 ---
+
 
 # `flipX` and `flipY` property
 
