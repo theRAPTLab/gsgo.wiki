@@ -1,9 +1,12 @@
 See !108
 
-** TABLE OF CONTENTS**
+---
+
+**TABLE OF CONTENTS**
 
 [[_TOC_]]
 
+---
 
 # METHODS
 
