@@ -1,6 +1,13 @@
 See !110
 
+---
+
+**TABLE OF CONTENTS**
+
 [[_TOC_]]
+
+---
+
 
 # `setToRnd` method
 
