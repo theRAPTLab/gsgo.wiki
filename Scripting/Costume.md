@@ -8,6 +8,20 @@ See [!108](/stepsys/gem-step/gsgo/-/merge_requests/108)
 
 ---
 
+# Overview
+
+## Color
+
+There are three color systems: RGB, HSV, and a ColorScale.
+
+* Color is stored in the Costume Feature as HSV.
+* RGB is converted to HSV during the update loop.
+* ColorScale color is also set during the update loop (the color is applied directly rather than converting through RGB).
+
+During the update loop the Feature color HSV properties are converted to a HEX/RGB color value and the `agent.prop.color` property is set to the color.
+
+
+---
 
 # `flipX` and `flipY` property
 
