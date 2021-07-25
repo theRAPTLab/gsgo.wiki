@@ -40,7 +40,15 @@ graph TD
 
 ## `useFeature Cursor`
 
-Making a character controllable via a cursor is very simple.  Just add `useFeature Cursor` to the character's blueprint.  This will automatically inject the special Cursor blueprint and make the character available for control by a cursor.
+Making a character controllable via a cursor is very simple.  
+
+1. Add `useFeature Cursor` to the character's blueprint.  
+
+This will automatically inject the special Cursor blueprint and make the character available for control by a cursor.
+
+2. Remove `isPozyxControllable` for the agent if it's set.
+
+Otherwise when they appear as a pozyx tag, they will automatically be directly assigned to the agent.
 
 Multiple blueprints per project may enable Cursor use.  e.g. you an enable cursors for both Moths and Predators.  With Pozyx's reliable ID, retaining the connection between a cursor and a character is fairly solid.  PTrack might be problematic.
 
