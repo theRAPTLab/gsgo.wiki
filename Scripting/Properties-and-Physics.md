@@ -12,7 +12,11 @@ If you want to use `touches`, you need to use the Physics feature:
    * `scale`
    * `scaleY`
 
+---
 
+[[_TOC_]]
+
+---
 
 #### Example
 
