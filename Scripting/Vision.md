@@ -2,26 +2,7 @@ See [!114](/stepsys/gem-step/gsgo/-/merge_requests/114)
 
 ---
 
-**TABLE OF CONTENTS**
-
-* [Vision Feature](#vision-feature)
-  * [How Vision Works](#how-vision-works)
-  * [visionable property](#visionable-property)
-    * [Syntax](#syntax)
-  * [monitor method](#monitor-method)
-    * [Syntax](#syntax-1)
-  * [viewDistance property](#viewdistance-property)
-    * [Syntax](#syntax-2)
-  * [viewAngle property](#viewangle-property)
-    * [Syntax](#syntax-3)
-  * [setViewDistance method (deprecated)](#setviewdistance-method-deprecated)
-  * [setViewAngle method (deprecated)](#setviewangle-method-deprecated)
-  * [sees condition](#sees-condition)
-    * [Syntax](#syntax-4)
-    * [Requirements](#requirements)
-  * [doesNotSee condition](#doesnotsee-condition)
-    * [Syntax](#syntax-5)
-  * [Simple Example](#simple-example)
+[[_TOC]]
 
 ---
 
