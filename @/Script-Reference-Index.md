@@ -24,6 +24,9 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 * visible
 * [ZIndex](Scripting/ZIndex)
 
+#### Cross-Feature Techniques
+* [Camouflage](Scripting/Camouflage)
+
 #### GFeatures
 * [Global](Scripting/Global) -- global props
 * [AgentWidgets](Scripting/AgentWidgets) -- text, meter
