@@ -1,3 +1,8 @@
+See !116 (among others)
+---
+[[_TOC_]]
+---
+
 # Non-Physics Conditions
 
 These do not rely on Physics.
@@ -58,3 +63,13 @@ This will fire once when the two agents stop touching each other.  They were tou
 
 
 
+## `seesCamouflaged` condition
+
+Returns true if the source agent can detect the target agent's color against the target agent's background agent.
+If the target agent's color is too similar to the target agent's background agent color then the target agent is not seen.
+
+Set the source agent's `color*DetectionThreshold` Vision properties to set the detection threshold.
+
+#### Syntax
+
+`when Predator seesCamouflaged Moth`
