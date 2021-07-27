@@ -1,3 +1,8 @@
+See !116 (among others)
+---
+[[_TOC_]]
+---
+
 # Overview
 
 In general, there are two ways to move a character:
@@ -215,3 +220,23 @@ featCall Movement wanderUntilInside <blueprint>
 where `<blueprint>` is the name of an agent blueprint, e.g. featCall Movement wanderUntilInside TreeFoliage
 
 The "isInside" test runs during Movement's FEATURES_THINK phase.  This test relies on the touch properties set by Touches.
+
+
+## `seekNearestVisibleColor`
+
+Like `seekNearestVisible`, this will tell an agent to seek the nearest non-camouflaged agent of the specified blueprint type.
+
+Set the `color*DetectionThreshold` Vision values of the viewing agent before using this.  These thresholds determine the level of color difference necessary before a color can be discerned against a background.
+
+#### Requires
+
+* Physics
+* Touches
+* Costume
+* Vision
+
+#### Syntax
+
+`featCall Movement seekNearestVisibleColor <blueprint>`
+
+where `<blueprint>` is a blueprint name, e.g. `Moth`.
