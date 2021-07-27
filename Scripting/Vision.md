@@ -2,7 +2,7 @@ See [!114](/stepsys/gem-step/gsgo/-/merge_requests/114)
 
 ---
 
-[[_TOC]]
+[[_TOC_]]
 
 ---
 
