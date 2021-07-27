@@ -269,3 +269,58 @@ ifExpr {{ Moth.callFeatMethod('Population', 'getActiveAgentsCount', 'Moth') < 1 
 ]]
 ```
 
+---
+
+# Rounds SETUP via UI
+
+See !117
+
+This implements a VERY ROUGH UI for editing the parameters for pre-defined rounds.  The focus of the functionality is providing students with a UI to tweak existing parameters for a round.  It's ugly but functional.
+
+---
+
+## To Test
+
+1. `git fetch && get checkout dev-bl/rounds-edit`
+2. `npm run bootstrap && npm run gem`
+3. Go to `http://localhost/app/main?model=moths-sandbox`
+4. Click on "SETUP"
+5. The rounds editor should appear in the upper left.  You should see two rounds you can edit.
+
+You can change any value, save it, and see the results with the next round.
+
+For example:
+
+6. Change "time" to 5
+7. Click "SAVE"
+8. Click "PREP ROUND" and the time should update to show 5 seconds.
+9. Click "START ROUND" to play the round.  The round should only play for 5 seconds.
+
+You can change other parameters the same way.
+
+Try modifying the intro and outScripts to handle different conditions.
+
+
+
+
+---
+
+## Parameters
+
+* label -- A human-friendly label.  This is only used in the "EDIT ROUNDS" UI to help you remember what the round is about.
+* time -- Number of seconds to run for the round.
+* intro -- A short message that will be displayed when the user clicks "PREP ROUND"
+* outro -- A short message that will be dsiplayed when the round ends.
+* introScript -- A GEMSCRIPT that will run when the round is initialized when the user clicks "PREP ROUND".  Use this to clean up old agents from the previous round and generate/mutate new agents.
+* outScript -- A GEMSCRIPT that will run when the round ends.  Do any post-round processing here.  NOTE: Don't reset agents yet if you want students to review existing agent conditions -- use the introScript for that.
+
+
+
+## Limitations
+
+* You cannot add new rounds via the UI. -- To add a new round, edit the script in the project file.
+* You cannot add new script lines via the UI. -- To add a new script line, edit the script in the project file.
+* You cannot change the existing script lines beyond changing `prop` and `featProp` keywords.
+* Currently, any nested script lines (e.g. in an `when` or `ifExpr` condition) can not be edited as well.  Hopefully this will be fixed with #233 
+* The UI is very rough -- it's a small panel and can be difficult to navigate to view all of the information hidden in it.  We will adjust this in a future pass if we have time.  The current goal was to get something operational out the door.
+* As with the rest of the ScriptEditor, script changes are not currently saved to a database.
