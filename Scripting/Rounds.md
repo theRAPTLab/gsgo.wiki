@@ -275,14 +275,12 @@ ifExpr {{ Moth.callFeatMethod('Population', 'getActiveAgentsCount', 'Moth') < 1 
 
 See !117
 
-This implements a VERY ROUGH UI for editing the parameters for pre-defined rounds.  The focus of the functionality is providing students with a UI to tweak existing parameters for a round.  It's ugly but functional.
+You can edit a previously-defined round using the Main SETUP editor.  This is rudimentary functionality for students to be able to edit how rounds are run.  The focus of the functionality is providing students with a UI to tweak existing parameters for a round.  It's ugly but functional.
 
 ---
 
 ## To Test
 
-1. `git fetch && get checkout dev-bl/rounds-edit`
-2. `npm run bootstrap && npm run gem`
 3. Go to `http://localhost/app/main?model=moths-sandbox`
 4. Click on "SETUP"
 5. The rounds editor should appear in the upper left.  You should see two rounds you can edit.
