@@ -117,50 +117,18 @@ See [Conditions](Scripting/Conditions#lasttouches-condition)
 
 ---
 
-## `colorHueDetectionThreshold` property
-## `colorSaturationDetectionThreshold` property
-## `colorValueDetectionThreshold` property
-
-Sets the threshold for color detection.  Agent colors are detectable against a background color if the difference between the agent color and the background color is greater than the threshold value.
-
-NOTE: This uses the Agent's Costume and the target Agent's background Agent `color` property.  It does NOT detect a sprite's color by sampling the spritesheet/image.
-
-The default value is 0, which will match any value, so detection is always possible.
-
-The detection uses difference `<=` threshold.  So if the difference is 0.2 and the threshold is set to 0.2, the difference does NOT exceed the threshold and the color is NOT detected.
-
-These are all GVarNumbers, sop use the `setTo` and `value` methods to interact with them.
+## `getTouchingAgent` method
 
 #### Syntax
 
-`featProp Vision colorHueDetectionThreshold setTo <value>`
+`featCall Touches getTouchingAgent <touchType>`
 
-where `<value>` is a number from 0 to 1.
+will return the first agent that passes the `<touchType>` type test relative to this agent.
 
+TouchTypes include:
+* `c2c` -- center to center
+* `c2b` -- center to bounds
+* `b2b` -- bounds to bounds (any edge touching another edge)
+* `binb` -- bounds in bounds (first agent inside second agent)
 
-## `isCamouflaged` method
-
-The `isCamouflaged` method returns true if the target agent can not be detected against the background color.
-
-NOTE: You shouldn't need to use this method.  This is mostly a private method.
-
-```mermaid
-graph TD
-    A[Agent:Predator] -->|vision| B[Agent:Moth]
-    B --> |touches:bounds-in-bounds| C[Agent:Tree]
-```
-
-#### Syntax
-
-`featCall Vision isCamouflaged <backgroundColor> <hueRange> <saturationRange> <valueRange>`
-
-where
-
-* `<backgroundColor>` is a number 
-* `<hueRange>` is a number between 0 and 1
-* `<saturationRange>` is a number between 0 and 1
-* `<valueRange>` is a number between 0 and 1
-
-If the difference between the agent color H/S/V and the backgroundColor H/S/V is within the H/S/V range, then the agent is considered camouflaged.
-
-In general, this is used by Vision feature itself in `m_IsTargetColorVisible` to determine the visibility of a target agent.  While it can be used in an `ifExpr`, use it with careful consideration as it tests the current agent's color against the background color.  In most cases you'll be wanting to test some other target agent and against an arbitrary background color, which is set automatically via `m_IsTargetColorVisible`
+This is primarily used by Vision's `m_IsTargetColorVisible` call to get the background agent of the target.
