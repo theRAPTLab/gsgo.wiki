@@ -28,6 +28,9 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 * [Camouflage](Scripting/Camouflage)
 
 #### GFeatures
+
+[GFeatures Overview](Scripting/Features) -- General Principles
+
 * [Global](Scripting/Global) -- global props
 * [AgentWidgets](Scripting/AgentWidgets) -- text, meter
 * [Costume](Scripting/Costume) -- setColorize
