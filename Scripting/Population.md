@@ -157,3 +157,38 @@ ifExpr {{ Moth.callFeatMethod('Population', 'getActiveAgentsCount', 'Moth') < 1 
   featCall Predator.Timer stopRound
 ]]
 ```
+
+
+---
+
+## `targetPopulationSize` property
+
+## `populatebySpawning` method
+
+Typically used during Rounds Prep to spawn agents for the simulation.
+
+The number of agents spawned is set by the `targetPopulationSize` Population property.
+
+New agents are spawned by cloning any existing agents.
+
+#### Syntax
+```
+featCall Population populateBySpawning <blueprint> [[ <initScript> ]]
+```
+
+Where `<blueprint>` is the name of a blueprint, e.g. "Moth", and `<initScript>` is a gemscript that will be run by the newly created agent.
+
+#### Example
+
+```
+// Round Init Script
+featProp Population targetPopulationSize setTo 10
+featCall Population populateBySpawning Moth [[
+  prop x addRnd -64 64
+  prop y addRnd -64 64
+  featProp Costume colorScaleIndex addRnd -1 1 true
+  // update color index label
+  featPropPush Costume colorScaleIndex
+  featPropPop AgentWidgets text
+]]
+```
