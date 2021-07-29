@@ -174,3 +174,17 @@ where
 If the difference between the agent color H/S/V and the backgroundColor H/S/V is within the H/S/V range, then the agent is considered camouflaged.
 
 In general, this is used by Vision feature itself in `m_IsTargetColorVisible` to determine the visibility of a target agent.  While it can be used in an `ifExpr`, use it with careful consideration as it tests the current agent's color against the background color.  In most cases you'll be wanting to test some other target agent and against an arbitrary background color, which is set automatically via `m_IsTargetColorVisible`
+
+## `canSeeColorOfAgent` method
+
+Checks to see if agent can see the color of the target agent against its background agent (an agent that it is in side of using the binb test).
+
+This uses the `color*DetectionThreshold` values to determine visibility.
+
+See 5583efa7894e84f5a5d6449557e6eb078c27ac34
+
+#### Syntax
+
+`featCall Vision canSeeColorOfAgent <target>`
+
+Where `<target>` is a target agent.  
