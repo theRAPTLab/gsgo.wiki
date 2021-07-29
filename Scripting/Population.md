@@ -171,6 +171,8 @@ The number of agents spawned is set by the `targetPopulationSize` Population pro
 
 New agents are spawned by cloning any existing agents.
 
+See 5b9bd687c5661fedeee3212c355128d4b4f382e6
+
 #### Syntax
 ```
 featCall Population populateBySpawning <blueprint> [[ <initScript> ]]
@@ -192,3 +194,18 @@ featCall Population populateBySpawning Moth [[
   featPropPop AgentWidgets text
 ]]
 ```
+
+---
+
+## `releaseAllAgents` method
+
+Used to release all agents from cursors.  Typically used in a round `initScript` after a round is completed and you're preparing for a new round.
+
+You can also release after a round is stopped if you want student-controlled cursors to stop moving agents around.
+
+#### Syntax
+
+`featCall Popuation releaseAllAgents`
+
+
+See 9a6c1094c24b7ffb31b510b16f6091a0b38f0e5e
