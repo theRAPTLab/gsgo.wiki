@@ -8,6 +8,7 @@
 * [ScriptEngine Concepts](Script Engine/Engine-Concepts)
 * * [Compiler Overview](Script Engine/Compiler-Overview)
 * * [Compiler Keyword Cookbook](Scripting/Keyword-Cookbook)
+* * [Ben's Compiler Notes to Self](Script Engine/Bens-Compiler-Notes)
 * * [Feature Development](Script-Engine/Feature-Development)
 * [Display Systems](Developer/Display-Systems) 
 * [Input Systems](Developer/Input-Systems)
