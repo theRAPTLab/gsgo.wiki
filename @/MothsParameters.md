@@ -16,7 +16,7 @@ Then, in the end script, we show the alive/dead moths on top and bottom of the s
 
 Then, screen capture and save for comparison across runs.
 
-Parameters for kids to change in this activity:
+**Parameters for kids to change in this activity:**
 
 1. Color of the tree trunks
 2. Number of moths
