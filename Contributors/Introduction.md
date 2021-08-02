@@ -39,6 +39,13 @@ When you work, always work on a branch, never directly on `dev` or `master`.
 
 When your feature is completed and accepted via the Merge Request, the branch can be deleted.
 
+### 5a. Branches should be prefixed
+
+When you create a branch, always add a `dev-<initials>` to your branch name.  SourceTree and gitLab will automatically group these branches together under a folder.
+
+e.g. `dev-bl/script-feature`
+
+This helps keep the top level of git branch tree clean.
 
 
 ### 6. New Features should be merged into `dev` via a Merge Request
