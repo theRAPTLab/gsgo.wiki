@@ -42,7 +42,7 @@ We originally thought of having the “Myths” be participants and actively cha
 
 The AI predators enter the picture 60 seconds after the start of the round, so there’s time pressure to get your Moths hidden.  Predators feed until they’ve eaten ½ of the population or time runs out.  Then, we see the results, make distributions by telling the teacher what to drag where, take a screencapture and put in Google Doc, and then repeat.
 
-Parameters for kids to change in this activity:
+**Parameters for kids to change in this activity:**
 
 1. Color of the tree trunks
 2. Number of moths
@@ -59,30 +59,22 @@ This goal is operationalized as a challenge, where groups see how ‘far’ they
 
 For this activity we’ll have. (all of these done 8/1)
 
-1)	A standard timer that is the competition time – perhaps 200 ticks
-
-2)	A setup like that of Activity One.
-
-3)	Smaller moths so we can have more.
-
-4)	Predators should wait for the first 10 seconds to allow hiding.
+1. A standard timer that is the competition time – perhaps 200 ticks
+2. A setup like that of Activity One.
+3. Smaller moths so we can have more.
+4. Predators should wait for the first 10 seconds to allow hiding.
 
 As of 8/1 Still need to think about
 
-5)	A measure of where we are to determine the ‘score’ – this has to be negotiated.
+5. A measure of where we are to determine the ‘score’ – this has to be negotiated.
+6. Representational agents – one large meter for each of the color-indices between 2 and 10.  NOTE: Where on the screen can we put these?  Is it possible to place meters BELOW the virtual stage?
 
-6)	Representational agents – one large meter for each of the color-indices between 2 and 10.  Where on the screen can we put these?  Is it possible to place meters BELOW the virtual stage?
 
-Parameters for kids to change in this activity:
+**Parameters for kids to change in this activity:**
 
-1)	Number of moths – annoying that it is not easy to determine how to make this a parameter
-
-2)	Range of colors the moths begin at.
-
-3)	Number of predators – annoying that it is not easy to determine how to make this a parameter
-
-4)	Speed of predators – ok: in Blueprint; add an agent property to control; hopefully we can then use it with freaking prop push/pop
-
-5)	Rate of change of the tree colors – ok: in Blueprint, add an agent property.  Figure out how to use with prop push/pop.
-
-6)	Mutation rate of the moths – mm. this is a little sketchy, since it’s quantized now as colorIndex.  If this is necessary, we could set colorValue directly and not use index.
+1. Number of moths – annoying that it is not easy to determine how to make this a parameter
+2. Range of colors the moths begin at.
+3. Number of predators – annoying that it is not easy to determine how to make this a parameter
+4. Speed of predators – ok: in Blueprint; add an agent property to control; hopefully we can then use it with freaking prop push/pop
+5. Rate of change of the tree colors – ok: in Blueprint, add an agent property.  Figure out how to use with prop push/pop.
+6. Mutation rate of the moths – mm. this is a little sketchy, since it’s quantized now as colorIndex.  If this is necessary, we could set colorValue directly and not use index.
