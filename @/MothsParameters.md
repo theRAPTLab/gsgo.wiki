@@ -51,7 +51,7 @@ The AI predators enter the picture 60 seconds after the start of the round, so t
 2. Number of moths
 3. Range of colors the moths begin at
 4. Mutation rate of the offspring
-
+For 1-3 to be user-changeable, we need to make initialization programmatic rather than instance-literal.  For 4, I think it's sufficient to have 0, 1, 2 for +/- independently.  To do this, I need to be able to feed in TWO 'push-ed' values to the addRnd somehow.
 ---
 ---
 
@@ -76,12 +76,12 @@ As of 8/1 Still need to think about
 
 **Parameters for kids to change in this activity:**
 
-1. Number of moths – annoying that it is not easy to determine how to make this a parameter
+1. Number of moths – need to make initialization programmatic rather than instance-literal
 2. Range of colors the moths begin at.
-3. Number of predators – annoying that it is not easy to determine how to make this a parameter
-4. Speed of predators – ok: in Blueprint; add an agent property to control; hopefully we can then use it with freaking prop push/pop
-5. Rate of change of the tree colors – ok: in Blueprint, add an agent property.  Figure out how to use with prop push/pop.
-6. Mutation rate of the moths – mm. this is a little sketchy, since it’s quantized now as colorIndex.  If this is necessary, we could set colorValue directly and not use index.
+3. Number of predators – need to make initialization programmatic rather than instance-literal
+4. Speed of predators – Speed added as a changeable predator property.
+5. Rate of change of the tree colors – Rate added as a changeable tree-trunk property.
+6. Mutation rate of the moths – For this I think it's sufficient to have 0, 1, 2 for +/- independently.  To do this, I need to be able to feed in TWO 'push-ed' values to the addRnd somehow.
 
 ---
 ---
