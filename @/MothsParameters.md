@@ -21,6 +21,7 @@ Then, screen capture and save for comparison across runs.
 1. Color of the tree trunks
 2. Number of moths
 3. Range of colors the moths begin at
+
 Currently these are all done via INSTANCES at initialization.  Programmatically, algorithmically creating instances is the way to achieve each of these student-changeable features.  But this could also be done in the MAP editor, laboriously.
 NOTE:  originally, we thought to make predatorvision an editable trait.  But interactions with the system felt different from what we anticipated, with the result that this is not a  direction we felt we could pursue.
 
@@ -51,6 +52,7 @@ The AI predators enter the picture 60 seconds after the start of the round, so t
 2. Number of moths
 3. Range of colors the moths begin at
 4. Mutation rate of the offspring
+
 The first 3 are currently done by instances - see comment at top of js file for Act 1.
 For the last one I think it's sufficient to have 0, 1, 2 for +/- independently.
     To do this, I need to be able to feed in TWO 'push-ed' values to the addRnd somehow.
@@ -85,7 +87,7 @@ As of 8/1 Still need to think about
 3. Number of predators – need to make initialization programmatic rather than instance-literal
 4. Speed of predators – Speed added as a changeable predator property.
 5. Rate of change of the tree colors – Rate added as a changeable tree-trunk property.
-6. Mutation rate of the moths – For this I think it's sufficient to have 0, 1, 2 for +/- independently.  To do this, I need to be able to feed in TWO 'push-ed' values to the addRnd somehow.
+6. Mutation rate of the moths – For this I think it's sufficient to have 0, 1, 2 for +/- independently.  To do this, I need to be able to feed in TWO 'push-ed' values to the addRnd somehow. //I THINK I COULD JUST DO THIS IN TWO STEPS GETTING AT THE UNDERLYING VARIABLE, but it would require working in two javascript exprPush {{}} blocks.
 
 ---
 ---
