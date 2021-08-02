@@ -43,7 +43,7 @@ Myths can be pozyx or character controlled, so testing is possible without badge
 
 We originally thought of having the “Myths” be participants and actively chased by the predators, but things got mixed up about how to do multiple rounds, and we saw that it took VERY long (and was instructionally unproductive) to have the phase where students re-picked up moths.  With the current design, there are no cursors.
 
-The AI predators enter the picture 60 seconds after the start of the round, so there’s time pressure to get your Moths hidden.  Predators feed until they’ve eaten ½ of the population or time runs out.  Then, we see the results, make distributions by telling the teacher what to drag where, take a screencapture and put in Google Doc, and then repeat.
+The AI predators enter the picture 60 seconds after the start of the round, so there’s time pressure to get your Moths hidden.  Predators feed until they’ve eaten ½ of the population or time runs out.  Then, we see the results, make distributions by telling the teacher what to drag where, take a screencapture and put in Google Doc, and then repeat.  There are 5 rounds, as this was long enough for the phenomenon to be visible in Ben's version of the activity.
 
 **Parameters for kids to change in this activity:**
 
