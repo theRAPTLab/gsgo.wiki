@@ -27,7 +27,7 @@ NOTE:  originally, we thought to make predatorvision an editable trait.  But int
 ---
 ---
 
-**Activity 2:  Over generations, moths’ differential survival affects the color of the population.**
+***Activity 2:  Over generations, moths’ differential survival affects the color of the population.***
 
 Activity 2 is a multi-round activity in which students play the role of MOTHS.
 
@@ -55,7 +55,7 @@ The AI predators enter the picture 60 seconds after the start of the round, so t
 ---
 ---
 
-**Activity 3:  Engineering Challenge: Maximize the Rate of Adaptation of the Moth Population.**
+***Activity 3:  Engineering Challenge: Maximize the Rate of Adaptation of the Moth Population.***
 
 Activity 3 is a pure-AI agent activity, in which groups of students manipulate features and characteristics of the changing environment, to get a sense of their relation. The goal is to understand the interactions between predation and adaptation, over time.
 
