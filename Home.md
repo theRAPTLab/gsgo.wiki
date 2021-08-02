@@ -6,3 +6,6 @@ The **GEM-STEP Foundation Wiki** describes how to install, operate, and modify t
 * [Tracking Setup](@/Tracking-Index) -- Pozyx, PTrack notes
 
 Note: Try clicking **View All Pages** on the right sidebar if you can't find something you thought was here.
+
+
+* [Moth Activities Editable Parameters] - for the 3 moths activities, what values do we want kids to be able to change.
