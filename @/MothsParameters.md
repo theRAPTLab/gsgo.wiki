@@ -70,7 +70,7 @@ For this activity we’ll have. (all of these done 8/1)
 
 As of 8/1 Still need to think about
 
-5. A measure of where we are to determine the ‘score’ – this has to be negotiated.
+5. A measure of where we are to determine the ‘score’ – this has to be negotiated in the classroom - and ideally we can be ready to show any representation the kids invent.
 6. Representational agents – one large meter for each of the color-indices between 2 and 10.  NOTE: Where on the screen can we put these?  Is it possible to place meters BELOW the virtual stage?
 
 
