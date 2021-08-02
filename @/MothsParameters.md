@@ -1,4 +1,4 @@
-***Activity 1:  Moths seem to gain survival benefit when they 'match' with their environment.***
+***Activity 1:  Moths are discovered to gain survival benefit when they 'match' with their environment.***
 
 Activity 1 is a one-round embodied activity (students embodying predators), and it has an "init" and "end" script.
 
