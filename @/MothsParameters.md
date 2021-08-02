@@ -22,6 +22,9 @@ Then, screen capture and save for comparison across runs.
 2. Number of moths
 3. Range of colors the moths begin at
 
+NOTE:  originally, we thought to make predatorvision an editable trait.  But interactions with the system felt different from what we anticipated, with the result that this is not a  direction we felt we could pursue.
+
+---
 ---
 
 **Activity 2:  Over generations, moths’ differential survival affects the color of the population.**
@@ -49,6 +52,7 @@ The AI predators enter the picture 60 seconds after the start of the round, so t
 3. Range of colors the moths begin at
 4. Mutation rate of the offspring
 
+---
 ---
 
 **Activity 3:  Engineering Challenge: Maximize the Rate of Adaptation of the Moth Population.**
@@ -78,3 +82,6 @@ As of 8/1 Still need to think about
 4. Speed of predators – ok: in Blueprint; add an agent property to control; hopefully we can then use it with freaking prop push/pop
 5. Rate of change of the tree colors – ok: in Blueprint, add an agent property.  Figure out how to use with prop push/pop.
 6. Mutation rate of the moths – mm. this is a little sketchy, since it’s quantized now as colorIndex.  If this is necessary, we could set colorValue directly and not use index.
+
+---
+---
