@@ -2,15 +2,15 @@
 
 Activity 1 is a one-round embodied activity (students embodying predators), and it has an "init" and "end" script.
 
-In the initialization, we want a distribution of moths that is as wide as it can be while still creating the 'message' that predation 'selects' camouflaged moths.  The message is stronger the wider the distribution, but there is serious risk (that we've seen play out) that the phenomenon does not show up.  \[\[A key goal in the revision of this activity was to make a wider distribution reliably show the phenomenon\]\]
+In the initialization, we want a distribution of moths that is as wide as it can be while still creating the 'message' that predation 'selects' camouflaged moths.  The message is stronger the wider the distribution, but there is serious risk (that we've seen play out) that the phenomenon does not show up.  -->A key goal in the revision of this activity was to make a wider distribution reliably show the phenomenon
 
 The moths then will each go to a tree, and they will stay there till their 'energyLevel' timer counts down, which tells them they must move.  
 
 On moving they go to another tree, where they reset their timer etc. This cycle repeats.
 
-The students enter the picture as predators.  They hunt, and they are able to eat moths who are visible or moving.  Ideally, it should be possible, but difficult, to catch moving moths.  The goal is for most successful predation events to happen with stationary moths, (who will be invulnerable if they are on a like-colored tree trunk).  \[\[This is one 'lever' used to ensure the phenomenon appears\]\]
+The students enter the picture as predators.  They hunt, and they are able to eat moths who are visible or moving.  Ideally, it should be possible, but difficult, to catch moving moths.  The goal is for most successful predation events to happen with stationary moths, (who will be invulnerable if they are on a like-colored tree trunk).  -->This is one 'lever' used to ensure the phenomenon appears.
 
-Predation-time (the duration of the round) was originally time-limited.  But, we made it percentage-of-the-population limited (say 50% of the population is removed.)  \[\[This is another tool to ensure that the phenomenon shows\]\]
+Predation-time (the duration of the round) was originally time-limited.  But, we made it percentage-of-the-population limited (say 50% of the population is removed.)  -->This is another tool to ensure that the phenomenon shows.
 
 Then, in the end script, we show the alive/dead moths on top and bottom of the screen.   This sets the stage for a data representation activity in which there is group discussion about the display that enables students to direct the teacher to rearrange moths/corpses to compare the two distributions-of-colors and describe the differences between them. (Rearrangement happens just by dragging the agents around with the mouse.)
 
