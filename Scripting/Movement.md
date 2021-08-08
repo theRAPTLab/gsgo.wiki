@@ -107,6 +107,25 @@ ifExpr {{ Moth.getFeatProp('Movement', 'isMoving').value }} [[
 * To deal with jitter, an agent must move more than a minimum distance before it is considered a move.  Currently this value is set to 5.  This will probably need to be adjusted once we have real world PTrack and Pozyx input systems to test with.
 * Currently we are not protecting the property so you can technically write to it, but the value will be overwritten with the next frame update.
 
+## `setMovementType` method
+
+Types:
+
+* `wander`
+* `edgeToEdge`
+* `jitter`
+* `seekAgent`
+
+#### `setMovementType wander <distance>`
+
+`<distance>` is optional.
+
+You can also set the distance value via a separate featProp call.  e.g.
+```
+featCall Movement setMovementType wander
+featProp Movement distance setTo 0.5
+```
+
 ## `seekNearest` method
 
 Tells the agent to move directly toward the nearest agent of the target type, regardless of whether or not the target can be "seen".  If a target cannot be found, the agent will sit idly.
