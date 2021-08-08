@@ -63,13 +63,11 @@ Now, whenever energyLevel changes, the text will automatically change, and there
 
 # Meters
 
-##### Feature Properties
-* `meter` -- number between 0 and 1
-* `meterColor` -- number decimal equivalent of web hex colors
-* `isLargeMeter` -- boolean
+## `meter` property -- number between 0 and 1
+## `meterColor` property -- number decimal equivalent of web hex colors
+## `isLargeMeter` property -- boolean
 
-##### Feature Methods
-* `bindMeterTo`
+## `bindMeterTo` method
 
 #### 1. Setting `meter` directly
 
@@ -103,6 +101,29 @@ Now, whenever energyLevel changes, the meter will automatically change, and ther
 #### Meter Colors
 
 Currently you still need to set meter colors via regular periodic script updates.  In the future we can add support for defining different color values via the AgentWidgets Feature.
+
+
+## `setMeterPosition` method
+
+Meters default to `outside-left` position.  If you need to place them elsewhere, use `setMeterPosition`.  This will set a different x offset for the meter.  The meter position is bottom aligned with the sprite and is not currently settable.
+
+#### Syntax
+
+`featCall AgentWidgets setMeterPosition '<position>'`
+
+where `<position>` is one of:
+
+* `'outside-left'`
+* `'inside-left'`
+* `'middle'`
+* `'inside-right'`
+* `'outside-right'`
+
+NOTE: the quote is necessary.
+
+#### Example
+
+`featCall AgentWidgets setMeterPosition 'middle'`
 
 ---
 
