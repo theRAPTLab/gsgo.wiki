@@ -187,6 +187,30 @@ where
 * `<type>` defines the color dimension to vary: `hue`, `saturation`, or `value`
 * `<count>` is the number of steps in the scale.
 
+
+In order to make it possible for students to create their own color schemes, we split the sinlge `featCall Costume initHSVColorScale 0 0 1 'value' 11` into individual featProp settings.
+
+Each dimension can now be set separately.
+
+If a value is omitted, the default values are used.
+
+
+Calls with default values
+```
+featProp Costume colorScaleHue setTo 0
+featProp Costume colorScaleSaturation setTo 0
+featProp Costume colorScaleValue setTo 1
+featProp Costume colorScaleType setTo 'value'
+featProp Costume colorScaleSteps setTo 5
+featCall Costume initHSVColorScale
+```
+
+is the equivalent of
+
+```
+featCall Costume initHSVColorScale 0 0 1 'value' 11
+```
+
 #### Example
 ```
 featCall Costume initHSVColorScale 0 0 1 'value' 11
