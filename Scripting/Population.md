@@ -219,42 +219,40 @@ featCall Population oneAgentReproduce Moth [[
 
 
 
-## `targetPopulationSize` property
+## `populateBySpawning` method
 
-## `populatebySpawning` method
+When called, `populateBySpawning` will generate n number of agents.
 
-Typically used during Rounds Prep to spawn agents for the simulation.
+n is defined by the Population `targePopulationSize` prop.
 
-The number of agents spawned is set by the `targetPopulationSize` Population property.
+If Population `deleteAfterSpawning` is true (default), any parent agents that spawn will be immediately deleted.
 
-New agents are spawned by cloning any existing agents.
-
-See 5b9bd687c5661fedeee3212c355128d4b4f382e6
+The agents are spawned by walking down existing non-inert agents and cloning them.  Depending on the targetPopulationSize and the number of non-inert agents, some agents may get cloned multiple times.  Use the initScript to mutate the cloned agents.
 
 #### Syntax
 
 ```
-featCall Population populateBySpawning <blueprint> [[ <initScript> ]]
-```
-
-Where `<blueprint>` is the name of a blueprint, e.g. "Moth", and `<initScript>` is a gemscript that will be run by the newly created agent.
-
-#### Example
-
-```
-// Round Init Script
-featProp Population targetPopulationSize setTo 10
-featCall Population populateBySpawning Moth [[
-  prop x addRnd -64 64
-  prop y addRnd -64 64
-  featProp Costume colorScaleIndex addRnd -1 1 true
-  // update color index label
-  featPropPush Costume colorScaleIndex
-  featPropPop AgentWidgets text
+featCall Population populateBySpawning <blueprint> [[
+  <initScript>
 ]]
 ```
 
+where `<blueprint>` is the name of a blueprint, e.g. "Moth"
+and `<initScript>` is a GEMSCRIPT that will be immediately run in the context of the newly created agent.  Use this to do things like set position and size and other instance-specific values.
 
+Typically you would also set `targetPopulationSize` and `deleteAfterSpawning` first, e.g.
+
+```
+featCall Population targetPopulationSize setTo 10
+featCall Population deleteAfterSpawning setTo false
+featCall Population populateBySpawning <blueprint> [[
+  <initScript>
+]]
+```
+
+## `targetPopulationSize` property (GVarNumber) Default 1
+
+## `deleteAfterSpawning` property (GVarBoolean) Default true
 
 
 
@@ -369,8 +367,6 @@ ifExpr {{ Moth.callFeatMethod('Population', 'getActiveAgentsCount', 'Moth') < 1 
 These properties are used by `countAgentProp` to set the agent and property to be counted.  Call `countAgentProp` without parameters to use these values.
 
 You can still call `countAgentProp` with explicit parameters to temporarily override the `monitoredAgent` and `monitoredAgentProp` values.
-
-See !139
 
 #### Example
 
