@@ -26,6 +26,7 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 
 #### Cross-Feature Techniques
 * [Camouflage](Scripting/Camouflage)
+* [Histogram](Scripting/Histogram)
 
 #### GFeatures
 
