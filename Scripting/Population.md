@@ -342,5 +342,40 @@ ifExpr {{ Moth.callFeatMethod('Population', 'getActiveAgentsCount', 'Moth') < 1 
 ```
 
 
+
+
+
+
 ---
 
+## `countAgents` method
+
+## `countAgentProp` method
+
+## `minAgentProp` method
+
+## `maxAgentProp` method
+
+
+
+---
+
+
+
+## `monitoredAgent` prop
+
+## `monitoredAgentProp` prop
+
+These properties are used by `countAgentProp` to set the agent and property to be counted.  Call `countAgentProp` without parameters to use these values.
+
+You can still call `countAgentProp` with explicit parameters to temporarily override the `monitoredAgent` and `monitoredAgentProp` values.
+
+See !139
+
+#### Example
+
+```
+featProp Population monitoredAgent setTo 'Plant'
+featProp Population monitoredAgentProp setTo 'energyLevel'
+featCall Population countAgentProp
+```
