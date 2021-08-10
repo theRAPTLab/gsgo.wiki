@@ -9,7 +9,7 @@ See !110
 ---
 
 
-# `setToRnd` method
+## `setToRnd` method
 
 Assigns a property to a random number.
 
@@ -22,8 +22,29 @@ The routine accepts multiple syntaxes
 `prop colorValue setToRnd <min> <max>` -- Random value between `<min>` and `<max>`
 
 
+---
 
-# `addRnd` and `subRnd` method
+
+## `subFloat2` method
+
+A subtraction routine to ensure human-readable floating point numbers to 2 places.  This addresses a IEEE 754 Floating point number issue where 0.6 - 0.05 = 0.599999.  e.g.:
+
+with `sub`
+```
+prop energyLevel setTo 0.6
+prop energyLevel sub 0.05 // => energyLevel = 0.549999
+```
+
+with `subFloat2`
+```
+prop energyLevel setTo 0.6
+prop energyLevel subFloat2 0.05 // => energyLevel = 0.50
+```
+
+---
+
+
+## `addRnd` and `subRnd` method
 These are convenience methods for adding and subtracting random values to GVarNumbers.  This makes it a little easier to do quick calculations without resorting to fancy expressions and stack operations.
 
 #### Syntax
