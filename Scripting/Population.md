@@ -260,6 +260,52 @@ featCall Population populateBySpawning <blueprint> [[
 
 
 
+## `spawnMutationProp` property
+## `spawnMutationPropFeature` property
+## `spawnMutationMaxAdd` property
+## `spawnMutationMaxSubtract` property
+
+* If you want to mutate a `prop`, just set `spawnMutationProp`.
+* If you want to mutate a `featProp`, set both `spawnMutationProp` and `spawnMutationPropFeature`
+
+* You can still also call the automated spawn scripts (`populateBySpawning`, `oneAgentReproduce`, `agentsReproduce`) without setting spawnMutation props and handle the mutations by hand.
+
+IMPORTANT: The properties are set ONLY for the agent calling the script.  So generally you'll want to set the properties right before you call the spawnScript.  If you want to get fancier than that, pay attention to contextual agent that you're setting the properties for and make sure the spawnScript is called by the same agent.  e.g. if you set the spawnMutation props in a round initScript (which is run in the GlobalAgent context), but call `populateBySpawning` from a Moth or Predator script, no mutation will occur because the spawnMutation props were set for the GlobalAgent, not the Moth or Predator.
+
+#### Example
+This is a round initScript (that runs in the GlobalAgent context):
+```
+// Spawn New Moths
+featProp Population spawnMutationProp setTo 'colorScaleIndex'
+featProp Population spawnMutationPropFeature setTo 'Costume'
+featProp Population spawnMutationMaxAdd setTo 1
+featProp Population spawnMutationMaxSubtract setTo 3
+
+featProp Population targetPopulationSize setTo 2
+featCall Population populateBySpawning Moth [[
+  // spawn near the parent
+  prop x addRnd -64 64
+  prop y addRnd -64 64
+  // show the color index label
+  featPropPush Costume colorScaleIndex
+  featPropPop AgentWidgets text
+]]
+```
+
+#### How it works
+
+1. During the spawn call (`agentsReproduce`, `oneAgentReproduce`, or `populateBySpawning`), the spawnMutation properties are read from the agent executing the spawn call and `spawnChild` is called.
+2. `spawnChild` creates a spec for the new agent to spawn and saves it to an AGENTS_TO_CREATE array.
+3. Regular execution resumes...
+4. At the next SIM/CREATE phase, m_Create is called, which loops through the AGENTS_TO_CREATE array, creating new agents based on the specs.
+5. All props and features are copied from the parent to the new agent.
+6. For each agent, if the spec includes a spawnMutation record, the system will mutate the spawnMutationProp randomly, within the range defined by the spawnMutationMaxAdd and spawnMutationMaxSubtract values.  It uses `addRndInt` for the operation.  (Since the props were already copied, the mutation should be applied to the inherited parent values).
+7. Any spawn script is then run after the mutation.
+
+
+---
+
+
 
 
 ## `agentsForEach` method
