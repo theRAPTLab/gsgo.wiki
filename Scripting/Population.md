@@ -412,6 +412,8 @@ ifExpr {{ Moth.callFeatMethod('Population', 'getActiveAgentsCount', 'Moth') < 1 
 
 These properties are used by `countAgentProp` to set the agent and property to be counted.  Call `countAgentProp` without parameters to use these values.
 
+The `monitoredAgent` and `monitoredAgentProp` properties are an alternative to passing a ton of parameters to the `countAgentProp` method.  Specifically, they were designed for students to use the Script Wizard UI to change the monitored agent.
+
 You can still call `countAgentProp` with explicit parameters to temporarily override the `monitoredAgent` and `monitoredAgentProp` values.
 
 #### Example
