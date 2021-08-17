@@ -423,3 +423,9 @@ featProp Population monitoredAgent setTo 'Plant'
 featProp Population monitoredAgentProp setTo 'energyLevel'
 featCall Population countAgentProp
 ```
+
+is the equivalent of
+
+```
+featCall Population countAgentProp `Plant` `energyLevel`
+```
