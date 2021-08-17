@@ -396,9 +396,18 @@ ifExpr {{ Moth.callFeatMethod('Population', 'getActiveAgentsCount', 'Moth') < 1 
 
 ## `countAgentProp` method
 
+---
+
 ## `minAgentProp` method
 
 ## `maxAgentProp` method
+
+---
+## `countAgentsByPropType` method
+## `countExistingAgentsByFeatPropType` method
+
+See [Histogram](Script/Histogram)
+
 
 
 
