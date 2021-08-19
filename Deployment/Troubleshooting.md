@@ -1,0 +1,1 @@
+* [Uncaught Error: WebGL unsupported in this browser, use "pixi.js-legacy" for fallback canvas2d support](Deployment/Troubleshooting/webgl)
