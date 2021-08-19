@@ -4,6 +4,7 @@
 * [Reporting Bugs](Contributors/Reporting-Bugs)
 
 #### SYSTEM
+NOTE: For historical reasons, __model__ and __project__ are essentially synonymous.
 * [System Requirements](Developer/System-Requirements)
 * [ScriptEngine Concepts](Script Engine/Engine-Concepts)
 * * [Compiler Overview](Script Engine/Compiler-Overview)
