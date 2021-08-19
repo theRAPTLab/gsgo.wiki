@@ -1,5 +1,5 @@
 #### BASICS
-* [ReadMe](Contributors/Readme) -- READ THIS FIRST!!
+* [Introduction](Developer/Introduction) -- READ THIS FIRST!!
 * [Installation](Deployment/Installation)
 * [Reporting Bugs](Contributors/Reporting-Bugs)
 
