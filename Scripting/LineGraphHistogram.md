@@ -8,13 +8,13 @@ To actually draw the histogram, create an agent that uses the AgentWidgets featu
 
 # AgentWidgets
 
-## `bindHistogramToFeatProp` method
+## `bindLineGraphHistogramToFeatProp` method
 
 Use this to plot a dictionary featProp as a line graph histogram.
 
 #### Syntax
 
-`featCall AgentWidgets bindHistogramToFeatProp <feature> <featureProperty>`
+`featCall AgentWidgets bindLineGraphHistogramToFeatProp <feature> <featureProperty>`
 
 Where `<feature>` is the name of a feature, e.g. "Population", and `<featureProperty>` is a dictionary property in that feature, e.g. "_countsByProp"
 
@@ -44,6 +44,6 @@ featProp AgentWidgets isLargeGraphic setTo true
       blueprint: 'Histogram',
       initScript: `prop x setTo 460
 prop y setTo -300
-featCall AgentWidgets bindHistogramToFeatProp Population _countsByProp`
+featCall AgentWidgets bindLineGraphHistogramToFeatProp Population _countsByProp`
     },
 ```
