@@ -12,6 +12,7 @@ Note: Try clicking **View All Pages** on the right sidebar if you can't find som
 
 Quick Start
 
+0. Technical Requirements -- Server is a Node application developed for Mac.  Clients are Chrome browsers on Mac, Windows, iOS, Android.  Other browsers may or may not work.
 1. [README](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/README.md) -- The README file covers first time [installation](docs/20-tooling/20-dev-install.md) and [daily running](docs/20-tooling/20-dev-running.md).
 2. [Contributor Introduction](Contributors/Introduction) -- If you are planning on contributing code, please review this introduction.
 3. [Report Bugs](Contributors/Reporting-Bugs)
