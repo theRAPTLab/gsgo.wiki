@@ -2,11 +2,7 @@ See !118
 
 ---
 
-* [Constructing Histogram Data](#constructing-histogram-data)
-  * [countAgentsByPropType Population method](#countagentsbyproptype-population-method)
-    * [Syntax](#syntax)
-  * [countExistingAgentsByFeatPropType Population method](#countexistingagentsbyfeatproptype-population-method)
-* [Deprecated](#deprecated)
+[[_TOC_]]
 
 ---
 
@@ -40,16 +36,29 @@ In order to plot bars with no values, you need to first initialize the histogram
 * to set keys for a colorScale index: `featCall Population setAgentsByFeatPropTypeKeys 0 1 2 3 4 5 6 7 8 9 10 11`
 * to set keys for a dictionary with string keys: `featCall Population setAgentsByFeatPropTypeKeys "algae" "frogs" "fish"`
 
+---
+
 ### `countAgentsByPropType` Population method
 
 #### Syntax
 
-`featCall Population countAgentsbyPropType <blueprint> <prop> <clear>`
+`featCall Population countAgentsByPropType <blueprint> <prop> <clear>`
 
 Where
 
 * `<blueprint>` is the name of a blueprint, e.g. "Moth"
 * `<prop>` is the name of a prop, typically an enumerated type, e.g. "flowerType" where the values might be "daisy", "rose", and "violet".
+
+#### featProp
+
+To enable changing the graph via the Script UI, you can also set the parameters for `countAgentsByPropType` via featProp settings:
+
+* `monitoredAgent` property -- aka `<blueprint>`
+* `monitoredAgentProp` property -- aka `<prop>`
+
+e.g. `featProp Population monitoredAgent setTo 'Moth'`
+
+---
 
 ### `countExistingAgentsByFeatPropType` Population method
 
@@ -60,6 +69,16 @@ Where
 * `<blueprint>` is the name of a blueprint, e.g. "Moth"
 * `<feature>` is the name of the feature that contains the featProp, e.g. `Costume`
 * `<featProp>` is the name of a feature prop, typically an enumerated type, e.g. "ColorScaleIndex" where the values might be "0", "1", "2", etc.
+
+#### featProp
+
+To enable changing the graph via the Script UI, you can also set the parameters for `countAgentsByPropType` via featProp settings:
+
+* `monitoredAgent` property -- aka `<blueprint>`
+* `monitoredAgentPropFeature` property -- aka `<feature>`
+* `monitoredAgentProp` property -- aka `<featProp>`
+
+e.g. `featProp Population monitoredAgent setTo 'Moth'`
 
 ---
 
