@@ -19,6 +19,7 @@ NOTE: For historical reasons, __model__ and __project__ are essentially synonymo
 
 #### TECHNICAL RESOURCES
 
+* [NPM Scripts](Deployment/npm)
 * Setting up a [Digital Ocean Server](Deployment/unsupported:-Digital-Ocean-Setup)
 * Setting up a [Linode Server](Deployment/unsupported:-Linode-Setup)
 
