@@ -47,7 +47,7 @@ Currently most Costume updates are handled by other Features, so setting this pr
 Costumes now use HSV as the core color model. You can now set these properties directly. The agent color will be set automatically during the `SIM/VIS_UPDATE` phase based on the three values.
 
 **IMPORTANT!** You MUST either:
-1. Call `setColorizeHSV` to initialize the colors first
+1. Call `setColorize` or `setColorizeHSV` to initialize the colors first
 or
 2. Set all three parameters before changing just one.
 These values default to `undefined` so if you set, say `colorValue` without having set `colorHue` and `colorSaturation`, then the resulting color would be unpredictable because hue and saturation have not been set.
