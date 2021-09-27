@@ -1,5 +1,9 @@
 See !110
+---
 
+[[_TOC_]]
+
+# Global Prop Methods
 
 In order to plot properties that span agents, e.g. summative properties like "number of light moths", we've added the ability to add and track properties for a Global Agent.  
 
@@ -27,6 +31,36 @@ where `<propertyName>` is the name of the property, e.g. "darkMoths", `<GVar Met
 #### Example
 `featCall Global globalProp darkMoths add 1`
 
+---
+
+
+# Global Agent Properties
+
+
+## `roundTime`
+
+The `roundTime` property reflects the current Round timer counter.  e.g. if time elapsed in round is 5 seconds, then `roundTimer` = 5.
+
+#### How it Works
+
+1. During sim-rounds' `StageInit`, a `roundTime` property is added to the global agent.
+1. At `StartRoundTimer`, the global `roundTime` property is set to 0.
+1. With each tick, the `roundTime` property is updated to match the `TIMER_COUNTER`.
+
+#### Getting the Property
+
+Since `roundTime` is a property of the global agent, any agent can access it by adding the `Global` feature. Usually we use this in the context of an expression, e.g.:
+
+```
+ifExpr {{ agent.callFeatMethod('Global', 'getGlobalProp', 'roundTime').value > 5 }} [[
+  // do something  
+]]
+```
+
+See !165
+
+
+---
 
 # Full Example
 
