@@ -111,6 +111,7 @@ ifExpr {{ Moth.getFeatProp('Movement', 'isMoving').value }} [[
 
 Types:
 
+* `static`
 * `wander`
 * `edgeToEdge`
 * `jitter`
