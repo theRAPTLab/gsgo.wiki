@@ -23,3 +23,9 @@ Special Development Scripts
 Deprecated Scripts
 
 * `npm run admin` -- old admin panel mockup
+
+
+---
+
+See also
+* #335
