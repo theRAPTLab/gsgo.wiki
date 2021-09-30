@@ -4,8 +4,14 @@
 
 * `npm run mcp` -- runs the asset server, without all the gemsrv stuff.  This is used to test the asset server stand-alone
 
-* `npm run build` -- builds everything, including URSYS so it generates the target libraries client.js and server.js that what is actually loaded when doing the `import UR from '@gemstep/ursys/client'`
+* `npm run build` -- builds everything, including URSYS so it generates the target libraries client.js and server.js that what is actually loaded when doing the `import UR from '@gemstep/ursys/client'`  The reason `npm run build` is necessary is because when the gsgo repo is downloaded, the "library version" of URSYS has not yet been compiled into `server.js` and `client.js`; these are what are loaded by:
 
+    * `import * as UR from '@gemstep/ursys/client'` on the client side
+    * `const UR = require('@gemstep/ursys/server')` for server code:
+
+    The `client.js` and `server.js` files are not committed to the repo currently, but we could probably allow them now that they are fairly stable.
+
+* `npm run gem` -- NOTE does NOT build the system.  The reason for taking it out was because it would double or triple build when I was doing development simultaneously on URSYS and GEMSRV codebases.  If you are NOT making changes to URSYS, you can instead just do `npm run build` after `npm run bootstrap` for a fresh install, but for the researcher end user case just doing `npm run start` after the bootstrap should be sufficient.
 
 Special Development Scripts
 
