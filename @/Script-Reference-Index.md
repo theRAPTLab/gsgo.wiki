@@ -8,6 +8,11 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 
 ---
 
+#### Comments
+* [Comments](Scripting/Comments)
+
+---
+
 #### Numbers
 * [Number Methods](Scripting/Number-Methods) -- addRnd, subRnd
 
