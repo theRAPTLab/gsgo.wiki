@@ -112,12 +112,13 @@ featCall Costume setCostume 'algae.json' 0
 useFeature Physics
 ```
 
-3. Init the Physics feature to read the costume size.  
-   This is necessary any time the costume size changes.  All sizing and scaling operations rely on the base costume size.
+~~3. Init the Physics feature to read the costume size.~~  
+   ~~This is necessary any time the costume size changes.  All sizing and scaling operations rely on the base costume size.~~
 
 ```
-featCall Physics init
+~~featCall Physics init~~
 ```
+[As of 10/14/2021 this is no longer necessary. `init` is automatically called on `decorate` and `setCostume`.]
 
 4. Set the size (before setting scale).
    Scale will be applied to the base size.  You can change the shape of the sprite by using specific sizes, e.g. in this example we set the Algae to be taller than it is wide.
