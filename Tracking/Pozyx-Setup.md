@@ -2,6 +2,7 @@ See !104
 
 
 ## I. Set up Pozyx
+
 1. Set up your enterprise server.
 2. Set up wearable tags.  See [Pozyx Enterprise Setup](https://gitlab.com/stepsys/gem-step/gsgo/-/wikis/Tracking/Pozyx-Enterprise-Setup) in the wiki for tag configuration settings.
 3. Verify that mqtt server is sending data locally.  
@@ -10,51 +11,112 @@ You should be able to go to `https://app.pozyx.io/`, select "Visualization" and 
 
 
 ## II. Get MQTT Server Info
+
 1. Go to `https://app.pozyx.io/`
 2. Click "Settings"
 3. Click "Local API"
 4. Write down the "via uplink network" HOST: value, e.g. 
+
 ```
 Host: mqtt://10.1.10.185  (via uplink network)
 Port: 1883
 ```
 
 ## III. Enter MQTT Server Info
-We do not yet have a locale saving storage system, so the IP address of the MQTT server is currently baked into the code.  You'll have to modify this to run locally.
 
-0. First fetch the branch: `git fetch&&git checkout dev-bl/pozyx && npm run bootstrap && npm run gem` -- Make sure you run bootstrap because we've added new libraries.
-1. Open `gs_packages/gem-srv/server/step-tracker.js` in a text editor.
-2. Go to line 332 (or thereabouts): `mtrack_ss = mqtt.connect('mqtt://10.1.10.185', { port: 1883 });`
-3. Change the IP address to the IP address of your local MQTT server (from II.4 above).
-4. Save the file.
-5. The server should restart, and you should see the following lines in the terminal:
+1. If you haven't already done so, run `npm run gem` to create a `local-settings.json` file.
+   1. `npm run bootstrap; npm run build; npm run gem`
+   2. There should be a new `local-settings.json` file at `gs_packages/gem-srv/config/local-settings.json`
+   3. `CTRL-C` to quit node.
+2. Edit `gs_packages/gem-srv/config/local-settings.json` and add a new `"MQTT_URL"` entry.  
+
+NOTE this is a json file so:
+
+* you cannot use javascript `//` comments.  To add a comment just use a new obvious key, e.g. `"_MQTT_URL_COMMENT"`.  The important key is `"MQTT_URL"`, all other unknown keys are ignored.  
+
+* both keys and values need to be wrapped in double quotes
+
+* you need to add a comma after each item
+
+Here's a full example.  Note how I used extra entries to provide instructions and alternatives:
+
+```json
+{
+  "_INFO": [
+    "Override constants defined gsgo-settings.js and gem-settings.js in this file",
+    "Settings added here can be set for your gsgo installation, and will not be",
+    "committed to the gsgo repo"
+  ],
+
+  "_MQTT_URL_COMMENT": "VU Lab",
+  "MQTT_URL": "10.2.191.28",
+
+  "_VU_MQTT_URL_COMMENT": "VU Lab. To use this, replace MQTT_URL with this value.",
+  "VU_MQTT_URL": "10.2.191.28",
+
+  "_REPLAY_MQTT_URL_COMMENT": "Local MQTT Server to replay streams.  To use this, replace MQTT_URL with this value.",
+  "REPLAY_MQTT_URL": "localhost"
+```
+
+You can also get away with just adding a single `MQTT_URL` entry, but depending on who's managing the server it may not be as friendly:
+
+```json
+{
+  "MQTT_URL": "10.2.191.28",
+}
+```
+
+6. Start node again with `npm run gem`
+7. The app should start and connect to the server you specified.  Look for this line in the terminal:
+
 ```
 PTRACK        1883 MQTT Connect
 PTRACK        MQTT present
 ```
 
-If you see `MQTT Not Present` or `Can't connect` then check your Pozyx server.  Make sure you can see tags.
-
-If you still can't get it to work, try:
-1. Uncomment lines 326-328 (or thereabouts)
-```
-  mtrack_ss = mqtt.connect("mqtt://test.mosquitto.org", {
-  	port: 1883,
-  });
-```
-2. Comment out line 332 (or thereabouts):
-```
-//   mtrack_ss = mqtt.connect('mqtt://10.1.10.185', { port: 1883 }); // Enterprise server "via uplink network" works
-```
-3. Run gem and check for the `MQTT Connect` message.  You should be able to connect to the test server.  If you can't, then you might have firewall issues.
-
-Another thing you can do is review the raw entity data coming from Pozyx in the terminal.
-1. Uncomment line 233 (or thereabouts):
-`  console.log(json);`
-2. Now when you run the server, you should see the raw entity data in the terminal.
 
 
-PLEASE DO NOT COMMIT ANY OF THESE CHANGES!
+---
+
+
+
+DEPRECATED as of 10/15/2021
+
+        We do not yet have a locale saving storage system, so the IP address of the MQTT server is currently baked into the code.  You'll have to modify this to run locally.
+    
+        0. First fetch the branch: `git fetch&&git checkout dev-bl/pozyx && npm run bootstrap && npm run gem` -- Make sure you run bootstrap because we've added new libraries.
+        1. Open `gs_packages/gem-srv/server/step-tracker.js` in a text editor.
+        2. Go to line 332 (or thereabouts): `mtrack_ss = mqtt.connect('mqtt://10.1.10.185', { port: 1883 });`
+        3. Change the IP address to the IP address of your local MQTT server (from II.4 above).
+        4. Save the file.
+        5. The server should restart, and you should see the following lines in the terminal:
+        ```
+        PTRACK        1883 MQTT Connect
+        PTRACK        MQTT present
+        ```
+    
+        If you see `MQTT Not Present` or `Can't connect` then check your Pozyx server.  Make sure you can see tags.
+    
+        If you still can't get it to work, try:
+        1. Uncomment lines 326-328 (or thereabouts)
+        ```
+          mtrack_ss = mqtt.connect("mqtt://test.mosquitto.org", {
+            port: 1883,
+          });
+        ```
+        2. Comment out line 332 (or thereabouts):
+        ```
+        //   mtrack_ss = mqtt.connect('mqtt://10.1.10.185', { port: 1883 }); // Enterprise server "via uplink network" works
+        ```
+        3. Run gem and check for the `MQTT Connect` message.  You should be able to connect to the test server.  If you can't, then you might have firewall issues.
+    
+        Another thing you can do is review the raw entity data coming from Pozyx in the terminal.
+        1. Uncomment line 233 (or thereabouts):
+        `  console.log(json);`
+        2. Now when you run the server, you should see the raw entity data in the terminal.
+        
+        PLEASE DO NOT COMMIT ANY OF THESE CHANGES!
+
 
 ## IV. Set Transforms
 
@@ -62,7 +124,7 @@ Assuming you were able to successfully get the "MQTT Connect" message, start the
 
 1. Go to `http://localhost/app/main?model=moths`
 2. Open a new window and go to `http://localhost/app/tracker` -- Currently this new Tracker page relies on the Main sim running to show entity inputs, so you need start Main first.
-**IMPORTANT: DO NOT MINIMIZE "Main"!**  A minimized window will receive less CPU cycles, so your simulation will run very slowly and tracker will receive few updates!  Keep both Tracker and Main open.  It's OK to cover Main with another window.
+   **IMPORTANT: DO NOT MINIMIZE "Main"!**  A minimized window will receive less CPU cycles, so your simulation will run very slowly and tracker will receive few updates!  Keep both Tracker and Main open.  It's OK to cover Main with another window.
 3. Shake your wearable tag(s) to wake them up.  You should see Entities data in the lower right.  You may or may not see tag-controlled moths on the screen depending on your anchor setup.
 
  ![screenshot_917](/uploads/a44fa97e6b2ce0072b62a524ee29d1df/screenshot_917.png)
@@ -81,6 +143,7 @@ Set Scale
 Set Rotation
 
 9. Walk straight up and down with a wearable.  Note the angle that your moth moves.  If it isn't correct, change the rotation value.  E.g. if walking straight up and down results in the moth moving slightly to the left, e.g. 10 O'clock, try a rotation value of -30 degrees.
+
   * Positive degrees rotates counter clockwise
   * Negative degrees rotates clockwise
 
