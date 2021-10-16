@@ -1,5 +1,7 @@
 # PTrack
 
+* [Ben's PTrack Setup Notes](Tracking/BenPTrack) Oct 2021
+
 # Pozyx
 
 1. [Pozyx Enterprise Setup](Tracking/Pozyx-Enterprise-Setup) -- Rough notes on setting up the POZYX anchors, trackers, and server software.  Do this first.
