@@ -99,4 +99,13 @@ STEP = Game server running step software.
 
     Click on packets and make sure you see `JSON` data coming across.
 
-    [Wireshark dumps a LOT of data.  If your disk fills up the capture logs are in `\tmp\wireshark*`.  Just delete the files.]
+    []
+
+
+# Tips
+
+* The kinect driver frequently will not load.  Try switching the USB port.  If that fails, shut down and restart.
+
+* NEED TO VERIFY: Running UDP too long results in system instability (mouse on PTrack laptop will become unresponsive).  And tracks will stop producing output.  Try restarting tracking without UDP?  Try starting tracking with just people tracking (not objects and pose)?
+
+* Wireshark dumps a LOT of data.  If your disk fills up the capture logs are in `\tmp\wireshark*`.  Just delete the files.
