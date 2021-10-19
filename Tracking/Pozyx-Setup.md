@@ -22,7 +22,9 @@ Host: mqtt://10.1.10.185  (via uplink network)
 Port: 1883
 ```
 
-## III. Enter MQTT Server Info
+## III. Set MQTT Server Info
+
+[For more info on local settings, see !171]
 
 1. If you haven't already done so, run `npm run gem` to create a `local-settings.json` file.
    1. `npm run bootstrap; npm run build; npm run gem`
