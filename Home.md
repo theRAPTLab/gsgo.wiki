@@ -1,6 +1,6 @@
 The **GEM-STEP Foundation Wiki** describes how to install, operate, and modify the system. 
 
-Main Sections
+#### Main Sections
 
 * [Developer Manual](@/Developer-Manual-Index) -- For javascript coders and researchers running servers.
 * [Script Reference](@/Script-Reference-Index) -- A work-in-progress description of GEM-SCRIPT keywords and features
@@ -10,7 +10,7 @@ Note: Try clicking **View All Pages** on the right sidebar if you can't find som
 
 ---
 
-Quick Start
+#### Quick Start
 
 0. Technical Requirements -- Server is a **Node** application developed for **Mac**.  Clients are **Chrome** browsers on Mac, Windows, iOS, Android.  Other browsers may or may not work.
 1. [README](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/README.md) -- The README file covers first time [installation](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-install.md) and [daily running](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-running.md).
@@ -19,6 +19,31 @@ Quick Start
 
 ---
 
-Design
+#### Design
 
 * [Moth Activities Editable Parameters](Design/MothsParameters) - for the 3 moths activities, what values do we want kids to be able to change.
+
+---
+
+#### Running Dev Builds
+
+[Updated 2021-10-20] 
+
+A handy reminder of the current state of the system and how to keep it running.  Scripts change over time.
+
+##### On a new install / or if libraries have changed
+1. `git fetch && git checkout <branch>`
+2. `npm run bootstrap` -- This will reset `node_modules` and run `npm ci` again.
+3. `npm run build` -- You MUST run build again after bootstrap.
+4. `npm run gem`
+
+##### If the server has changed
+1. `git fetch && git checkout <branch>`
+2. `npm run build` -- This will rebuild the server.
+3. `npm run gem`
+
+##### Daily
+1. `git fetch && git checkout <branch>`
+2. `npm run gem`
+
+For more information on [npm scripts](Deployment/npm-scripts).
