@@ -3,13 +3,24 @@
 When scripting character types, pay attention to when particular pragmas and conditionals are called and how often they are called.  This has a profound effect on character behaviors.
 
 ## Agent Initialization 
-Each time SETUP is called or SAVED, or the "RESET STAGE" is pushed, or script is submitted while Main is not in SETUP:
+Agents are initialized (or re-initialized) each time:
+* STAGE: "SETUP" is clicked
+* STAGE: "SAVE" is clicked
+* "RESET STAGE" is clicked.
+* Script is submitted from Script Editor (and Main is not in SETUP)
+
+When an agent is initialized it runs the following scripts:
 1. `# PROGRAM DEFINE`
 2. `# PROGRAM INIT`
-3. Instance Editor Properties / Instance spec `initScript`
+3. Instance Editor Properties / aka instance spec `initScript`
+
+Note that `# PROGRAM UPDATE` is NOT run yet.  So any scripts in there will not fire.
+
 
 ## Simulation Start
-Each time "GO" is pressed.  Depending on the EVENT, `# PROGRAM EVENT` may or may not fire before `# PROGRAM UPDATE`.
+When "START ROUND" is pressed, the following scripts will fire.
+
+(Depending on the EVENT, `# PROGRAM EVENT` may or may not fire before `# PROGRAM UPDATE`.)
 
 * `# PROGRAM EVENT
       onEvent Start [[..]]` -- Called once on "GO"
