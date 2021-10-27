@@ -12,7 +12,7 @@
   * [Set up Pozyx tracking](Tracking/Pozyx-Enterprise-Setup)
 * Preparing the Simulation Server
   * Set up Local Settings
-  * Set up Local Assets -- See also [Project Files Overview](Developer/Project-Files-Overview)
+  * [Set up Local Assets](Developer/Setup-Local-Assets) -- See also [Project Files Overview](Developer/Project-Files-Overview)
   * [Connect GEMSTEP to Pozyx](Tracking/Pozyx-Setup)
 
 #### SYSTEM
