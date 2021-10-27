@@ -8,12 +8,13 @@
 * [Installing the Development Tools on a New Machine](Deployment/Installation)
 * [Daily Operations Overview ](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-running.md)`docs/20-tooling/20-dev-running.md`
 * Preparing the Site
-  * [Set up PTrack tracking](Tracking/BenPTrack)
-  * [Set up Pozyx tracking](Tracking/Pozyx-Enterprise-Setup)
+  * [Set up PTrack tracking hardware](Tracking/BenPTrack)
+  * [Set up Pozyx tracking hardware](Tracking/Pozyx-Enterprise-Setup)
 * Preparing the Simulation Server
   * [Set up Local Settings](Developer/Setup-Local-Settings)
   * [Set up Local Assets](Developer/Setup-Local-Assets) -- See also [Project Files Overview](Developer/Project-Files-Overview)
-  * [Connect GEMSTEP to Pozyx](Tracking/Pozyx-Setup)
+  * [Connect Pozyx to GEMSTEP](Tracking/Pozyx-Setup)
+  * [Connect PTrack to GEMSTEP](Tracking/PTrack-Setup)
 
 #### SYSTEM
 
