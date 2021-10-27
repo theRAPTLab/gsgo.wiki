@@ -12,12 +12,12 @@
   * [Set up Pozyx tracking](Tracking/Pozyx-Enterprise-Setup)
 * Preparing the Simulation Server
   * Set up Local Settings
-  * Set up Local Assets
-  * \[Connect GEMSTEP to Pozyx\](Tracking/Pozyx-Setup)
+  * Set up Local Assets -- See also [Project Files Overview](Developer/Project-Files-Overview)
+  * [Connect GEMSTEP to Pozyx](Tracking/Pozyx-Setup)
 
 #### SYSTEM
 
-NOTE: For historical reasons, **model** and **project** are essentially synonymous.
+NOTE: For historical reasons, "**model**" and "**project**" are essentially synonymous.
 
 * [System Requirements](Developer/System-Requirements)
 * [ScriptEngine Concepts](Script%20Engine/Engine-Concepts)
