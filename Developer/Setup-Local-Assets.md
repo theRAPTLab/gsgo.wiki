@@ -15,3 +15,7 @@ These instructions explain how to use the art-assets assets in GEMSTEP.
 1. Run `npm start`
 1. Go to `http://localhost/app/main?project=decomposition` -- The project should load with all art assets.
 1. On a separate computer, load a Viewer or CharController and make sure you can see the art assets.
+
+---
+
+See also !159
