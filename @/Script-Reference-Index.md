@@ -5,10 +5,6 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 * [Working with GemScript](Scripting/Working-With-GemScript)
 * [Scoping](Scripting/Scoping)
 * [Debugging](Scripting/Debugging)
-
----
-
-#### Comments
 * [Comments](Scripting/Comments)
 
 ---
@@ -20,6 +16,7 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 
 #### Project Definition
 * [Rounds](Scripting/Rounds) -- Defining simulation rounds
+* [Defining Input Controls PTrack/Pozyx/CharControl](Scripting/Input) -- `# TAG` Pragma
 
 ---
 
