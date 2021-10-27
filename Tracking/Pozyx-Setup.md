@@ -22,7 +22,7 @@ Host: mqtt://10.1.10.185  (via uplink network)
 Port: 1883
 ```
 
-## III. Set MQTT Server Info
+## III. Set MQTT Server Info / `local-settings.json`
 
 [For more info on local settings, see !171]
 
