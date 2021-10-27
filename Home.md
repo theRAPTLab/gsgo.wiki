@@ -34,16 +34,19 @@ A handy reminder of the current state of the system and how to keep it running. 
 ##### On a new install / or if libraries have changed
 1. `git fetch && git checkout <branch>`
 2. `npm run bootstrap` -- This will reset `node_modules` and run `npm ci` again.
-3. `npm run build` -- You MUST run build again after bootstrap.
-4. `npm run gem`
+3. `npm run start` -- This will run `npm run build` and `npm run gem`
 
 ##### If the server has changed
 1. `git fetch && git checkout <branch>`
-2. `npm run build` -- This will rebuild the server.
-3. `npm run gem`
+3. `npm run start` -- This will run `npm run build` and `npm run gem`
 
 ##### Daily
 1. `git fetch && git checkout <branch>`
-2. `npm run gem`
+3. `npm run start` -- This will run `npm run build` and `npm run gem`
+
+##### To build and run gem manually
+1. `npm run bootstrap` -- This will reset `node_modules` and run `npm ci` again.
+2. `npm run build` -- You MUST run build again after bootstrap.
+3. `npm run gem`
 
 For more information on [npm scripts](Deployment/npm-scripts).
