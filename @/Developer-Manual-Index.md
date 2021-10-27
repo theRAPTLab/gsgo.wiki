@@ -1,20 +1,35 @@
 #### BASICS
-* [Introduction](Developer/Introduction) -- READ THIS FIRST!!
-* [Installation](Deployment/Installation)
+
+* [Introduction](Developer/Introduction) -- READ THIS FIRST!! Repo best practices.
 * [Reporting Bugs](Contributors/Reporting-Bugs)
 
+#### INSTALLATION
+
+* [Installing the Development Tools on a New Machine](Deployment/Installation)
+* [Daily Operations Overview ](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-running.md)`docs/20-tooling/20-dev-running.md`
+* Preparing the Site
+  * [Set up PTrack tracking](Tracking/BenPTrack)
+  * [Set up Pozyx tracking](Tracking/Pozyx-Enterprise-Setup)
+* Preparing the Simulation Server
+  * Set up Local Settings
+  * Set up Local Assets
+  * \[Connect GEMSTEP to Pozyx\](Tracking/Pozyx-Setup)
+
 #### SYSTEM
-NOTE: For historical reasons, __model__ and __project__ are essentially synonymous.
+
+NOTE: For historical reasons, **model** and **project** are essentially synonymous.
+
 * [System Requirements](Developer/System-Requirements)
-* [ScriptEngine Concepts](Script Engine/Engine-Concepts)
-* * [Compiler Overview](Script Engine/Compiler-Overview)
-* * [Compiler Keyword Cookbook](Scripting/Keyword-Cookbook)
-* * [Ben's Compiler Notes to Self](Script Engine/Bens-Compiler-Notes)
-* * [Feature Development](Script-Engine/Feature-Development)
-* [Display Systems](Developer/Display-Systems) 
+* [ScriptEngine Concepts](Script%20Engine/Engine-Concepts)
+* [Compiler Overview](Script%20Engine/Compiler-Overview)
+* [Compiler Keyword Cookbook](Scripting/Keyword-Cookbook)
+* [Ben's Compiler Notes to Self](Script%20Engine/Bens-Compiler-Notes)
+* [Feature Development](Script-Engine/Feature-Development)
+* [Display Systems](Developer/Display-Systems)
 * [Input Systems](Developer/Input-Systems)
 
 #### DEBUGGING NOTES
+
 * [Debugging Memory, Display Issues](Developer/@Memory-and-Display-Debugging)
 
 #### TECHNICAL RESOURCES
@@ -22,5 +37,4 @@ NOTE: For historical reasons, __model__ and __project__ are essentially synonymo
 * [NPM Scripts](Deployment/npm-scripts)
 * Setting up a [Digital Ocean Server](Deployment/unsupported:-Digital-Ocean-Setup)
 * Setting up a [Linode Server](Deployment/unsupported:-Linode-Setup)
-
 * [Tagging Versions](Deployment/tagging)
