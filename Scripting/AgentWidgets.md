@@ -151,13 +151,13 @@ featProp AgentWidgets bindGraphTo energyLevel 30
 ```
 
 
-## `bindGraphToGlobal` property
+## `bindGraphToGlobalProp` property
 
 You can also bind a graph to a global property.  It works pretty much like `bindGraphTo`.  See the "Global Feature" for more information on how to set up a Global Property.
 
 #### Syntax
 
-`featProp AgentWidgets bindGraphToGlobal <property> <frequency>`
+`featProp AgentWidgets bindGraphToGlobalProp <property> <frequency>`
 
 where `<property>` is a global property, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  
 
