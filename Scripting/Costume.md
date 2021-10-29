@@ -247,7 +247,7 @@ featProp Costume colorScaleIndex addRnd -2 2 true
 
 ---
 
-# How to Use It
+# How to Use Color Methods
 
 The colorize methods are all part of the Costume Feature.
 
@@ -270,4 +270,56 @@ when Moth touches Mushroom [[
 ]]
 ```
 
+---
+
+# Adding Art
+
+The recent changes to asset management should make it really easy to add, update, and remove art assets for any installation:
+
+* Any art can simply be added to the `/gs_assets/local/sprites` folder.
+* There is no need to use TexturePacker to create a spritesheet (.json file) if you do not need it.
+* There is no need to create an asset manifest file.
+* Use the filename to set the costume name, e.g. `featCall Costume setCostume 'bird.jpg'`
+
+For example, you can draw a bird using any art program of your choice, save it as "bird.jpg" and move it into `/gs_assets/local/sprites/bird.jpg`. e.g. `featCall Costume setCostume 'hawk.png'`
+
+# Adding Animations
+
+Per Corey's request, we have made it easy to create animations with a new `setAnimatedCostume` command.
+
+1. Name your graphic files with a number at the end representing the animation frame, e.g. `fly1.png`, `fly2.png`, `fly3.png`.
+1. Save them in `/gs_assets/local/sprites`.
+1. Instead of using `setCostume`, call `setAnimatedCostume`. e.g.
+
+```
+featCall Costume setAnimatedCostume 'fly1.png'
+```
+
+The Costume feature will find the last number before the extension and use that as the starting frame. The system will then look for `fly2.png` as the next frame, and so on, until it can't find any more frames. At which point it'll return to the first frame.
+
+1. You can set the frame rate as the last parameter.
+
+```
+featCall Costume setAnimatedCostume 'fly1.png' 1
+```
+
+This will update the animation every 1 second.
+
+By default the frame rate is 0.3.
+
+I used Corey's method of frame rate calculation, which is more akin to "every n seconds" or "go to the next frame every n seconds". So the default frame rate of 0.3 is "change frames every 0.3 seconds", a leisurely rate.
+
+We might consider changing it to a true "frames per second" value, e.g. 30 would be running 30 updates per second.
+
+---
+
+A few general notes:
+
+* Animations only run when the simulation is running. So you need to push "START ROUND" to see the animation.
+* You can start the animation on a specific frame. When the animation loops, it will start again with the first frame. e.g. if you call `featCall Costume setAnimatedCostume 'fly3.png'`, the system will start with fly3, go to fly 4, fly5, etc. until it hits the last frame, then it'll start back at fly3.
+* Don't use leading 0's. The system will ignore the leading zero for the next frame, e.g. if you use `toot01.jpg`, the next frame will be `toot2.jpg`.
+* If you skip a number, the animation will loop. e.g. if you have fly1, fly2, fly4 (no fly3), then the animation will just loop between fly1 and fly2. When the system can't find an animation frame, it assumes it's time to loop.
+---
+
 See [!97](/stepsys/gem-step/gsgo/-/merge_requests/97)
+See !177
