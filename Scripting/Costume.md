@@ -1,4 +1,4 @@
-See [!108](/stepsys/gem-step/gsgo/-/merge_requests/108)
+See !97 !108 !177
 
 ---
 
@@ -319,7 +319,3 @@ A few general notes:
 * You can start the animation on a specific frame. When the animation loops, it will start again with the first frame. e.g. if you call `featCall Costume setAnimatedCostume 'fly3.png'`, the system will start with fly3, go to fly 4, fly5, etc. until it hits the last frame, then it'll start back at fly3.
 * Don't use leading 0's. The system will ignore the leading zero for the next frame, e.g. if you use `toot01.jpg`, the next frame will be `toot2.jpg`.
 * If you skip a number, the animation will loop. e.g. if you have fly1, fly2, fly4 (no fly3), then the animation will just loop between fly1 and fly2. When the system can't find an animation frame, it assumes it's time to loop.
----
-
-See [!97](/stepsys/gem-step/gsgo/-/merge_requests/97)
-See !177
