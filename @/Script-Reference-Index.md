@@ -14,6 +14,11 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 
 ---
 
+#### Sprites
+* [Sprite Art Assets](Scripting/Sprite-Art-Assets)
+
+---
+
 #### Project Definition
 * [Rounds](Scripting/Rounds) -- Defining simulation rounds
 * [Defining Input Controls PTrack/Pozyx/CharControl](Scripting/Input) -- `# TAG` Pragma -- See also [Cursor](Scripting/Cursor), below.
