@@ -137,7 +137,7 @@ Like Meters, you can bind a graph to an agent property.  The graphs will then au
 
 `featProp AgentWidgets bindGraphTo <property> <frequency>`
 
-where `<property>` is an agent property, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  
+where `<property>` is an agent property, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  <frequency> will default to 30, or once a second, if it is not included.
 
 We recommend using a frequency of no less than `30` -- this will plot a point once a second, since the simulation runs at 30 frames a second.  More frequent updates can impact performance.
 
@@ -159,7 +159,7 @@ You can also bind a graph to a global property.  It works pretty much like `bind
 
 `featProp AgentWidgets bindGraphToGlobalProp <property> <frequency>`
 
-where `<property>` is a global property, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  
+where `<property>` is a global property, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  <frequency> will default to 30, or once a second, if it is not included.
 
 
 
