@@ -10,7 +10,8 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 ---
 
 #### Numbers
-* [Number Methods](Scripting/Number-Methods) -- addRnd, subRnd
+* [Number Methods](Scripting/Number-Methods) -- addRnd, subRnd\
+* [Stack Operations](Scripting/Stack-Operations)
 
 ---
 
