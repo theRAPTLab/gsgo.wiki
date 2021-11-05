@@ -11,6 +11,19 @@ The cursor feature is necessary for the Moth activity: students controlling pozy
 
 ---
 
+# During a Run...
+
+A Cursor can inhabit an agent either:
+
+1. During "PREP ROUND > PICK CHARACTERS"
+
+or
+
+2. After "START ROUND".
+
+
+---
+
 # How it works
 
 The Cursor Feature is actually implemented by injecting a special Cursor blueprint into the project.  Pozyx inputs are automatically mapped to these Cursor characters.  The Cursor characters then have the ability to take over the movement of other characters that have enabled Cursor inhabiting.  
