@@ -1,7 +1,6 @@
 ~~~
-tested on MacOS Mojave, Catalina, and clean Big Sur Intel
-note: Catalina defaults to zsh instead of bash, and the profile files 
-might need to be touched first when installing on a clean system
+tested on Intel MacOS Mojave, Catalina, and clean Big Sur Intel.
+tested on Apple Silicon MacOS Monterey clean
 ~~~
 
 If you are installing on a clean MacOS Mojave or later system, you'll need to do some initial setup. After this, you shouldn't have to do it again. 
@@ -24,8 +23,8 @@ To install NodeJS, we are going to use the **Node Version Manager** (nvm). This 
 * go to `https://github.com/nvm-sh/nvm`
 * copy the `curl` script string from the README, and execute it in the command line
 * **close terminal window, and reopen it**...this will load the modified shell environment.
-* go to the gsgo directory, and `cat .nvmrc` to see which version of node we're using (v12.4.1)
-* `nvm install v12.4.1` - this this will install the version and set up the environment
+* go to the gsgo directory, and `cat .nvmrc` to see which version of node we're using (v12.14.1 currently)
+* `nvm install v12.14.1` - this this will install the version and set up the environment
 * `nvm current` will show you which version of NodeJS is active
 * `nvm use` will set the current version of NodeJS to what is in the `.nvmrc` file. 
 
