@@ -25,16 +25,16 @@ To install NodeJS, we are going to use the **Node Version Manager** (nvm). This 
 * **close terminal window, and reopen it**...this will load the modified shell environment.
 * `cd` to the GEMSTEP repo directory, and type `cat .nvmrc` to see which version of node we're using (v12.14.1 currently)
 * `nvm install v12.14.1` - this this will install the version and set up the environment
-* `nvm current` will show you which version of NodeJS is active
 * `nvm use` will set the current version of NodeJS to what is in the `.nvmrc` file. 
 
-You can also specify a specific version, for example `nvm use lts/fermium` will load the latest version of the "long term service Fermium" branch.
-
-```
-NOTE: Apple Silicon requires Node v15
-```
-
 At this point, NodeJS is installed, which also installs the Node Package Manager (npm) which you will use to install and build packages. You can confirm NodeJS is installed by typing `node --version` into the terminal. You may also recover some disk space with `nvm cache clear`
+
+NOTES on NVM USE
+
+* You can specify a node version by name, for example `nvm use lts/fermium` will load the latest version of the "long term service Fermium" branch.
+* `nvm current` will show you which version of NodeJS is active
+* Apple Silicon requires Node v14 or higher
+* If you get a **zsh: npm command not found** error, type `nvm alias default v12.14.1` (substitute whatever version of node you like; this will be the one that is made available if no valid `.nvmrc` is found
 
 ---
 There are more developer notes in [`docs/20-tooling/20-dev-install.md`](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-install.md), but it is probably better to check with Sri or Ben about current practice first.
