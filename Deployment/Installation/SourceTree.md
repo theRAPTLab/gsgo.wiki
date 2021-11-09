@@ -12,11 +12,17 @@ ssh-add -K ~/.ssh/git-GitLab.
 ```
 (you may have to `chmod 600` the key file before SSH will use it)
 
-5.	Edit `~/.ssh/config` if necessary (SourceTree should have added it)...in some cases it may **mess up** and put an incorrect HostName in (GitLab instead of gitlab.com)
+5.	Edit `~/.ssh/config` if necessary (SourceTree should have added it if you let it modify your git config)...in some cases it may **mess up** and put an incorrect HostName in (GitLab instead of gitlab.com)
 
+EXAMPLE SOURCETREE entry in `~/.ssh/config`
 ```
-Host *
-  UseKeychain yes
-  AddKeysToAgent yes
-  IdentityFile ~/.ssh/git-GitLab
+# --- Sourcetree Generated ---
+Host dasri-GitLab
+        HostName GitLab
+        User dasri
+        PreferredAuthentications publickey
+        IdentityFile /Users/dsri/.ssh/dasri-GitLab
+        UseKeychain yes
+        AddKeysToAgent yes
+# ----------------------------
 ```
