@@ -1,10 +1,10 @@
 When connecting SourceTree with GitLab, you need to use the **Add Account** section under Preferences.
 
-1.	On GitLab Account, create a **Personal Access Token** and save it in your password manager. This is an "application password" used in place of your own account password.
+1.	On **gitlab.com**, create a **Personal Access Token** and save it in your password manager. You'll find this under your account setting under "Access Tokens". Give it API Access.
 
-2.	In SourceTree Preferences, create an account for GitLab.com and let it **generate a key**. Provide a **passphrase** for the key pair, and save the passphrase in your password manager.
+2.	In **SourceTree** Preferences, create an account for GitLab.com. Use your gitlab username and the Personal Access Token you just created. You **must** then **generate a key**. Provide a **passphrase** for the key pair, and save the passphrase in your password manager.
 
-3.	Confirm access via SourceTree works, then add the generated `git-Gitlab` keyfile pair to this secure note.
+3.	Confirm access via SourceTree works by opening the Repository Browser and choosing "remotes". Add the generated `name-Gitlab` keyfile pair to your password manager or whatever.
 
 4.	On Mac, add the key to the keychain (this is a special option on MacOS to use the built-in keychain): 
 ```
