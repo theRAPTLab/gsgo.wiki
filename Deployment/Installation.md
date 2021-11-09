@@ -20,7 +20,7 @@ You may be asked to accept the xcode license agreement. Just type the command an
 To install NodeJS, we are going to use the **Node Version Manager** (nvm). This will allow us to set which version of NodeJS we want to use on a per-directory basis. Quick install:
 
 * open Terminal
-* if you are on MacOS Catalina or later, type `touch .zsh`. If you are on an earlier version, type `touch .bash_profile`
+* if you are on MacOS Catalina or later, type `touch .zshrc`. If you are on an earlier version, type `touch .bash_profile`
 * go to `https://github.com/nvm-sh/nvm`
 * copy the `curl` script string from the README, and execute it in the command line
 * **close terminal window, and reopen it**...this will load the modified shell environment.
