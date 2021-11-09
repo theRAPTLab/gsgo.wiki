@@ -1,3 +1,7 @@
+This document covers setting up Source tree with Gitlab and Github
+
+### Gitlab
+
 When connecting SourceTree with GitLab, you need to use the **Add Account** section under Preferences.
 
 1.	On **gitlab.com**, create a **Personal Access Token** and save it in your password manager. You'll find this under your account setting under "Access Tokens". Give it API Access.
@@ -28,3 +32,18 @@ Host dasri-GitLab
 ```
 
 NOTE: This seems to also configure GitLab SSH so you can do `git clone`, thanks to the above config
+
+### GitHub
+
+Github is more straightforward. When adding a Github account, Sourcetree uses GitHub's oauth setu and authorizes the app. You still need to generate a keypair though, similar to as GitLab does. After the pair is created by SourceTree, it can also modify your ssh config. It adds the following:
+```
+# --- Sourcetree Generated ---
+Host daveseah-GitHub
+	HostName github.com
+	User daveseah
+	PreferredAuthentications publickey
+	IdentityFile /Users/dsri/.ssh/daveseah-GitHub
+	UseKeychain yes
+	AddKeysToAgent yes
+# ----------------------------
+```
