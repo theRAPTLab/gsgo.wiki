@@ -26,3 +26,5 @@ Host dasri-GitLab
         AddKeysToAgent yes
 # ----------------------------
 ```
+
+NOTE: This seems to also configure GitLab SSH so you can do `git clone`, thanks to the above config
