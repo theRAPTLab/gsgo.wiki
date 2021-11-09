@@ -24,11 +24,12 @@ To install NodeJS, we are going to use the **Node Version Manager** (nvm). This 
 * go to `https://github.com/nvm-sh/nvm`
 * copy the `curl` script string from the README, and execute it in the command line
 * **close terminal window, and reopen it**...this will load the modified shell environment.
-* `nvm install lts/fermium` - this is the latest "long term service" version of v14.x
+* go to the gsgo directory, and `cat .nvmrc` to see which version of node we're using (v12.4.1)
+* `nvm install v12.4.1` - this this will install the version and set up the environment
 * `nvm current` will show you which version of NodeJS is active
-* `nvm use lts/fermium` will set the current version of NodeJS
+* `nvm use` will set the current version of NodeJS to what is in the `.nvmrc` file. 
 
-You can also specify a specific version; at the time of this writing, `lts/fermium` is `v14.16.1`
+You can also specify a specific version, for example `nvm use lts/fermium` will load the latest version of the "long term service Fermium" branch.
 
 At this point, NodeJS is installed, which also installs the Node Package Manager (npm) which you will use to install and build packages. You can confirm NodeJS is installed by typing `node --version` into the terminal.
 
