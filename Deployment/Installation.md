@@ -30,7 +30,9 @@ To install NodeJS, we are going to use the **Node Version Manager** (nvm). This 
 
 You can also specify a specific version, for example `nvm use lts/fermium` will load the latest version of the "long term service Fermium" branch.
 
-```NOTE: Apple Silicon require Node v15```
+```
+NOTE: Apple Silicon require Node v15
+```
 
 At this point, NodeJS is installed, which also installs the Node Package Manager (npm) which you will use to install and build packages. You can confirm NodeJS is installed by typing `node --version` into the terminal. You may also recover some disk space with `nvm cache clear`
 
