@@ -23,7 +23,7 @@ To install NodeJS, we are going to use the **Node Version Manager** (nvm). This 
 * go to `https://github.com/nvm-sh/nvm`
 * copy the `curl` script string from the README, and execute it in the command line
 * **close terminal window, and reopen it**...this will load the modified shell environment.
-* go to the gsgo directory, and `cat .nvmrc` to see which version of node we're using (v12.14.1 currently)
+* `cd` to the GEMSTEP repo directory, and type `cat .nvmrc` to see which version of node we're using (v12.14.1 currently)
 * `nvm install v12.14.1` - this this will install the version and set up the environment
 * `nvm current` will show you which version of NodeJS is active
 * `nvm use` will set the current version of NodeJS to what is in the `.nvmrc` file. 
