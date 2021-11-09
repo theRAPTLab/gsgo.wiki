@@ -37,7 +37,7 @@ NOTE: Apple Silicon requires Node v15
 At this point, NodeJS is installed, which also installs the Node Package Manager (npm) which you will use to install and build packages. You can confirm NodeJS is installed by typing `node --version` into the terminal. You may also recover some disk space with `nvm cache clear`
 
 ---
-There is additional guide material in [`docs/20-tooling/20-dev-install.md`](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-install.md). 
+There are more developer notes in [`docs/20-tooling/20-dev-install.md`](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-install.md), but it is probably better to check with Sri or Ben about current practice first.
 
 ### 3. Running the System
 
