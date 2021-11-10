@@ -4,7 +4,8 @@ This document covers setting up Source tree with Gitlab and Github
 
 When connecting SourceTree with GitLab, you need to use the **Add Account** section under Preferences.
 
-1.	On **gitlab.com**, create a **Personal Access Token** and save it in your password manager. You'll find this under your account setting under "Access Tokens". Give it API Access | Read User | Write Repository privileges.
+1.	On **gitlab.com**, create a **Personal Access Token** and save it in your password manager. You'll find this under your account setting under "Access Tokens". Give it access to **API** | **Read User** | **Write Repository**
+ privileges.
 
 2.	In **SourceTree** Preferences, create an account for GitLab.com. Use your gitlab username and the Personal Access Token you just created. You **must** then **generate a key**. Provide a **passphrase** for the key pair, and save the passphrase in your password manager.
 
