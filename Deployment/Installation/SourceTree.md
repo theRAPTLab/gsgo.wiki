@@ -31,7 +31,11 @@ Host dasri-GitLab
 # ----------------------------
 ```
 
-NOTE: This seems to also configure GitLab SSH so you can do `git clone`, thanks to the above config
+NOTE: This seems to also configure GitLab SSH so you can do `git clone`, thanks to the above config.
+**TROUBLESHOOTING** - After setting this up, Fetch and Push seem to fail. Some changes made to the ssh config seem to help:
+* change `Host dasri-GitLab` to `gitlab.com`
+* comment-out `HostName GitLab`
+After this, I was able to fetch again from source tree.
 
 ### GitHub
 
