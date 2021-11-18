@@ -27,6 +27,7 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 ---
 
 #### Agent Properties
+* [Default Agent Script](Scripting/Default-Agent-Script)
 * alpha -- see Costume
 * color -- see Costume
 * isInert
