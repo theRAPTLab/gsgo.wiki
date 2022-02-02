@@ -327,7 +327,7 @@ featCall Population agentsForEach Moth [[
 ```
 ...would run `featProp Costume...` call on each Moth agent.
 
-NOTE with !188, the `global` agent is now passed to `agentsForEach` script block, so scripts can access global properties.  This enables calls like this:
+NOTE with !181, the `global` agent is now passed to all script blocks, so scripts can access global properties.  This enables calls like this:
 
 ```
 // ROUND INIT SCRIPT
