@@ -23,6 +23,7 @@ Then
 
 Here's an example of how this might be used in context:
 ```
+// global.totalEnergyLevel = global.totalEnergyLevel - agent.energyLevel
 propPush agent.energyLevel
 propPush global.totalEnergyLevel
 stackSub
