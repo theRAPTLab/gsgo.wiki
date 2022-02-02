@@ -312,13 +312,20 @@ featCall Population populateBySpawning Moth [[
 
 `agentsForEach` allows you to iterate over all agents of a given blueprint.  This is primarily intended for use in round scripts (`initScript` and `endScript`).
 
-NOTE: `agentsForEach` only operates on non-Inert agents.  It skips over inert agents.
-
 #### Syntax
 
 `featCall Population agentsForEach <blueprint> [[ <script> ]]`
 
 Where `<blueprint>` is a blueprint name, e.g. "Moth", and `<script>` is the GEMSCRIPT you want to run on each agent.
+
+NOTE the context that is passed to the `<script>` is that of the individual `<blueprint>` instance and NOT the parent agent/round that is running the `agentsForEach` method.  For example:
+
+```
+featCall Population agentsForEach Moth [[
+  featProp Costume colorValue sub 0.1
+]]
+```
+...would run `featProp Costume...` call on each Moth agent.
 
 #### Example
 
@@ -330,6 +337,11 @@ featCall Population agentsForEach TreeFoliage [[
 ]]
 ```
 
+---
+
+## `agentsForEachActive` method
+
+`agentsForEachActive` is the same as `agentsForEach`, except that the script is only run for active (e.g. non-Inert) agents.
 
 
 ---
