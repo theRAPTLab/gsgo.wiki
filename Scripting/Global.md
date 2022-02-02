@@ -1,9 +1,48 @@
 
-See !110
+See !110, !181
 
 ---
 
 [[_TOC_]]
+
+# Overview
+
+Global properties are maintained by a global agent.  The global agent is just another GAgent and has all the capabilities of the GAgent.
+
+There are two ways to access global properties:
+
+1. Via the `global` context
+
+2. Via global prop methods
+
+`global` context is by far the easier method.  Global prop methods are a historical artifcat: they were added prior to the `global` context approach and still work.
+
+
+# `global` context
+!181
+
+A `global` agent context is passed to all scripts.  This means that any script can reference global properties directly by using `global`.
+
+For example, let's say you've defined a global property `sparkCounter`, in a Moth script you can now do this:
+```
+prop global.sparkCounter add 1
+```
+
+NOTE for Population methods lke `agentsForEach` that pass agent context, `global` is still available, e.g. this works:
+```
+// ROUND INIT SCRIPT
+// Global Prop
+addProp roundCounter
+// Round Init Processing
+featCall Population agentsForEach TreeTrunk [[
+   // 'global' here would refer to GlobalAgent, not TreeTrunk
+   ifExpr {{ global.getProp('roundCounter').value > 1 }} [[ ... ]]
+]]
+```
+
+
+
+---
 
 # Global Prop Methods
 
