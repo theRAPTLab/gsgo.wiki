@@ -327,6 +327,19 @@ featCall Population agentsForEach Moth [[
 ```
 ...would run `featProp Costume...` call on each Moth agent.
 
+NOTE with !188, the `global` agent is now passed to `agentsForEach` script block, so scripts can access global properties.  This enables calls like this:
+
+```
+// ROUND INIT SCRIPT
+// Global Prop
+addProp roundCounter
+// Round Init Processing
+featCall Population agentsForEach TreeTrunk [[
+   // 'global' here would refer to GlobalAgent, not TreeTrunk
+   ifExpr {{ global.getProp('roundCounter').value > 1 }} [[ ... ]]
+]]
+```
+
 #### Example
 
 This will darken all the non-inert TreeFoliage objects as part of an `initScript`.
