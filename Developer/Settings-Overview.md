@@ -11,9 +11,15 @@ There are three key types of settings to configure:
 
 * Needs to be defined for every physical location.
 
-* The currently selected `localeId` is saved in the browser's LocalStorage so that the locale is automatically read each time the browser is started.  You can set this via the "tracker" button on Main.
+* The currently selected `localeId` is saved in the browser's LocalStorage so that the locale is automatically read each time the browser is started.  
+
+* You can select and change the locale via the "tracker" button on Main.
 
 * This information is stored in the `dbinit-loki.json` database.
+
+* Currently there is no UI for creating a new Locale. The easiest way to do this is to edit the `dbinit-loki.json` file.  See instructions for creating one in !150.
+
+For more information, see !150.
 
 
 #### Local Settings
