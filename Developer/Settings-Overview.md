@@ -32,7 +32,7 @@ For more information, see !150.
 
 * Generally you would only need to update the URLs if the Pozyx or PTrack servers change their IP addresses. 
 
-See [Setup Local Settings](Setup-Local-Settings) for instructions.
+See [Setup Local Settings](Developer/Setup-Local-Settings) for instructions.
 
 
 #### Local Assets
@@ -41,4 +41,4 @@ See [Setup Local Settings](Setup-Local-Settings) for instructions.
 
 * The default location of the Local Assets folder can be changed via Local Settings (see above).
 
-See [Setup Local Assets](Setup-Local-Assets) for instructions.
+See [Setup Local Assets](Developer/Setup-Local-Assets) for instructions.
