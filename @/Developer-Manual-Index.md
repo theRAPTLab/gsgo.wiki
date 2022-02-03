@@ -11,6 +11,7 @@
   * [Set up PTrack tracking hardware](Tracking/BenPTrack)
   * [Set up Pozyx tracking hardware](Tracking/Pozyx-Enterprise-Setup)
 * Preparing the Simulation Server
+  * [Settings Overview](Developer/Settings-Overview) -- Read this first!  (Locale vs Local Settings vs Local Assets)
   * [Set up Local Settings](Developer/Setup-Local-Settings)
   * [Set up Local Assets](Developer/Setup-Local-Assets) -- See also [Project Files Overview](Developer/Project-Files-Overview)
   * [Connect Pozyx to GEMSTEP](Tracking/Pozyx-Setup)
