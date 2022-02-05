@@ -1,7 +1,5 @@
-# Wrap
-See !77, !191
 
-# Feature: Boundaries
+# Boundaries
 
 Boundaries are now defined in the project settings.
 
@@ -21,6 +19,7 @@ bounds: {
 We've added a gray outline to indicate the borders. If bounds are not set in the project file, the system will default to -400, 400, 400, -400.
 
 #### Wrap
+See !77, !191
 
 You can also set the how each wall will wrap. Set to `true` to wrap. The settings follow CSS conventions:
 
