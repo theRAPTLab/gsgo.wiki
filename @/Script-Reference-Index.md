@@ -21,7 +21,7 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 ---
 
 #### Project Definition
-* [Project Settings](Scriptping/Project-Settings) -- includes entity wrapping
+* [Project Settings](Scripting/Project-Settings) -- includes entity wrapping
 * [Rounds](Scripting/Rounds) -- Defining simulation rounds
 * [Defining Input Controls PTrack/Pozyx/CharControl](Scripting/Input) -- `# TAG` Pragma -- See also [Cursor](Scripting/Cursor), below.
 
