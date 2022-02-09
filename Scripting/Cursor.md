@@ -24,6 +24,25 @@ or
 
 ---
 
+# Cursors and Round Management
+
+When designing rounds, it is important to be aware of how cursors behave across rounds.  Cursors will remain linked to their targets until either:
+
+a) the target agent is deleted (e.g. via Population's `removeAgent` or `removeInertAgents` call.
+
+--or--
+
+b) the target agent is released via Population's `releaseAllAgents` or `releaseInertAgents` call.
+
+Implications:
+
+* By default, cursors will remain linked to their target agents across rounds.  No need to do anything.
+
+* If you want users to pick new targets with each round, you need to explicitly call `releaseAllAgents` in the `initScript` of the round.
+
+
+---
+
 # How it works
 
 The Cursor Feature is actually implemented by injecting a special Cursor blueprint into the project.  Pozyx inputs are automatically mapped to these Cursor characters.  The Cursor characters then have the ability to take over the movement of other characters that have enabled Cursor inhabiting.  
