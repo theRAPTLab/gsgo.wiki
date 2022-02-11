@@ -112,3 +112,8 @@ Use this method when a character dies and you want to release the cursor so it c
 This is generally made on the character that is inhabited.  e.g. if a Moth is being inhabited and dies, you would call this while setting the Moth inert.
 
 The released cursor is then free to pick up other characters.
+
+
+## Releasing Cursors via Population Feature
+
+You can also use the Population Feature's [releaseAllAgents](/Scripting/Population#releaseallagents-method) and [releaseInertAgents](/Scripting/Population#releaseinertagents-method) to release cursors en mass.
