@@ -1,64 +1,7 @@
-You can define different Input controls for agents.
+Characters can be controlled by Pozyx, PTrack, or CharControl (dragging a cursor in a browser window on another computer or iPad).
 
-Setting the input source is handled via GEMSCRIPT.
+You can define how characters are to be controlled by the different input methods via script.  
 
-The `# TAG` pragma is used to define project parameters, including the Input source.
+* If you want the input to directly control a character, use the [Input TAG Pragma](Scripting/Input-TAG-Pragma) method.  With this method, as soon as the input appears in game, it will be a specific character type.
 
-`# TAG` currently supports three keys:
-
-* `isCharControllable`
-* `isPTrackControllable`
-* `isPozyxControllable`
-
-It works like a Map/Dictionary object where you set a key and a value
-
-```
-# TAG <key> <value>
-```
-
-e.g.
-
-```
-# TAG isCharControllable true
-```
-
-Typically you would insert TAGS right after the BLUEPRINT pragma.  For example, if you wanted Fish to be controllable by CharControl, PTrack, AND Pozyx, use:
-
-```
-# BLUEPRINT Fish
-# TAG isCharControllable true
-# TAG isPTrackControllable true
-# TAG isPozyxControllable true
-```
-
-You can use multiple TAGs in a single blueprint.
-
-##### Convert old is\*\*\*\*Controllable settings.
-
-If you have old `*.gemprj` files that still use JSON to define inputs, you'll need to convert them.  For each of your old `*.gemprj` files, you're going to want to remove all the key/value pairs and replace them with TAG statements.
-
-e.g. from this:
-
-```
-    {
-      "id": "Worm",
-      "label": "Worm",
-      "isCharControllable": true,
-      "isPozyxControllable": true,
-      "scriptText": `# BLUEPRINT Worm
-# PROGRAM DEFINE
-...
-```
-
-to this:
-
-```
-    {
-      "id": "Worm",
-      "label": "Worm",
-      "scriptText": `# BLUEPRINT Worm
-# TAG isCharControllable true
-# TAG isPozyxControllable true
-# PROGRAM DEFINE
-...
-```
+* If you want the input to control a cursor, use the [Cursor](Scripting/Cursor) control method.  With this method, inputs initially appear as generic dots in the game, the use then has to walk to a character to select it.
