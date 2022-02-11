@@ -365,7 +365,7 @@ featCall Population agentsForEach TreeFoliage [[
 
 ## `releaseAllAgents` method
 
-Used to release all agents from cursors.  Typically used in a round `initScript` after a round is completed and you're preparing for a new round.
+Used to release all agents from cursors.  Typically used in a round `initScript` after a round is completed and you're preparing for a new round and want all users to select a new character.
 
 You can also release after a round is stopped if you want student-controlled cursors to stop moving agents around.
 
@@ -374,6 +374,18 @@ You can also release after a round is stopped if you want student-controlled cur
 `featCall Popuation releaseAllAgents`
 
 See 9a6c1094c24b7ffb31b510b16f6091a0b38f0e5e
+
+
+## `releaseInertAgents` method
+
+Used to release only inert agents from cursors.  Non-inert agents will remain attached to their cursors.  Typically used in a round `initScript` after a round is completed and you're preparing for a new round and you want only users whose characters have "died" to select a new agent.
+
+You can also release after a round is stopped if you want student-controlled cursors to stop moving agents around.
+
+#### Syntax
+
+`featCall Popuation releaseInertAgents`
+
 
 
 
