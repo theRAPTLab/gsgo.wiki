@@ -24,7 +24,7 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 * [Project Settings](Scripting/Project-Settings) -- includes entity wrapping
 * [Rounds](Scripting/Rounds) -- Defining simulation rounds
 * [Defining Input Controls PTrack/Pozyx/CharControl Overview](Scripting/Input)
-  * [Direct Control via `# TAG` Pragma](Scripting/InputTag)
+  * [Direct Control via `# TAG` Pragma](Scripting/Input-TAG-Pragma)
   * [Indirect Control via Cursor](Scripting/Cursor)
 
 ---
