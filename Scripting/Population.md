@@ -243,8 +243,8 @@ and `<initScript>` is a GEMSCRIPT that will be immediately run in the context of
 Typically you would also set `targetPopulationSize` and `deleteAfterSpawning` first, e.g.
 
 ```
-featCall Population targetPopulationSize setTo 10
-featCall Population deleteAfterSpawning setTo false
+featProp Population targetPopulationSize setTo 10
+featProp Population deleteAfterSpawning setTo false
 featCall Population populateBySpawning <blueprint> [[
   <initScript>
 ]]
