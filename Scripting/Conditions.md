@@ -29,7 +29,12 @@ These require Physics and Touches.
 
 To use these, you need to:
   1. You have to register the type of touch you want to monitor.
-  2. Use the corresponding condition test
+  2. Use the **corresponding condition test**
+
+**IMPORTANT**: Each touch type has a corresponding touch test.  Use the wrong test, and the touch won't register!
+
+* e.g. `c2b` uses `centerTouches`, `centerFirstTouches`, and `centerLastTouches`. 
+* e.g. `c2c` uses `centerTouchesCenter`, `centerFirstTouchesCenter`, and `centerLastTouchesCenter`
 
 Example:
 ```
