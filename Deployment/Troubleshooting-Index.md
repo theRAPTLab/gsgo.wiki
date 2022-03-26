@@ -1,1 +1,2 @@
 * [Uncaught Error: WebGL unsupported in this browser, use "pixi.js-legacy" for fallback canvas2d support](Deployment/Troubleshooting/webgl)
+* [Can't connect Error: connect ECONNREFUSED 127.0.0.1:1883...](Deployment/Troubleshooting/ECONNREFUSED)
