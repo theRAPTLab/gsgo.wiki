@@ -16,8 +16,9 @@ I. Server
         * Projects
 5. (Optional: Set up Pozyx Tracking)
 6. (Optional: Set up PTrack Tracking)
-7. Set up locale -- tracking boundaries
-7. Daily Startup
+7. Set up locale -- tracking boundaries for specific pozyx/ptrack installation locations
+
+8. Daily Startup
 
 II. Curriculum Development
 1. Set up project templates
