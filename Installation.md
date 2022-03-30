@@ -12,9 +12,15 @@ I. Server
 	2. [Set up Local Settings](Developer/Setup-Local-Settings)
 	3. [Set up Local Assets](/Developer/Setup-Local-Assets)
 4. Set up project assets
+        * Sprites
+        * Projects
 5. (Optional: Set up Pozyx Tracking)
 6. (Optional: Set up PTrack Tracking)
+7. Set up locale -- tracking boundaries
 7. Daily Startup
+
+II. Curriculum Development
+1. Set up project templates
 
 II. Client Machines
 1. Laptop / Chromebook / Tablet
