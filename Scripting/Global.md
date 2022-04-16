@@ -15,10 +15,10 @@ There are two ways to access global properties:
 
 2. Via global prop methods
 
-`global` context is by far the easier method.  Global prop methods are a historical artifcat: they were added prior to the `global` context approach and still work.
+**`global` context is by far the easier method.**  (Global prop methods are a historical artifact: they were added prior to the `global` context approach and still work.)
 
 
-# `global` context
+# `global` context -- Recommended Approach
 !181
 
 A `global` agent context is passed to all scripts.  This means that any script can reference global properties directly by using `global`.
@@ -44,7 +44,8 @@ featCall Population agentsForEach TreeTrunk [[
 
 ---
 
-# Global Prop Methods
+
+# Deprecated: Global Prop Methods
 
 In order to plot properties that span agents, e.g. summative properties like "number of light moths", we've added the ability to add and track properties for a Global Agent.  
 
