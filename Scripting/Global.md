@@ -47,6 +47,8 @@ featCall Population agentsForEach TreeTrunk [[
 
 # Deprecated: Global Prop Methods
 
+(Global prop methods are a historical artifact: they were added prior to the `global` context approach and still work.  But the recommended method is to use the `global context' method described above.)
+
 In order to plot properties that span agents, e.g. summative properties like "number of light moths", we've added the ability to add and track properties for a Global Agent.  
 
 This is still a very rough early take as we figure out how the Global Agent should and should not be used.  Expect this to change.
