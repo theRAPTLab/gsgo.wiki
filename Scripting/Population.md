@@ -443,7 +443,7 @@ ifExpr {{ Moth.callFeatMethod('Population', 'getActiveAgentsCount', 'Moth') < 1 
 ## `countAgentsByPropType` method
 ## `countExistingAgentsByFeatPropType` method
 
-See [Histogram](Script/Histogram)
+See [Histogram](Scripting/Histogram)
 
 
 
