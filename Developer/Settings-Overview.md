@@ -19,7 +19,7 @@ There are three key types of settings to configure:
 
 * Currently there is no UI for creating a new Locale. The easiest way to do this is to edit the `dbinit-loki.json` file.  See instructions for creating one in !150.
 
-For more information, see !150.
+For more information, see [!150](https://gitlab.com/stepsys/gem-step/gsgo/-/merge_requests/150).
 
 
 #### Local Settings
