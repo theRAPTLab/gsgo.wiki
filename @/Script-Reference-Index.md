@@ -2,6 +2,7 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 
 
 #### Overview
+* Script Edit Locking -- Note that there is no script editor locking at the moment, so anyone can open, edit, and submit a script at any point in time.  This can potentially lead to clobbering each other's scripts.  (A running simulation will not recompile a submitted script however.) -- Updated 4/29/2022.
 * [Working with GemScript](Scripting/Working-With-GemScript)
 * [Scoping](Scripting/Scoping)
 * [Debugging](Scripting/Debugging)
