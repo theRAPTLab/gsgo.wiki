@@ -21,6 +21,12 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 
 ---
 
+#### GEMSCRIPT Keywords
+* # -- PRAGMA
+* OnEvent -- 'Start', 'RoundInit', 'Costumes', 'RoundStop'
+
+---
+
 #### Project Definition
 * [Project Settings](Scripting/Project-Settings) -- includes entity wrapping
 * [Rounds](Scripting/Rounds) -- Defining simulation rounds
