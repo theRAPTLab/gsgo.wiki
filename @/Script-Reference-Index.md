@@ -28,7 +28,7 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 ---
 
 #### Project Definition
-* [`*.gemprj Project File](Scripting/Project-File) -- info about the format
+* [`*.gemprj Project Files Overview](Developer/Project-Files-Overview) -- info about the format
 * [Project Settings](Scripting/Project-Settings) -- includes entity wrapping
 * [Rounds](Scripting/Rounds) -- Defining simulation rounds
 * [Defining Input Controls PTrack/Pozyx/CharControl Overview](Scripting/Input)
