@@ -71,7 +71,7 @@ If you want to use `touches`, you need to use the Physics feature:
 ```
         useFeature Physics
         useFeature Touches
-        featCall Touch monitor Algae b2b
+        featCall Touches monitor Algae b2b
 
         when Fish touches Algae [[ ... ]]
 ```
