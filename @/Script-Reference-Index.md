@@ -65,4 +65,5 @@ GENERAL TIP: Search merge requests for documentation of scripting in context.
 * [Vision](Scripting/Vision)
 
 #### Conditions
+* [Every](Scripting/Every)
 * [Conditions](Scripting/Conditions) -- `when`, `touches`
