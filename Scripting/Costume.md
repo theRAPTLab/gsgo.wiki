@@ -22,8 +22,24 @@ During the update loop the Feature color HSV properties are converted to a HEX/R
 
 This is why in general you should not set `agent.prop.color` directly.
 
+## Costumes
+
+Any agent can be assigned a costume.  Costumes can be static PNGs, spritesheets (via TexturePacker), or an animation sequence.
 
 ---
+
+# `setCostume` method
+
+## Syntax
+
+`featCall agent.Costume.setCostume '<costumeName>' <pose>`
+
+where `<costumeName>` is either: 
+* a PNG file reference (e.g. `bee.png` => `featCall agent.Costume.setCostume 'bee.png'`)
+* a TexturePacker spritesheet (e.g. `bee.json` => featCall agent.Costume.setCostume 'bee.json'`)
+
+and `<pose>` is the frame number in the spritesheet.  <pose> is optional.
+
 
 # `flipX` and `flipY` property
 
