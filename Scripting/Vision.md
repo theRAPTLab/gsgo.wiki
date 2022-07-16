@@ -177,7 +177,9 @@ In general, this is used by Vision feature itself in `m_IsTargetColorVisible` to
 
 ## `canSeeColorOfAgent` method
 
-Checks to see if agent can see the color of the target agent against its background agent (an agent that it is in side of using the binb test).
+Checks to see if agent can see the color of the target agent against its background agent (an agent that it is in side of, using the binb test).
+
+This is used by predators to determine if they can see a moth against its background tree or sky object.
 
 This uses the `color*DetectionThreshold` values to determine visibility.
 
@@ -188,3 +190,10 @@ See 5583efa7894e84f5a5d6449557e6eb078c27ac34
 `featCall Vision canSeeColorOfAgent <target>`
 
 Where `<target>` is a target agent.  
+
+#### Prerequisites
+
+The `<target>` agent requires the following features for this to work:
+* Vision -- to set visibility
+* Costume -- to determine color
+* Touches -- to determine the background agent that the target agent is on top of
