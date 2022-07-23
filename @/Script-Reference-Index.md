@@ -1,8 +1,9 @@
-GENERAL TIP: Search merge requests for documentation of scripting in context.
 
 #### HELPFUL REFERENCES
 * [Script Cookbook](@/Script-Cookbook)
 * [Script Troubleshooting](@/Script-Troubleshooting)
+* GENERAL TIP: Search merge requests for documentation of scripting in context.
+
 
 ---
 
