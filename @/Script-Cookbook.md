@@ -23,3 +23,31 @@ Sets size of agent relative to base costume in ratio, where 1 = 100%, 0.5 = 50%,
 addFeature Physics
 featProp agent.Physics scale <ratio>
 ```
+
+#### Set Movement
+To set position
+```
+addFeature Movement
+featCall agent.Movement queuePosition <x> <y>
+```
+
+To set movement type
+* `wander` around.  <distance> determines how far the agent can move with each step, effectively setting the speed
+  ```
+  featCall agent.Movement setMovementType wander <distance-in-pixels>
+  ```
+* `static` -- stop moving
+  ```
+  featCall agent.Movement setMovementType static
+  ```
+* `goLocation` -- move to a specific spot
+  ```
+  featProp agent.Movement targetX setTo <x>
+  featProp agent.Movement targetY setTo <y>
+  featCall agent.Movement setMovementType goLocation
+  ```
+* `jitter` -- wiggle around
+  ```
+  featCall agent.Movement jitter <min:-5> <max:5>
+  ```
+See also [Movement](Scripting/Movement)
