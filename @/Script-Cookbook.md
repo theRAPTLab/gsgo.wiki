@@ -5,6 +5,10 @@ See [Script Reference Index](/@/Script-Reference-Index) for full reference.
 # Recipes
 
 #### Set Costume
+```
+addFeature Costume
+featCall agent.Costume setCostume 'square.json' <frame>
+```
 
 #### Set Size
 ```
