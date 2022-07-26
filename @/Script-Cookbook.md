@@ -51,3 +51,25 @@ To set movement type
   featCall agent.Movement jitter <min:-5> <max:5>
   ```
 See also [Movement](Scripting/Movement)
+
+
+#### Set Touches
+On the source (Moth) agent:
+```
+# BLUEPRINT Moth
+addFeature Physics
+addFeature Costume
+addFeature Touches
+featCall agent.Touches monitor Tree b2b
+when Moth touches Bee [[
+  featCall Moth.Costume setGlow 0.5
+]]
+```
+
+On the target agent:
+```
+# BLUEPRINT Tree
+addFeature Physics
+addFeature Costume
+```
+
