@@ -1,6 +1,10 @@
 See [Script Reference Index](/@/Script-Reference-Index) for full reference.
 
+Table of Contents
+
 [[_TOC_]]
+
+---
 
 # Recipes
 
