@@ -66,7 +66,7 @@ when Moth touches Bee [[
 ]]
 ```
 
-On the target agent:
+On the target (Tree) agent:
 ```
 # BLUEPRINT Tree
 addFeature Physics
