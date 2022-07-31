@@ -54,8 +54,10 @@ Note though, that in this case, the name would only update once a second.
 
 As a convenience, you can bind text to an agent property:
 ```
-useFeature AgentWidgets
-featCall AgentWidgets bindTextTo energyLevel
+# BLUEPRINT Moth
+addFeature AgentWidgets
+addProp playerName string 'Moana'
+featProp Moth.AgentWidgets.textProp setTo playerName
 ```
 Now, whenever energyLevel changes, the text will automatically change, and there is no need to add an additional loop handler.
 
