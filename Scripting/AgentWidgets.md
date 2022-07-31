@@ -64,10 +64,10 @@ Now, whenever energyLevel changes, the text will automatically change, and there
 # Meters
 
 ## `meter` property -- number between 0 and 1
+## `meterProp` property -- an agent numeric property
 ## `meterColor` property -- number decimal equivalent of web hex colors
 ## `isLargeMeter` property -- boolean
 
-## `bindMeterTo` method
 
 #### 1. Setting `meter` directly
 
@@ -75,8 +75,8 @@ AgentWidgets has a featProp `meter` that you can set directly.
 
 You can set the `meter` value directly as you did previously, e.g.:
 ```
-useFeature AgentWidgets
-featProp AgentWidgets meter setTo 0.5
+AddFeature AgentWidgets
+featProp Moth.AgentWidgets.meter setTo 0.5
 ```
 
 As before, stack operations also work:
@@ -93,8 +93,8 @@ Note though, that in this case, the meter would only update once a second.
 
 As a convenience, you can bind meter to an agent property:
 ```
-useFeature AgentWidgets
-featCall AgentWidgets bindMeterTo energyLevel
+addFeature AgentWidgets
+featProp Moth.AgentWidgets.meterProp setTo energyLevel
 ```
 Now, whenever energyLevel changes, the meter will automatically change, and there is no need to add an additional loop handler.
 
