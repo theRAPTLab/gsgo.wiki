@@ -88,6 +88,6 @@ Bind text label to an agent property:
 ```
 # BLUEPRINT Moth
 addFeature AgentWidgets
-addProp playerName string 'Moana'
-featProp Moth.AgentWidgets.textProp setTo playerName
+addProp energyLevel number 0
+featProp Moth.AgentWidgets.textProp setTo energyLevel
 ```
