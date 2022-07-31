@@ -64,7 +64,7 @@ On the source (Moth) agent:
 addFeature Physics
 addFeature Costume
 addFeature Touches
-featCall agent.Touches monitor Tree b2b
+featCall Moth.Touches monitor Tree b2b
 when Moth touches Bee [[
   featCall Moth.Costume setGlow 0.5
 ]]
@@ -77,3 +77,17 @@ addFeature Physics
 addFeature Costume
 ```
 
+#### Set Character Text Label
+Set custom text label:
+```
+# BLUEPRINT Moth
+addFeature AgentWidgets
+featProp agent.AgentWidgets text setTo 'Player Moth'
+```
+Bind text label to an agent property:
+```
+# BLUEPRINT Moth
+addFeature AgentWidgets
+addProp playerName string 'Moana'
+featProp Moth.AgentWidgets.textProp setTo playerName
+```
