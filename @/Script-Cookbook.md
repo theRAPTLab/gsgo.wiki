@@ -82,7 +82,7 @@ Set custom text label:
 ```
 # BLUEPRINT Moth
 addFeature AgentWidgets
-featProp agent.AgentWidgets text setTo 'Player Moth'
+featProp Moth.AgentWidgets.text setTo 'Player Moth'
 ```
 Bind text label to an agent property:
 ```
@@ -90,4 +90,19 @@ Bind text label to an agent property:
 addFeature AgentWidgets
 addProp energyLevel number 0
 featProp Moth.AgentWidgets.textProp setTo energyLevel
+```
+
+#### Set Character Meter
+Set meter value:
+```
+# BLUEPRINT Moth
+addFeature AgentWidgets
+featProp Moth.AgentWidgets.meter setTo 50
+```
+Bind meter value to an agent property
+```
+# BLUEPRINT Moth
+addFeature AgentWidgets
+addProp energyLevel number 0
+featProp Moth.AgentWidgets.meterProp setTo energyLevel
 ```
