@@ -21,11 +21,9 @@ To address this, the AgentWidgets feature handles updating the visual UI every c
 
 # Text
 
-##### Feature Properties
+#### Feature Properties
 * `text`
-
-#### Feature Methods
-* `bindTextTo`
+* `textProp`
 
 There are two ways of using text:
 
