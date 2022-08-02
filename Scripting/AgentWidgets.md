@@ -149,10 +149,16 @@ featProp Moth.AgentWidgets graphProp setTo energyLevel
 
 ## `graphFrequency` property
 
-, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  <frequency> will default to 30, or once a second, if it is not included.
+`graphFrequency` is how often you want the value to be plotted, in number of frame steps between updates.  <frequency> will default to 30, or once a second, if it is not included.
 We recommend using a frequency of no less than `30` -- this will plot a point once a second, since the simulation runs at 30 frames a second.  More frequent updates can impact performance.
 
 `graphFrequency` is used for both `graphProp` and `graphGlobalProp`.
+
+#### Syntax
+
+`featProp <blueprint>.AgentWidgets graphFrequency setTo <frequency>`
+
+where `<frequency>` is the number of frames to skip between each graph plot.  Max is 1.
 
 
 ## `graphGlobalProp` property
