@@ -129,26 +129,29 @@ NOTE: the quote is necessary.
 
 # Line Graphs
 
-## `bindGraphTo` property
+## `graphProp` property
 
 Like Meters, you can bind a graph to an agent property.  The graphs will then automatically update as the property changes.
 
 #### Syntax
 
-`featProp AgentWidgets bindGraphTo <property> <frequency>`
+`featProp <blueprint>.AgentWidgets graphProp setTo <property>`
 
-where `<property>` is an agent property, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  <frequency> will default to 30, or once a second, if it is not included.
-
-We recommend using a frequency of no less than `30` -- this will plot a point once a second, since the simulation runs at 30 frames a second.  More frequent updates can impact performance.
-
+where `<property>` is an agent property.
 
 #### Example
 
 To use:
 ```
-useFeature AgentWidgets
-featProp AgentWidgets bindGraphTo energyLevel 30
+addFeature AgentWidgets
+featProp Moth.AgentWidgets graphProp setTo energyLevel
 ```
+
+## `graphFrequency` property
+
+, and `<frequency>` is how often you want the value to be plotted, in number of frame steps between updates.  <frequency> will default to 30, or once a second, if it is not included.
+We recommend using a frequency of no less than `30` -- this will plot a point once a second, since the simulation runs at 30 frames a second.  More frequent updates can impact performance.
+
 
 
 ## `bindGraphToGlobalProp` property
