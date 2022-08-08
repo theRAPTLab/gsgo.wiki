@@ -17,6 +17,11 @@
   * [Connect Pozyx to GEMSTEP](Tracking/Pozyx-Setup)
   * [Connect PTrack to GEMSTEP](Tracking/PTrack-Setup)
 
+#### RESEARCHERS
+
+* [Research Logging](Developer/Research-Logging)
+
+
 #### SYSTEM
 
 NOTE: For historical reasons, "**model**" and "**project**" are essentially synonymous.
