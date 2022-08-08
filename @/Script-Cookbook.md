@@ -11,21 +11,40 @@ Table of Contents
 #### Set Costume
 ```
 addFeature Costume
-featCall agent.Costume setCostume 'square.json' <frame>
+featProp agent.Costume.costumeName setTo `square.json`
+
+// DEPRECATED
+// featCall agent.Costume setCostume 'square.json' <frame>
 ```
 
 #### Set Size
 Sets absolute size of agent in pixels
 ```
-addFeature Physics
-featCall agent.Physics setSize <width-in-pixels> <height-in-pixels>
+featProp agent.Costume.size setTo 10
+
+// DEPRECATED
+// addFeature Physics
+// featCall agent.Physics setSize <width-in-pixels> <height-in-pixels>
+```
+
+#### Set Width / Height
+Sets absolute width or height of agent in pixels.  This will override the `size` setting.
+```
+featProp agent.Costume.width setTo 10
+featProp agent.Costume.height setTo 20
 ```
 
 #### Set Scale
-Sets size of agent relative to base costume in ratio, where 1 = 100%, 0.5 = 50%, 1.5 = 150%, etc.  By default scale is 1 (100%).
+Sets size of agent relative to base costume as a ratio, where 1 = 100%, 0.5 = 50%, 1.5 = 150%, etc.  By default scale is 1 (100%).
 ```
-addFeature Physics
-featProp agent.Physics scale <ratio>
+featProp agent.Costume.scale setTo 2
+
+// Optionally, set a different Y scale
+featProp agent.Costume.scaleY setTo 2
+
+// DEPRECATED
+// addFeature Physics
+// featProp agent.Physics scale <ratio>
 ```
 
 #### Set Movement
