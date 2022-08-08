@@ -35,7 +35,7 @@ featProp agent.Costume.height setTo 20
 ```
 
 #### Set Scale
-Sets size of agent relative to base costume as a ratio, where 1 = 100%, 0.5 = 50%, 1.5 = 150%, etc.  By default scale is 1 (100%).
+Sets size of agent relative to base costume as a ratio, where 1 = 100%, 0.5 = 50%, 1.5 = 150%, etc.  By default scale is 1 (100%).  The scaling is applied on top of the `size` or `width/height` the costume has been set to.  For example, if `size=10`, and `scale=2`, then costume will be set to `10 x 2 = 20 pixels`
 ```
 featProp agent.Costume.scale setTo 2
 
