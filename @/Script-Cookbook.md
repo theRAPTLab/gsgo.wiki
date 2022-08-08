@@ -39,8 +39,8 @@ Sets size of agent relative to base costume as a ratio, where 1 = 100%, 0.5 = 50
 ```
 featProp agent.Costume.scale setTo 2
 
-// Optionally, set a different Y scale
-featProp agent.Costume.scaleY setTo 2
+// Optionally, set a different Y scale (make it tall!)
+featProp agent.Costume.scaleY setTo 4
 
 // DEPRECATED
 // addFeature Physics
