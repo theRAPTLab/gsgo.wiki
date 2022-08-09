@@ -84,7 +84,7 @@ addFeature Physics
 addFeature Costume
 addFeature Touches
 featCall Moth.Touches monitor Tree b2b
-when Moth touches Bee [[
+when Moth touches Tree [[
   featCall Moth.Costume setGlow 0.5
 ]]
 ```
