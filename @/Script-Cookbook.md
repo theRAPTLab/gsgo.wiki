@@ -8,7 +8,7 @@ Table of Contents
 
 # Recipes
 
-#### Set Costume
+### Set Costume
 ```
 addFeature Costume
 featProp agent.Costume.costumeName setTo `square.json`
@@ -17,7 +17,7 @@ featProp agent.Costume.costumeName setTo `square.json`
 // featCall agent.Costume setCostume 'square.json' <frame>
 ```
 
-#### Set Size
+### Set Size
 Sets absolute size of agent in pixels
 ```
 featProp agent.Costume.size setTo 10
@@ -27,14 +27,14 @@ featProp agent.Costume.size setTo 10
 // featCall agent.Physics setSize <width-in-pixels> <height-in-pixels>
 ```
 
-#### Set Width / Height
+### Set Width / Height
 Sets absolute width or height of agent in pixels.  This will override the `size` setting.
 ```
 featProp agent.Costume.width setTo 10
 featProp agent.Costume.height setTo 20
 ```
 
-#### Set Scale
+### Set Scale
 Sets size of agent relative to base costume as a ratio, where 1 = 100%, 0.5 = 50%, 1.5 = 150%, etc.  By default scale is 1 (100%).  The scaling is applied on top of the `size` or `width/height` the costume has been set to.  For example, if `size=10`, and `scale=2`, then costume will be set to `10 x 2 = 20 pixels`
 ```
 featProp agent.Costume.scale setTo 2
@@ -47,7 +47,7 @@ featProp agent.Costume.scaleY setTo 4
 // featProp agent.Physics scale <ratio>
 ```
 
-#### Set Movement
+### Set Movement
 To set position
 ```
 addFeature Movement
@@ -76,7 +76,7 @@ To set movement type
 See also [Movement](Scripting/Movement)
 
 
-#### Set Touches
+### Set Touches
 On the source (Moth) agent:
 ```
 # BLUEPRINT Moth
@@ -96,7 +96,7 @@ addFeature Physics
 addFeature Costume
 ```
 
-#### Set Character Text Label
+### Set Character Text Label
 Set custom text label:
 ```
 # BLUEPRINT Moth
@@ -111,7 +111,7 @@ addProp energyLevel number 0
 featProp Moth.AgentWidgets.textProp setTo energyLevel
 ```
 
-#### Set Character Meter
+### Set Character Meter
 Set meter value:
 ```
 # BLUEPRINT Moth
