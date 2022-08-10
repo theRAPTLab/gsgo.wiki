@@ -9,6 +9,8 @@ Table of Contents
 # Recipes
 
 ### Set Costume
+* `.json` files are TexturePacker spritesheets that contain more than one image.  By default, frame 0 of the spritesheet will be displayed.  You can set the frame using `agent.Costume.currentFrame` property
+* `.png` are simple single images.
 ```
 addFeature Costume
 featProp agent.Costume.costumeName setTo `square.json`
