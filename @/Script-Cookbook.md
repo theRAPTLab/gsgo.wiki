@@ -28,7 +28,7 @@ featProp agent.Costume.size setTo 10
 ```
 
 ### Set Width / Height
-Sets absolute width or height of agent in pixels.  This will override the `size` setting.
+Sets absolute width or height of agent in pixels.  This will override the `size` setting.  Use this to deform the image.
 ```
 featProp agent.Costume.width setTo 10
 featProp agent.Costume.height setTo 20
