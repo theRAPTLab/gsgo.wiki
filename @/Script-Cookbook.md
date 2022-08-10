@@ -18,7 +18,7 @@ featProp agent.Costume.costumeName setTo `square.json`
 ```
 
 ### Set Size
-Sets absolute size of agent in pixels
+Sets absolute size of agent in pixels (world units).  Sets the largest side of the sprite to the <size> to retain the aspect ratio.
 ```
 featProp agent.Costume.size setTo 10
 
