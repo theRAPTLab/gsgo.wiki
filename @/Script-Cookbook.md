@@ -55,7 +55,7 @@ featCall agent.Movement queuePosition <x> <y>
 ```
 
 To set movement type
-* `wander` around.  <distance> determines how far the agent can move with each step, effectively setting the speed
+* `wander` around.  <distance-in-pixels> determines how far the agent can move with each step, effectively setting the speed
   ```
   featCall agent.Movement setMovementType wander <distance-in-pixels>
   ```
@@ -63,7 +63,7 @@ To set movement type
   ```
   featCall agent.Movement setMovementType static
   ```
-* `goLocation` -- move to a specific spot
+* `goLocation` -- move to a specific spot.  `featProp agent.Movement.distance` determines how far the agent can move with each step, effectively setting the speed
   ```
   featProp agent.Movement targetX setTo <x>
   featProp agent.Movement targetY setTo <y>
