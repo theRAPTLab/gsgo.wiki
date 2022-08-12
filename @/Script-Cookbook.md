@@ -74,7 +74,7 @@ Sets how characters move about.  See also [Movement](Scripting/Movement)
   ```
   // stop moving
   addFeature Movement
-  featProp agent.Movement.movementType setTo top
+  featProp agent.Movement.movementType setTo stop
   ```
 ### `setLocation`
   ```
