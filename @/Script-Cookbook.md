@@ -122,7 +122,7 @@ On the source (Moth) agent:
   ]]
   ```
 
-On the target (Tree) agent:
+On the target (Tree) agent: **IMPORTANT: Touches won't work if the target does not have Physics enabled**
   ```
   # BLUEPRINT Tree
   addFeature Physics
