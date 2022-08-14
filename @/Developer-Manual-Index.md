@@ -19,7 +19,7 @@
 
 #### RESEARCHERS
 
-* [Help Authoring[(Developer/Help-Authoring)
+* [Help Authoring](Developer/Help-Authoring)
 * [Research Logging](Developer/Research-Logging)
 
 
