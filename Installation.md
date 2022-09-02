@@ -5,7 +5,7 @@
 GEM-STEP consists of a suite of tools.  Running GEM-STEP requires setting up each of these systems.
 
 I. Server
-1. Set up the development environment
+1. Set up the [development environment](Deployment/Installation)
 2. Set up the repo
 3. Set up local environment
 	1. Read the [Settings Overview](Developer/Settings-Overview)
