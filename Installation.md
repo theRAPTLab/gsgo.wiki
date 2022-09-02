@@ -19,6 +19,11 @@ I. Server
 7. Set up locale -- tracking boundaries for specific pozyx/ptrack installation locations
 
 8. [Daily Startup](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-running.md)
+  ```
+  npm run bootstrap  # only for first run or package rebuild
+  npm run build      # only for server-side rebuild
+  npm run gem        # daily startup
+  ```
 
 II. Curriculum Development
 1. Set up project templates
