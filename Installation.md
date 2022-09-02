@@ -18,7 +18,7 @@ I. Server
 6. (Optional: Set up PTrack Tracking)
 7. Set up locale -- tracking boundaries for specific pozyx/ptrack installation locations
 
-8. Daily Startup
+8. [Daily Startup](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-running.md)
 
 II. Curriculum Development
 1. Set up project templates
