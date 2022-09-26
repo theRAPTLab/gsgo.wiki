@@ -2,6 +2,8 @@
 
 # Setting Up Logging
 
+The system does not log data by default.  You need to click the "Log" checkbox to start streaming data to logs.
+
 Research logging is implemented as an URSYS call that is inserted into the code at relevant points.
 
 * Logs are CSV files
