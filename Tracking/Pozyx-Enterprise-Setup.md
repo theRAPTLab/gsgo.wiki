@@ -1,3 +1,6 @@
+These are notes on configuring and troubleshooting a new Pozyx Enterprise system for GEM-STEP. This assumes that you have already set up and calibrated the physical Pozyx Enterprise system, including anchors and tags.  
+
+
 #### 2021-05-28 Notes
 
 These are the settings that currently work best for me based on VERY LIMITED testing.  I'm able to get tags jitter down to almost usable levels, with a lag around half a second.
