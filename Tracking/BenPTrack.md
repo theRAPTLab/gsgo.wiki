@@ -1,4 +1,8 @@
-This is a draft guide to configuring and troubleshooting connection problems when setting up a new OpenPTrack system for GEM-STEP.  This is not official OpenPTrack documentation and subject to change.  Updated 10/16/2021.
+This is a draft guide to configuring and troubleshooting connection problems when setting up a new OpenPTrack system for GEM-STEP.  This assumes that you have already set up and calibrated the physical OpenPTrack system.  The instructions focus on how to set up OpenPTrack for broadcasting PTrack data over the local network for GEM-STEP consumption.
+
+This is not official OpenPTrack documentation and subject to change.  
+
+Updated 10/16/2021.
 
 
 # Other Resources
