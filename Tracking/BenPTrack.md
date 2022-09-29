@@ -1,19 +1,13 @@
+This is a draft guide to configuring and troubleshooting connection problems when setting up a new OpenPTrack system for GEM-STEP.  This is not official OpenPTrack documentation and subject to change.  Updated 10/16/2021.
 
 
+# Other Resources
 
-
-
-
-# Resources
-
-* [OpenPTrack v2 Documentation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data)
-* [PLAE/iSTEP PTrack Troubleshooting](https://gitlab.com/stepsys/plae/PLAE/-/wikis/USER-MANUAL:-TROUBLESHOOTING:-OpenPTrack-to-STEP)
-
+* [OpenPTrack v2 Documentation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data) -- Official PTrack Documentation
+* [PLAE/iSTEP PTrack Troubleshooting](https://gitlab.com/stepsys/plae/PLAE/-/wikis/USER-MANUAL:-TROUBLESHOOTING:-OpenPTrack-to-STEP) -- Troubleshooting tips from the previous incarnation in PLAE.
 
 
 # Guide
-
-[A draft guide to troubleshooting connection problems when setting up a new OpenPTrack system.  Updated 10/16/2021.]
 
 PTRACK = OpenPTrack server running tracking software.  [This guide assumes version Open PTrack running on Ubuntu 18.04 installed by Simeon circa Nov 2019.  PTrack now runs inside a Docker container.]
 
