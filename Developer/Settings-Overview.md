@@ -5,9 +5,9 @@ After installing the development tools, you need to configure your local develop
 Generally you'll want to do four things:
 
 1. [Set up Local Settings](Developer/Setup-Local-Settings)
-   2. [Set up Local Assets](Developer/Setup-Local-Assets)
-   3. [Connect Pozyx to GEMSTEP](Tracking/Pozyx-Setup) _(optional)_
-   4. [Connect PTrack to GEMSTEP](Tracking/PTrack-Setup) _(optional)_
+2. [Set up Local Assets](Developer/Setup-Local-Assets)
+3. [Connect Pozyx to GEMSTEP](Tracking/Pozyx-Setup) _(optional)_
+4. [Connect PTrack to GEMSTEP](Tracking/PTrack-Setup) _(optional)_
 
 
 
