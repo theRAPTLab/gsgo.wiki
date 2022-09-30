@@ -1,8 +1,17 @@
-After installing the development tools, you need to configure your local development (if you're coding) or production (if you're a researcher setting a 'game server') environment before running the simulation.
+After installing the development tools, you need to configure your local development (if you're coding) or production (if you're a researcher setting a 'game server') environment before running the simulation.  
 
 
 
-There are four key types of settings to configure.  The settings are stored either in the "Locale" or "Local" settings:
+Generally you'll want to do four things:
+
+1. [Set up Local Settings](Developer/Setup-Local-Settings)
+   2. [Set up Local Assets](Developer/Setup-Local-Assets)
+   3. [Connect Pozyx to GEMSTEP](Tracking/Pozyx-Setup) _(optional)_
+   4. [Connect PTrack to GEMSTEP](Tracking/PTrack-Setup) _(optional)_
+
+
+
+Here's an overview of what they are. There are four key types of settings to configure.  The settings are stored either in the "Locale" or "Local" settings:
 
 * Transforms for Pozyx and PTrack -- Defines the transforms used to convert Pozyx and PTrack tracking data into world coordinates.  These are defined in `Locale` settings.
 * Tracking Server URL -- Defines the IP address of the Pozyx and PTrack servers.  This is defined in `Local` settings.
