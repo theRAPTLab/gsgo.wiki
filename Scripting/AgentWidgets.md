@@ -1,4 +1,4 @@
-See !92 !110 !113
+See !92 !110 !113 !290
 
 ---
 
@@ -129,9 +129,13 @@ NOTE: the quote is necessary.
 
 # Line Graphs
 
+Currently Line Graphs are implemented essentially as time-based graphs that plot a single value over time.
+
 ## `graphProp` property
 
 Like Meters, you can bind a graph to an agent property.  The graphs will then automatically update as the property changes.
+
+Graphs will automatically scale themselves to show ALL the values, changing the Y axis minimum and maximum values automatically.  The Y axis labels are automatically inserted.  If you need a fixed scale on your graph, use `graphMinY` and `graphMaxY` -- see next entry.
 
 #### Syntax
 
@@ -147,6 +151,57 @@ addFeature AgentWidgets
 featProp Moth.AgentWidgets graphProp setTo energyLevel
 ```
 
+## `graphGlobalProp` property
+
+You can also bind a graph to a global property.  It works pretty much like `graphPop`.  See the "Global Feature" for more information on how to set up a Global Property.
+
+#### Syntax
+
+`featProp <blueprint>.Graphing graphGlobalProp <property>`
+
+where `<property>` is a global property.  NOTE that you do not need to prefix the popertyname with `global`, e.g. use `totalEnergy`, not `global.totalEnergy`.
+
+`graphMinX`,`graphMaxX`,`graphMinY`,`graphMaxY`, and `graphFrequency` affect for both `graphProp` and `graphGlobalProp`.
+
+#### Example
+```
+# BLUEPRINT Global
+addProp totalEnergy number 0
+```
+
+```
+# BLUEPRINT AlgaeGraph
+addFeature Graphing
+featProp Graphing graphGlobalProp setTo 'totalEnergy'
+```
+
+
+## `graphMinX`, `graphMaxX`, `graphMinY`, `graphMaxY` property
+
+Graphs normally rescale themselves based on the range of input values they receive.  If you need the graph to use a fixed scale, e.g. from 0 to 1000, set these minimum and maximum values.  If graphMinY or graphMaxY are not set, the system will automatically fit the graph values onto the graph, calculating the bounds dynamically.
+
+NOTE that if a value exceeds the `graphMaxY` value, the line will still be plotted even if it extends beyond the top of the graph.  To "clip" the graph, set the min and max on the **property** being graphed.  e.g. if `graphProp` is set to `eneryLevel`, do a `prop energyLevel setMax 100` to make sure any attempt to set `energyLevel` above 100 will be clipped to 100. 
+
+NOTE the `graphMinX` and `graphMaxX` values have not been fully tested and may result in some odd behavior.  X axis labels have not been implemented.
+
+#### Syntax
+
+`featProp <blueprint>.Graphing graphProp setTo <property>`
+
+where `<property>` is an agent property.
+
+#### Example
+
+To use:
+```
+addFeature Graphing
+addProp energyLevel number 50
+featProp Graphing graphProp setTo 'energyLevel'
+featProp Graphing graphMinY setTo 0
+featProp Graphing graphMaxY setTo 100
+```
+This will generate a graph with a maximum of 100, and a point starting at 50.
+
 ## `graphFrequency` property
 
 `graphFrequency` is how often you want the value to be plotted, in number of frame steps between updates.  <frequency> will default to 30, or once a second, if it is not included.
@@ -159,18 +214,6 @@ We recommend using a frequency of no less than `30` -- this will plot a point on
 `featProp <blueprint>.AgentWidgets graphFrequency setTo <frequency>`
 
 where `<frequency>` is the number of frames to skip between each graph plot.  Max is 1.
-
-
-## `graphGlobalProp` property
-
-You can also bind a graph to a global property.  It works pretty much like `graphPop`.  See the "Global Feature" for more information on how to set up a Global Property.
-
-#### Syntax
-
-`featProp <blueprint>.AgentWidgets graphGlobalProp <property>`
-
-where `<property>` is a global property.  `graphFrequency` is used for both `graphProp` and `graphGlobalProp`.
-
 
 
 ## `isLargeGraphic` property
@@ -201,4 +244,3 @@ where `<string>` is your message.
 
 #### Example
 `featCall AgentWidgets showMessage 'Hello World'`
-
