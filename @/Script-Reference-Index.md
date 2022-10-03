@@ -60,7 +60,7 @@
 [GFeatures Overview](Scripting/Features) -- General Principles
 
 * [Global](Scripting/Global) -- global props
-* [AgentWidgets](Scripting/AgentWidgets) -- text, meter
+* [Graphing-(Formerly-AgentWidgets)](Graphing-(Formerly-AgentWidgets))- text, meters, graphs
 * [Costume](Scripting/Costume) -- setColorize
 * [Cursor](Scripting/Cursor)
 * [Movement](Scripting/Movement)
