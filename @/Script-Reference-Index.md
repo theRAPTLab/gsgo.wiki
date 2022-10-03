@@ -60,7 +60,7 @@
 [GFeatures Overview](Scripting/Features) -- General Principles
 
 * [Global](Scripting/Global) -- global props
-* [Graphing (Formerly AgentWidgets)](https://gitlab.com/stepsys/gem-step/gsgo/-/wikis/Scripting/Graphing-(Formerly-AgentWidgets))- text, meters, graphs
+* [Graphing (Formerly AgentWidgets)](Scripting/Graphing-(Formerly-AgentWidgets))- text, meters, graphs
 * [Costume](Scripting/Costume) -- setColorize
 * [Cursor](Scripting/Cursor)
 * [Movement](Scripting/Movement)
