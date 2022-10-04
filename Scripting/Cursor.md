@@ -101,6 +101,14 @@ Things to watch out for:
 * Remove any unnecessary Movement methods from characters that are supposed to be controlled by a cursor.  Otherwise they may suddenly come to life and ignore the cursor controls.
 * Cursor controls around stage boundaries might be problematic, especially if there is bounce or wrapping active.
 
+## `cursorTargetId` property
+
+The `cursorTargetId` is the agent id of the character that the cursor is controlling.  Generally you do not want to edit this directly (results might not be what you expect since it is set internally by the Cursor feature), but you can use this to look up the value of the property, e.g.
+
+```
+ifFeatProp agent.Cursor.cursorTargetId equal '10' [[...]]
+```
+
 
 ## `releaseCursor` method
 
