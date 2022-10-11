@@ -5,6 +5,8 @@
 
 #### INSTALLATION
 
+[Installation Overview](Deployment/Installation-Overview)
+
 1. [Installing the Development Tools on a New Machine](Deployment/Installation)
 2. Preparing the Physical Site
    1. [Set up PTrack tracking hardware](Tracking/BenPTrack) _(optional)_
