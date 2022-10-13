@@ -8,7 +8,7 @@
 [Installation Overview](Installation-Overview) -- READ THIS to get started!
 
 Shortcuts to the most common installation instructions:
-* [Install Development Tools](Developer/Installing-Development-Tools)
+* [Install Development Tools](Developer/Install-Development-Tools)
 * [Settings Overview](Developer/Settings-Overview)
 * [Daily Operations Overview ](Developer/Daily)
 
