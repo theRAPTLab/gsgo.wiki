@@ -64,6 +64,6 @@ Generally all you need to do is open a browser and point it at the IP address th
 
 There are three different applications that you can start:
 
-1. A Character Controller application that can be used to control one of the characters during a simulation run.
-2. A Script Editor application to edit one of the GEMSCRIPT that is defining one of the character types.
-3. A Viewer application that can display another simulation screen (e.g. if you want to add a secondary projection on another wall or floor)
+1. A **Character Controller** application that can be used to control one of the characters during a simulation run.
+2. A **Script Editor** application to edit one of the GEMSCRIPT that is defining one of the character types.
+3. A **Viewer** application that can display another simulation screen (e.g. if you want to add a secondary projection on another wall or floor)
