@@ -63,4 +63,4 @@ Your development environment should be all set up and you can now run the applic
 
 ### 6. Running the System
 
-After you've installed the development environment, follow the guide in [`docs/20-tooling/20-dev-running.md`](https://gitlab.com/stepsys/gem-step/gsgo/-/blob/dev/docs/20-tooling/20-dev-running.md). It covers running, updating, and switching different development branches.
+After you've installed the development environment, follow the guide in [Daily Operations](Developer/Daily). It covers running, updating, and switching different development branches.
