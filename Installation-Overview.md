@@ -14,17 +14,21 @@ GEM-STEP consists of a suite of tools running on multiple devices. Running GEM-S
 
 Setting up the server involves installing the developer tools, loading the repository, and defining various local settings.
 
-1. Set up the [development environment](Deployment/Installation)
-2. Set up local environment
+### A. First Time Installation
+
+1. Set up the development environment by [Installing Development Tools](Developer/Install-Development-Tools)
+2. Set up the tracking systems
+   1. (Optional: Set up [Pozyx Tracking](Tracking/Pozyx-Enterprise-Setup))
+   1. (Optional: Set up [PTrack Tracking](Tracking/BenPTrack))
+4. Set up local environment
    1. Read the [Settings Overview](Developer/Settings-Overview)
    2. [Set up Local Settings](Developer/Setup-Local-Settings)
    3. [Set up Local Assets](/Developer/Setup-Local-Assets)
-3. Set up [project assets](Developer/Setup-Local-Assets)
-4. (Optional: Set up [Pozyx Tracking](Tracking/Pozyx-Enterprise-Setup))
-5. (Optional: Set up [PTrack Tracking](Tracking/BenPTrack))
-6. Set up/calibrate locale -- tracking boundaries for specific pozyx/ptrack installation locations
+   4. Set up/calibrate locale -- tracking boundaries for specific pozyx/ptrack installation locations
 7. (Optional: Set up [webcam](https://gitlab.com/stepsys/gem-step/gsgo/-/merge_requests/276 "Feature: WebCam"))
-8. [Daily Startup](Developer/Daily)
+
+### B. Daily Operation
+1. [Daily Startup](Developer/Daily)
 
 ```
 npm run bootstrap  # only for first run or package rebuild
