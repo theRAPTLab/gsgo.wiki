@@ -5,19 +5,12 @@
 
 #### INSTALLATION
 
-[Installation Overview](Installation-Overview)
+[Installation Overview](Installation-Overview) -- READ THIS to get started!
 
-1. [Installing the Development Tools on a New Machine](Deployment/Installation)
-2. Preparing the Physical Site
-   1. [Set up PTrack tracking hardware](Tracking/BenPTrack) _(optional)_
-   1. [Set up Pozyx tracking hardware](Tracking/Pozyx-Enterprise-Setup) _(optional)_
-3. Preparing the Simulation Server
-   1. [Settings Overview](Developer/Settings-Overview) -- **Read this first!**  (Locale vs Local Settings vs Local Assets)
-   1. [Set up Local Settings](Developer/Setup-Local-Settings)
-   1. [Set up Local Assets](Developer/Setup-Local-Assets) -- See also [Project Files Overview](Developer/Project-Files-Overview)
-   1. [Connect Pozyx to GEMSTEP](Tracking/Pozyx-Setup) _(optional)_
-   1. [Connect PTrack to GEMSTEP](Tracking/PTrack-Setup) _(optional)_
-4. [Daily Operations Overview ](Developer/Daily)
+Shortcuts to the most common installation instructions:
+* [Install Development Tools](Developer/Installing-Development-Tools)
+* [Settings Overview](Developer/Settings-Overview)
+* [Daily Operations Overview ](Developer/Daily)
 
 #### RESEARCHERS
 
