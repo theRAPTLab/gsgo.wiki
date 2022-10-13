@@ -16,20 +16,26 @@ Setting up the server involves installing the developer tools, loading the repos
 
 ### A. First Time Installation
 
+If you have not installed the development tools required to run the project, you'll have to do this once.
+
 1. Set up the development environment by [Installing Development Tools](Developer/Install-Development-Tools)
 2. Set up the tracking systems
    1. (Optional: Set up [Pozyx Tracking](Tracking/Pozyx-Enterprise-Setup))
    1. (Optional: Set up [PTrack Tracking](Tracking/BenPTrack))
-4. Set up local environment
+3. Set up local environment
    1. Read the [Settings Overview](Developer/Settings-Overview)
    2. [Set up Local Settings](Developer/Setup-Local-Settings)
    3. [Set up Local Assets](/Developer/Setup-Local-Assets)
    4. Set up/calibrate locale -- tracking boundaries for specific pozyx/ptrack installation locations
-7. (Optional: Set up [webcam](https://gitlab.com/stepsys/gem-step/gsgo/-/merge_requests/276 "Feature: WebCam"))
+4. (Optional: Set up [webcam](https://gitlab.com/stepsys/gem-step/gsgo/-/merge_requests/276 "Feature: WebCam"))
 
 ### B. Daily Operation
-1. [Daily Startup](Developer/Daily)
 
+After the development tools have been set up and initialized, you can start up the simulation daily with these instructions.
+
+1. [Daily Startup](Developer/Daily) -- A more detailed description of the daily operations.
+
+Quick Reference:
 ```
 npm run bootstrap  # only for first run or package rebuild
 npm run build      # only for server-side rebuild
