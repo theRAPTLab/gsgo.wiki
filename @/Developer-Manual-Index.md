@@ -5,7 +5,7 @@
 
 #### INSTALLATION
 
-[Installation Overview](Deployment/Installation-Overview)
+[Installation Overview](Installation-Overview)
 
 1. [Installing the Development Tools on a New Machine](Deployment/Installation)
 2. Preparing the Physical Site
