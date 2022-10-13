@@ -1,6 +1,6 @@
 # Daily Operations with GEM-STEP
 
-This presumes you have successfully [installed and initialized](Deployment/Installation) the development environment.
+This presumes you have successfully [installed and initialized](Developer/Install-Development-Tools) the development environment.
 
 ## 1. Running GEM-STEP
 
