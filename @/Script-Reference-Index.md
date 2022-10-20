@@ -29,7 +29,7 @@
 
 #### GEMSCRIPT Keywords
 * \# -- PRAGMA
-* OnEvent -- 'Start', 'RoundInit', 'Costumes', 'RoundStop'
+* [OnEvent](Scripting/OnEvent] -- 'Start', 'RoundInit', 'Costumes', 'RoundStop'
 
 ---
 
