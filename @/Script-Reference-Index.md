@@ -27,12 +27,6 @@
 
 ---
 
-#### GEMSCRIPT Keywords
-* \# -- PRAGMA
-* [OnEvent](Scripting/OnEvent) -- 'Start', 'RoundInit', 'Costumes', 'RoundStop'
-
----
-
 #### Project Definition
 * [`*.gemprj Project Files Overview](Developer/Project-Files-Overview) -- info about the format
 * [Project Settings](Scripting/Project-Settings) -- includes entity wrapping
@@ -40,6 +34,12 @@
 * [Defining Input Controls PTrack/Pozyx/CharControl Overview](Scripting/Input)
   * [Direct Control via `# TAG` Pragma](Scripting/Input-TAG-Pragma)
   * [Indirect Control via Cursor](Scripting/Cursor)
+
+---
+
+#### GEMSCRIPT Keywords
+* \# -- PRAGMA
+* [OnEvent](Scripting/OnEvent) -- 'Start', 'RoundInit', 'Costumes', 'RoundStop'
 
 ---
 
