@@ -4,8 +4,6 @@
 
 The `onEvent` code block will run ONCE every time the event is fired.
 
-`onEvent` calls should be placed under the `# PROGRAM EVENT` pragma.
-
 There are currently four available events:
 * `RoundInit` -- Fires when the "Prep Round" button is pushed
 * `Costumes` -- Fires when the "Pick Character" button is pushed
@@ -16,7 +14,6 @@ There are currently four available events:
 #### Syntax
 
 ```
-# PROGRAM EVENT
 onEvery <event> [[ <code> ]]
 ```
 
