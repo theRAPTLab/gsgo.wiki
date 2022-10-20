@@ -5,10 +5,10 @@
 The `onEvent` code block will run ONCE every time the event is fired.
 
 There are currently four available events:
-* `RoundInit` -- Fires when the "Prep Round" button is pushed
-* `Costumes` -- Fires when the "Pick Character" button is pushed
-* `Start` -- Fires when the Simulation "Start" button is pushed
-* `RoundStop`-- Fires when the "Stop" round button is pushed
+* `RoundInit` -- Fires when the "PREP ROUND" button is pushed
+* `Costumes` -- Fires when the "PICK CHARACTERS" button is pushed
+* `Start` -- Fires when the "START ROUND" button is pushed
+* `RoundStop`-- Fires when the "STOP ROUND" round button is pushed
 
 
 #### Syntax
