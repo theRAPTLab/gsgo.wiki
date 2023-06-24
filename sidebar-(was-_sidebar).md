@@ -5,9 +5,10 @@ Click on the MAIN TITLES to jump to the subject index, or click one of the SHORT
 
 #### [DEVELOPER MANUAL](Developer-Manual-Index)
 
-* [Readme First](Readme)
-* [Installation](Installation)
+* [Contributors Read Me First](Introduction)
+* [Installation Overview](Installation-Overview)
+* [Install Development Tools](Install-Development-Tools)
 * [Reporting Bugs](Reporting-Bugs)
 
 #### [SCRIPT REFERENCE](Script-Reference-Index) 
-* [Getting Started](Working-With-GemScript)
+* [Working with GEMScript](Working-With-GemScript)
