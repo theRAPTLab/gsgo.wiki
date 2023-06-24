@@ -68,3 +68,4 @@ For more information on [npm scripts](npm-scripts).
 # Wiki Editing Tips
 
 * Referencing code files from wiki: Use `[label](../blob/dev/*.js)` e.g. [../blob/dev/README.md](../blob/dev/README.md)
+* GitHub's wiki (Gollum) allows for organizing wiki files by folder, but pages are referenced as via a flat strucuture.  e.g. you can save a file at `/Developer/Introduction`, but when referencing it, you need to use `[Developer Introduction](Introduction)`.  Also, all pages must have unique names, e.g. you can't have a `/User/Introduction` and `/Developer/Introduction` page.  Instead, use `/User/User-Introduction` and `/Developer/Developer-Introduction`.  Note that many gitlab-originated links need to be fixed to address this.
