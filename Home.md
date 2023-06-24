@@ -18,7 +18,7 @@ Note: Try clicking **View All Pages** on the right sidebar if you can't find som
 
 0. Technical Requirements -- Server is a **Node** application developed for **Mac**.  Clients are **Chrome** browsers on Mac, Windows, iOS, Android.  Other browsers may or may not work.
 1. [Installation Overview](Installation-Overview) -- Updated installation guide for 2022.
-~1. [README](../../blob/dev/README.md) -- The README file covers first time [installation](../../blob/dev/docs/20-tooling/20-dev-install.md) and [daily running](../../blob/dev/docs/20-tooling/20-dev-running.md).~
+~1. [README](../blob/dev/README.md) -- The README file covers first time [installation](../blob/dev/docs/20-tooling/20-dev-install.md) and [daily running](../blob/dev/docs/20-tooling/20-dev-running.md).~
 2. [Contributor Introduction](CIntroduction) -- If you are planning on contributing code, please review this introduction.
 3. [Report Bugs](Reporting-Bugs)
 
