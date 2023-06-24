@@ -62,4 +62,4 @@ For more information on [npm scripts](npm-scripts).
 
 # Wiki Editing Tips
 
-* Referencing code files from wiki: Use `[label](../../blob/dev/*.js)` e.g. [../../blob/dev/README.md](../../blob/dev/README.md)
+* Referencing code files from wiki: Use `[label](../blob/dev/*.js)` e.g. [../blob/dev/README.md](../blob/dev/README.md)
