@@ -1,7 +1,12 @@
+_2023-06-24 UPDATE: NOTE that this wiki was ported from gitlab.com.  As a result there are many **broken links**.  Your best bet is to use the sidebar to view all pages._
+
+***
+
+
+
 The **GEM-STEP Foundation Wiki** describes how to install, operate, and modify the system. 
 
 
-2023-06-24 UPDATE: NOTE that this wiki was ported from gitlab.com.  As a result not all links are currently function.  Your best bet is to use the sidebar to view all pages.
 
 
 #### Main Sections
