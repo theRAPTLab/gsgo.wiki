@@ -1,5 +1,7 @@
 _2023-06-24 UPDATE: NOTE that this wiki was ported from gitlab.com.  As a result there are many **broken links**.  Your best bet is to use the sidebar to view all pages._
 
+NOTE: GitLab-originated "Merge Requests" are in the github repo as "Issues" labeled "gitlab merge request".
+
 ***
 
 
