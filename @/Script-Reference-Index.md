@@ -17,59 +17,59 @@
 ---
 
 #### Numbers
-* [Number Methods](Scripting/Number-Methods) -- addRnd, subRnd
-* [Stack Operations](Scripting/Stack-Operations)
+* [Number Methods](Number-Methods) -- addRnd, subRnd
+* [Stack Operations](Stack-Operations)
 
 ---
 
 #### Sprites
-* [Sprite Art Assets](Scripting/Sprite-Art-Assets)
+* [Sprite Art Assets](Sprite-Art-Assets)
 
 ---
 
 #### Project Definition
-* [`*.gemprj Project Files Overview](Developer/Project-Files-Overview) -- info about the format
-* [Project Settings](Scripting/Project-Settings) -- includes entity wrapping
-* [Rounds](Scripting/Rounds) -- Defining simulation rounds
-* [Defining Input Controls PTrack/Pozyx/CharControl Overview](Scripting/Input)
-  * [Direct Control via `# TAG` Pragma](Scripting/Input-TAG-Pragma)
-  * [Indirect Control via Cursor](Scripting/Cursor)
+* [`*.gemprj Project Files Overview](Project-Files-Overview) -- info about the format
+* [Project Settings](Project-Settings) -- includes entity wrapping
+* [Rounds](Rounds) -- Defining simulation rounds
+* [Defining Input Controls PTrack/Pozyx/CharControl Overview](Input)
+  * [Direct Control via `# TAG` Pragma](Input-TAG-Pragma)
+  * [Indirect Control via Cursor](Cursor)
 
 ---
 
 #### GEMSCRIPT Keywords
 * \# -- PRAGMA
-* [OnEvent](Scripting/OnEvent) -- 'Start', 'RoundInit', 'Costumes', 'RoundStop'
+* [OnEvent](OnEvent) -- 'Start', 'RoundInit', 'Costumes', 'RoundStop'
 
 ---
 
 #### Agent Properties
-* [Default Agent Script](Scripting/Default-Agent-Script)
+* [Default Agent Script](Default-Agent-Script)
 * alpha -- see Costume
 * color -- see Costume
 * isInert
 * visible
-* [ZIndex](Scripting/ZIndex)
+* [ZIndex](ZIndex)
 
 #### Cross-Feature Techniques
-* [Camouflage](Scripting/Camouflage)
-* [Histogram](Scripting/Histogram)
+* [Camouflage](Camouflage)
+* [Histogram](Histogram)
 
 #### GFeatures
 
-[GFeatures Overview](Scripting/Features) -- General Principles
+[GFeatures Overview](Features) -- General Principles
 
-* [Global](Scripting/Global) -- global props
-* [Graphing (Formerly AgentWidgets)](Scripting/Graphing-(Formerly-AgentWidgets))- text, meters, graphs
-* [Costume](Scripting/Costume) -- setColorize
-* [Cursor](Scripting/Cursor)
-* [Movement](Scripting/Movement)
-* [Physics](Scripting/Properties-and-Physics)
-* [Population](Scripting/Population) -- createAgent
-* [Timer](Scripting/Timer)
-* [Touches](Scripting/Touches)
-* [Vision](Scripting/Vision)
+* [Global](Global) -- global props
+* [Graphing (Formerly AgentWidgets)](Graphing-(Formerly-AgentWidgets))- text, meters, graphs
+* [Costume](Costume) -- setColorize
+* [Cursor](Cursor)
+* [Movement](Movement)
+* [Physics](Properties-and-Physics)
+* [Population](Population) -- createAgent
+* [Timer](Timer)
+* [Touches](Touches)
+* [Vision](Vision)
 
 #### Conditions
-* [Every](Scripting/Every)
-* [Conditions](Scripting/Conditions) -- `when`, `touches`
+* [Every](Every)
+* [Conditions](Conditions) -- `when`, `touches`
