@@ -1,7 +1,7 @@
 WIP...
 
 The assets system is used to load:
-* project files (.gemproj)
+* project files (.gemprj)
 * sprites (.jpg, .png, etc.)
 * preferences files (.toml)
 
