@@ -23,6 +23,7 @@ Shortcuts to the most common installation instructions:
 NOTE: For historical reasons, "**model**" and "**project**" are essentially synonymous.
 
 * [System Requirements](Developer/System-Requirements)
+* [Assets System](Assets)
 * [ScriptEngine Concepts](Script%20Engine/Engine-Concepts)
 * [Compiler Overview](Script%20Engine/Compiler-Overview)
 * [Compiler Keyword Cookbook](Scripting/Keyword-Cookbook)
