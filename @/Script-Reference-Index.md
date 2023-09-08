@@ -1,7 +1,7 @@
 
 #### HELPFUL REFERENCES
-* [Script Cookbook](@/Script-Cookbook)
-* [Script Troubleshooting](@/Script-Troubleshooting)
+* [Script Cookbook](Script-Cookbook)
+* [Script Troubleshooting](Script-Troubleshooting)
 * GENERAL TIP: Search **merge requests** for documentation of scripting in context and documentation of missing features.
 
 
