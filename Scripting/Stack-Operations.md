@@ -31,3 +31,11 @@ propPop global.totalEnergyLevel
 ```
 
 This will subtract agent.energyLevel from global.totalEnergyLevel and place the new value in global.totalEnergyLevel.
+
+
+## Related Stack Keywords
+
+* `featPropPop`
+* `featPropPush`
+* `propPop`
+* `propPush`
