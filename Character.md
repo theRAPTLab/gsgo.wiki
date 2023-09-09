@@ -18,3 +18,5 @@ prop character.colour setTo 255
 propPush character.colour
 propPop character.colour
 ```
+
+See also [Debugging](Debugging) for example test scripts that work through the use of `character` in scripts.
