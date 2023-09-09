@@ -44,6 +44,7 @@
 ---
 
 #### Agent Properties
+* [`character` (aka `agent`)](Character)
 * [Default Agent Script](Default-Agent-Script)
 * alpha -- see Costume
 * color -- see Costume
