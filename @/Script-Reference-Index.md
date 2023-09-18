@@ -43,6 +43,11 @@
 
 ---
 
+#### Core Objects
+* GVars -- string, number, boolean
+* [GVar Options/Dictionaries](GVar-Dictionaries)
+
+
 #### Agent Properties
 * [`character` (aka `agent`)](Character)
 * [Default Agent Script](Default-Agent-Script)
