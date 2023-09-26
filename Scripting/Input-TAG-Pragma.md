@@ -1,4 +1,4 @@
-Make sure you read the [Input Overview](Scripting/Input) first!
+Make sure you read the [Input Overview](Input) first!
 
 ---
 
