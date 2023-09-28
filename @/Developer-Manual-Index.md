@@ -9,6 +9,7 @@
 
 Shortcuts to the most common installation instructions:
 * [Install Development Tools](Developer/Install-Development-Tools)
+* [Tracking Index](Tracking-Index)
 * [Settings Overview](Developer/Settings-Overview)
 * [Daily Operations Overview ](Developer/Daily)
 
@@ -30,7 +31,7 @@ NOTE: For historical reasons, "**model**" and "**project**" are essentially syno
 * [Ben's Compiler Notes to Self](Script%20Engine/Bens-Compiler-Notes)
 * [Feature Development](Script-Engine/Feature-Development)
 * [Display Systems](Developer/Display-Systems)
-* [Input Systems](Developer/Input-Systems)
+
 
 #### DEBUGGING NOTES
 
