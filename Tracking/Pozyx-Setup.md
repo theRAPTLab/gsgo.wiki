@@ -216,3 +216,7 @@ The raw tag positions should match the pozyx positions, so you can use those to 
 * Sleeping Tags -- By default, tags go to sleep after 25 blinks. For some reason while asleep they sometimes emit position values that are wildly inaccurate. To squelch this, if we see any large movements (> 0.25) while the tag is relatively still (< 250 mg), we ignore it. See #114.
 * Saving settings -- As mentioned, we still need to build out the system to save locale information, including mqtt IP address and transforms.
 * We still need to spend more time playing with the Pozyx device configurations to see if we can improve performance.
+
+# TIPS
+
+* Pozyx suggests that you can get better positioning accuracy if you move the anchors further apart (10 - 15m).
