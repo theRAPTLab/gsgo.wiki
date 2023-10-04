@@ -198,7 +198,7 @@ I found it rather difficult to evade a predator with the wearable in my space. T
 
 # Obstruction Zones
 
-Pozyx will let you define obstruction zones where tags are not allowed to send data. You can use this to prevent other tags from entering your space. See the pozyx documentation on [Defining Zones](https://docs.pozyx.io/enterprise/defining-zones) for more information on how to set that up.
+Pozyx will let you define obstruction zones where tags are not allowed to send data. Use this to **prevent other tags from entering your space**, e.g. if you have two classrooms set up next to each other. See the pozyx documentation on [Defining Zones](https://docs.pozyx.io/enterprise/defining-zones) for more information on how to set that up.
 
 Any tags in the obstruction zone will not have its data relayed by the pozyx server. From the GEM-STEP side, the tag will simply not be there.
 
