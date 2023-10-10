@@ -16,14 +16,20 @@ Unpredictable things will happen with inline comments.  Most likely they will be
 
 # Comment Features
 
-There are two useful comment features: Comment Types and Bookmarks.
+There are two useful comment features: 1. Comment Types and 2. Bookmarks.
 
-## Comment Types
+## 1. Comment Types
 
-You can define a style for comments based on a simple match string for the comment.  Use the wizard line editor to select the comment type.  You can edit the preferences files to define new comment types.
+You can define a "Comment Type" style based on a simple match string for the comment.  The comment type serves two purposes:
+
+1. You can add a comment by selecting a predefined comment type using the wizard.  Any matching comment type will be styled according to the setting.
+2. You can use the Bookmark menu to quickly jump to a line of code that matches a comment type.
+
+The system has a number of default comment types, but you can define your own comment type in the project assets root folder.
 
 ### Defining Comment Types
-* New Comment Types can be defined using the new `preferences/_comment_types.toml` file.
+
+* New Comment Types can be defined using the a `/gs_assets/art-assets/preferences/_comment_types.toml` file.
 * See the `_comment_types.toml` file for examples.   (attached as a .txt file for ease of reading)
 [_comment_types.toml.txt](https://github.com/theRAPTLab/gsgo/files/12502107/_comment_types.toml.txt)
 * Comment Types in preferences files will override built-in comment types (the console will display a warning that a comment type was previously defined).
@@ -79,7 +85,7 @@ Technical Background: GEMSCRIPT scripts are text lines that are parsed and conve
 ![screenshot_1306](https://github.com/theRAPTLab/gsgo/assets/1403057/be2d4ba4-a118-47ef-8ffd-9805dbd75668)
 
 
-## Bookmarks
+## 2. Bookmarks
 
 Bookmarks can be added to GEMSCRIPT code. When opening a script, users can select a bookmark from a list of bookmarks and automatically scroll to the selected line and enable editing for the line.
 
