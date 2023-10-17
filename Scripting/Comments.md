@@ -27,8 +27,10 @@ You can define a "Comment Type" style based on a simple match string for the com
 
 The system has a number of default comment types, but you can define your own comment type in the project assets root folder.
 
+
 ### Defining Comment Types
 
+* *"Built-in Comment Types"* are defined in the COMMENTTYPEMAP defined in `gs_packages/gem-srv/src/modules/sim/script/tools/comment-utilities.ts`.
 * New Comment Types can be defined using the a `/gs_assets/art-assets/preferences/_comment_types.toml` file.
 * See the `_comment_types.toml` file for examples.   (attached as a .txt file for ease of reading)
 [_comment_types.toml.txt](https://github.com/theRAPTLab/gsgo/files/12502107/_comment_types.toml.txt)
