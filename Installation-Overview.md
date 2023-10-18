@@ -23,9 +23,9 @@ If you have not installed the development tools required to run the project, you
    1. (Optional: Set up [Pozyx Tracking](Tracking/Pozyx-Enterprise-Setup))
    1. (Optional: Set up [PTrack Tracking](Tracking/BenPTrack))
 3. Set up local environment
-   1. Read the [Settings Overview](Developer/Settings-Overview)
-   2. [Set up Local Settings](Developer/Setup-Local-Settings)
-   3. [Set up Local Assets](/Developer/Setup-Local-Assets)
+   1. Read the [Settings Overview](Settings-Overview)
+   2. [Set up Local Settings](Setup-Local-Settings)
+   3. [Set up Local Assets](Setup-Local-Assets)
    4. Set up/calibrate locale -- tracking boundaries for specific pozyx/ptrack installation locations
 4. (Optional: Set up [webcam](https://gitlab.com/stepsys/gem-step/gsgo/-/merge_requests/276 "Feature: WebCam"))
 
