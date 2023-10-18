@@ -18,10 +18,10 @@ Setting up the server involves installing the developer tools, loading the repos
 
 If you have not installed the development tools required to run the project, you'll have to do this once.
 
-1. Set up the development environment by [Installing Development Tools](Developer/Install-Development-Tools)
+1. Set up the development environment by [Installing Development Tools](Install-Development-Tools)
 2. Set up the tracking systems
-   1. (Optional: Set up [Pozyx Tracking](Tracking/Pozyx-Enterprise-Setup))
-   1. (Optional: Set up [PTrack Tracking](Tracking/BenPTrack))
+   1. (Optional: Set up [Pozyx Tracking](Pozyx-Enterprise-Setup))
+   1. (Optional: Set up [PTrack Tracking](BenPTrack))
 3. Set up local environment
    1. Read the [Settings Overview](Settings-Overview)
    2. [Set up Local Settings](Setup-Local-Settings)
@@ -33,7 +33,7 @@ If you have not installed the development tools required to run the project, you
 
 After the development tools have been set up and initialized, you can start up the simulation daily with these instructions.
 
-1. [Daily Startup](Developer/Daily) -- A more detailed description of the daily operations.
+1. [Daily Startup](Daily) -- A more detailed description of the daily operations.
 
 Quick Reference:
 ```
