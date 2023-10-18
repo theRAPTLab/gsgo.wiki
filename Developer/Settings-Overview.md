@@ -4,10 +4,10 @@ After installing the development tools, you need to configure your local develop
 
 Generally you'll want to do four things:
 
-1. [Set up Local Settings](Developer/Setup-Local-Settings)
-2. [Set up Local Assets](Developer/Setup-Local-Assets)
-3. [Connect Pozyx to GEMSTEP](Tracking/Pozyx-Setup) _(optional)_
-4. [Connect PTrack to GEMSTEP](Tracking/PTrack-Setup) _(optional)_
+1. [Set up Local Settings](Setup-Local-Settings)
+2. [Set up Local Assets](Setup-Local-Assets)
+3. [Connect Pozyx to GEMSTEP](Pozyx-Setup) _(optional)_
+4. [Connect PTrack to GEMSTEP](PTrack-Setup) _(optional)_
 
 
 
@@ -40,7 +40,7 @@ For more information, see [!150](https://gitlab.com/stepsys/gem-step/gsgo/-/merg
 * Generally, you would update this whenever you switch classrooms/study groups.  The rationale for this design is that this enables us to show and hide projects for particular groups of participants.
 * Also defines the **MQTT** (Pozyx) and **PTrack** server **URLs**.  Generally you would only need to update the URLs if the Pozyx or PTrack servers change their IP addresses. 
 
-See [Setup Local Settings](Developer/Setup-Local-Settings) for instructions.
+See [Setup Local Settings](Setup-Local-Settings) for instructions.
 
 #### Local Assets
 
@@ -49,4 +49,4 @@ See [Setup Local Settings](Developer/Setup-Local-Settings) for instructions.
 * The default location of the Local Assets folder can be changed via Local Settings (see above).
 * "Local" assets provide students with access to a collection of projects and resources for all users of the system.  You can have different sets of "Local" assets for different classrooms/periods/study groups.
 
-See [Setup Local Assets](Developer/Setup-Local-Assets) for instructions.
+See [Setup Local Assets](Setup-Local-Assets) for instructions.
