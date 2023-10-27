@@ -67,7 +67,7 @@ For more information on [npm scripts](npm-scripts).
 
 ---
 
-# Wiki Editing Tips
+# GitHub Wiki Editing Tips
 
 * Referencing **pull requests**: Use `[#762](../pull/*)`, e.g [#762](../pull/762)
 * Referencing code **files** from wiki: Use `[label](../blob/dev/*.js)` e.g. [../blob/dev/README.md](../blob/dev/README.md)
