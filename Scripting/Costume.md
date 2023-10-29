@@ -20,7 +20,7 @@ There are three color systems: RGB, HSV, and a ColorScale.
 
 During the update loop the Feature color HSV properties are converted to a HEX/RGB color value and the `agent.prop.color` property is set to the color.
 
-This is why in general you should not set `agent.prop.color` directly.
+(This is why in general you should not set `agent.prop.color` directly: the `agent.prop.color` property is overridden with every Costume feature update loop.)
 
 ## Costumes
 
