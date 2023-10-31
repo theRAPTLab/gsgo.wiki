@@ -1,10 +1,5 @@
 See !97 !108 !177
 
----
-
-**TABLE OF CONTENTS**
-
-[[_TOC_]]
 
 ---
 
@@ -27,6 +22,28 @@ During the update loop the Feature color HSV properties are converted to a HEX/R
 Any agent can be assigned a costume.  Costumes can be static PNGs, spritesheets (via TexturePacker), or an animation sequence.
 
 ---
+
+# `color` property
+
+Colorizes a character by overlaying the color on top of the base sprite color. When using the Wizard, the color can be selected via a popup color picker.
+
+## Syntax
+
+`featProp character.Costume.setToColor <decimal>`
+
+where `<decimal>` is a decimal number corresponding to the hex RGB color. e.g. `#FF0000` is `16711680`
+
+There are many ways to set character colors (see all the `featCall` methods and `featProps`  for `Costume`), each of which may override others.  In general, we recommend using the `featProp character.Costume.color setToColor` approach.
+
+Priority Order
+During each Costume update loop, colors are applied in this order:
+* ColorScaleIndex -- if a ColorScaleIndex value is set, it will override any `color` featProp (used for Moths to set a graduated scale of white to black moths).
+* `color` featProp -- If the `color` featProp is set, it will override other color `featCall` methods and `featProps`
+* HSV values from featProp or featCalls -- Otherwise, the character will use the HSV values previously set by any `featCall` or `featProp`s.
+
+Note that you should NOT use `agent.prop.color` to set color as `agent.prop.color` is overwritten by the Costume Feature with each update loop.
+
+
 
 # `setCostume` method
 
@@ -58,7 +75,7 @@ Currently most Costume updates are handled by other Features, so setting this pr
 1. Make sure Physics feature is enabled.
 2. Set the property
 
-## `colorHue`, `colorSaturation`, `colorValue` property
+# `colorHue`, `colorSaturation`, `colorValue` property
 
 Costumes now use HSV as the core color model. You can now set these properties directly. The agent color will be set automatically during the `SIM/VIS_UPDATE` phase based on the three values.
 
