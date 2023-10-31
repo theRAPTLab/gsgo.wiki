@@ -2,11 +2,14 @@ See !110
 
 ---
 
-**TABLE OF CONTENTS**
+## `setToColor` method
 
-[[_TOC_]]
+Colors are implemented as GVar numbers. You could use `setTo` or `setToColor` to set a color, the difference being with `setTo` you would have to enter a number, while with `setToColor` you would be able to use a color picker.
 
----
+#### Syntax
+`featProp character.Costume.color setToColor <decimal>`
+
+Where color is a decimal number corresponding to the hex RGB color. e.g. `#FF0000` is `16711680`.
 
 
 ## `setToRnd` method
