@@ -29,7 +29,7 @@ Colorizes a character by overlaying the color on top of the base sprite color.  
 
 ```
 addFeature Costume
-featProp character.Costume.color setColorTo 16711680
+featProp character.Costume.color setToColor 16711680
 ```
 Where color is a decimal number corresponding to the hex RGB color.  e.g. `#FF0000` is `16711680`
 
