@@ -44,7 +44,7 @@
 ---
 
 #### Core Objects
-* GVars -- string, number, boolean
+* GVars -- string, number, boolean -- see [Numbers](#numbers) above.
 * [GVar Options/Dictionaries](GVar-Dictionaries)
 
 
