@@ -23,6 +23,17 @@ This is a collection of short "recipes" that demonstrate how to use the differen
   // featCall agent.Costume setCostume 'square.json' <frame>
   ```
 
+## Set Color
+
+Colorizes a character by overlaying the color on top of the base sprite color.  When using the Wizard, the color can be selected via a popup color picker.
+
+```
+addFeature Costume
+featProp character.Costume.color setColorTo 16711680
+```
+Where color is a decimal number corresponding to the hex RGB color.  e.g. `#FF0000` is `16711680`
+
+
 ## Set Size
 
 Sets absolute size of agent in pixels (world units). Sets the largest side of the sprite to the to retain the aspect ratio. By default, costumes will appear at full size. e.g. a png that is 900 x 400 will be huge when added.
