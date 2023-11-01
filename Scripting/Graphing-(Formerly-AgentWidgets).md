@@ -1,10 +1,5 @@
 See !92 !110 !113 !290
 
----
-
-**TABLE OF CONTENTS**
-
-[[_TOC_]]
 
 ---
 
@@ -57,7 +52,7 @@ As a convenience, you can bind text to an agent property:
 # BLUEPRINT Moth
 addFeature Graphing
 addProp energyLevel number 0
-featProp Graphing setTo energyLevel
+featProp Graphing textProp setTo energyLevel
 ```
 Now, whenever energyLevel changes, the text will automatically change, and there is no need to add an additional loop handler.
 
