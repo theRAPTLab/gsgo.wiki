@@ -58,6 +58,86 @@ Now, whenever energyLevel changes, the text will automatically change, and there
 
 ---
 
+# Text Styles
+
+
+This partially implements styling for character text.
+
+Due to the complexity of implementing selection menu options for wizards, it is not possible at this time to use a selection menu to select alignment and justification values.  Instead, you'll have to use a bitwise flags to combine settings.
+
+The Graphing feature now has three feature properties:
+* `textAlign`
+* `textJustfication`
+* `textColor`
+
+To set text alignment:
+```
+addFeature Graphing
+featProp character.Graphing.text setTo "Fish Under The Seam"
+featProp character.Graphing.textAlign setTo 18
+featProp character.Graphing.textJustification setTo 1
+featProp character.Graphing.textColor setToColor 16768256 
+```
+
+Notes
+* We use bitwise flags to set alignment and justification values to minimize the data footprint when sending visual data across the network.
+* The ability to select an alignment/justification value via `setToOption` will be added in the future once we add support for defining and using built-in gvars options for features.
+
+## `textAlign`
+
+Alignments are set via bitwise flags that you can combine to determine the position.  e.g. to set `TOP` use `1`; e.g. to use `TOP + CENTER` add `CENTER: 16` to `TOP: 1` or `17`.  Use the table below for convenience.
+
+```
+featProp character.Graphing.textAlign setTo 18
+```
+
+
+Labels are set to appear just outside of the sprite bounding box so they don't cover the sprite.  The exception is the MIDDLE + CENTER value which will appear in the middle of the sprite.
+
+The default alignment is BOTTOM + CENTER.
+
+```
+TOP: 1         
+MIDDLE: 2   // vertical
+BOTTOM: 4
+LEFT: 8
+CENTER: 16  // horizontal
+RIGHT: 32
+```
+
+|                 | alignment values  |                  |
+| --------------- | ----------------- | ---------------- |
+| TOP LEFT: 9     | TOP CENTER: 17    | TOP RIGHT: 33    |
+| MIDDLE LEFT: 10 | MIDDLE CENTER: 18 | MIDDLE RIGHT: 34 |
+| BOTTOM LEFT: 12 | BOTTOM CENTER: 20 | BOTTOM RIGHT: 36 |
+
+## `textJustify`
+
+Justification only works for multiline text.  
+
+```
+featProp character.Graphing.textJustification setTo 1
+```
+
+The default justification is CENTER.
+```
+LEFT: 1
+CENTER: 2
+RIGHT: 4
+```
+
+## `textColor`
+
+Use the `setToColor` method to enable the color picker.
+Previously we applied a slightly transparent alpha to the text to soften the text, but the color picker does not allow alphas.
+
+```
+featProp character.Graphing.textColor setToColor 16768256 
+```
+
+
+---
+
 # Meters
 
 ## `meter` property -- number between 0 and 1
@@ -241,3 +321,4 @@ where `<string>` is your message.
 
 #### Example
 `featCall AgentWidgets showMessage 'Hello World'`Graphing
+
