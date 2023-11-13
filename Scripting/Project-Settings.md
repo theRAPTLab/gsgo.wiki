@@ -66,3 +66,15 @@ bounds: {
   bounce: true
 }
 ```
+
+# Default Character
+
+By default (if "default character" project setting is not set), new inputs (from Pozyx, PTrack, or FakeTrack) entities will try to create a new character type in this order:
+a. select a random pozyx-controllable character (has `# TAG isPozyxControllable true`), or
+b. select the first non-global character type as the starting character type, regardless of whether it is pozyx-controllable. This way a character is always selected even though the "CHARACTER CONTROLLERS" display will show a blank character type.
+
+You can override that by setting the "default character" in Project Settings.  Any new entity will use the default character type.
+
+![](https://user-images.githubusercontent.com/1403057/282259563-0d6c410e-b767-47b8-9fac-db9fd8ca5b29.png)
+
+This does not apply to CharControl inputs, since they explicitly define a character type.
