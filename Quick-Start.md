@@ -19,6 +19,15 @@ Next you'll manually check the environment
 ```
 node -v; arch; echo $0; git branch --show-current; nvm which
 ```
+(NOTE that if `nvm which` points to a version of node that is not currently installed on your machine, you'll have to install that version.  e.g. if `nvm which` says
+   ```
+   Found '/Users/loh/dev/gsgo/.nvmrc' with version <v14.21.3>
+   N/A: version "v14.21.3" is not yet installed.
+   
+   You need to run "nvm install v14.21.3" to install it before using it.
+   ```
+you'll need to run `nvm install v14.21.3` to install that version of node.)
+
 Then you'll force the environment to be correct:
 ```
 arch -x86_64 $0
