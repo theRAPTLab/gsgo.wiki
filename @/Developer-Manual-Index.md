@@ -8,6 +8,7 @@
 [Installation Overview](Installation-Overview) -- READ THIS to get started!
 
 Shortcuts to the most common installation instructions:
+* [Quick Start Fresh Install](Quick-Start) -- Manual install on a new Mac for 2023.
 * [Install Development Tools](Developer/Install-Development-Tools)
 * [Tracking Index](Tracking-Index)
 * [Settings Overview](Developer/Settings-Overview)
