@@ -20,7 +20,7 @@ You may be asked to accept the xcode license agreement. Just type the command an
 
 1. enter `cd ~; mkdir dev` (creates a 'dev' directory in your user folder)
 2. enter `cd ~/dev`
-3. enter `git clone https://gitlab.com/stepsys/gem-step/gsgo`
+3. enter `git clone https://github.com/theRAPTLab/gsgo.git`
 4. enter `cd gsgo`
 
 ### 3. Install Node Version Manager
