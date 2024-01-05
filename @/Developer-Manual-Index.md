@@ -1,7 +1,7 @@
 #### BASICS
 
-* [Introduction: Repo Etiquette](Developer/Introduction) -- READ THIS FIRST!! Repo best practices.
-* [Reporting Bugs](Contributors/Reporting-Bugs)
+* [Introduction: Repo Etiquette](Introduction) -- READ THIS FIRST!! Repo best practices.
+* [Reporting Bugs](Reporting-Bugs)
 
 #### INSTALLATION
 
@@ -9,38 +9,38 @@
 
 Shortcuts to the most common installation instructions:
 * [Quick Start Fresh Install](Quick-Start) -- Manual install on a new Mac for 2023.
-* [Install Development Tools](Developer/Install-Development-Tools)
+* [Install Development Tools](Install-Development-Tools)
 * [Tracking Index](Tracking-Index)
-* [Settings Overview](Developer/Settings-Overview)
-* [Daily Operations Overview ](Developer/Daily)
+* [Settings Overview](Settings-Overview)
+* [Daily Operations Overview ](Daily)
 
 #### RESEARCHERS
 
-* [Help Authoring](Developer/Help-Authoring)
-* [Research Logging](Developer/Research-Logging)
+* [Help Authoring](Help-Authoring)
+* [Research Logging](Research-Logging)
 
 
 #### SYSTEM
 
 NOTE: For historical reasons, "**model**" and "**project**" are essentially synonymous.
 
-* [System Requirements](Developer/System-Requirements)
+* [System Requirements](System-Requirements)
 * [Assets System](Assets)
-* [ScriptEngine Concepts](Script%20Engine/Engine-Concepts)
-* [Compiler Overview](Script%20Engine/Compiler-Overview)
-* [Compiler Keyword Cookbook](Scripting/Keyword-Cookbook)
-* [Ben's Compiler Notes to Self](Script%20Engine/Bens-Compiler-Notes)
-* [Feature Development](Script-Engine/Feature-Development)
-* [Display Systems](Developer/Display-Systems)
+* [ScriptEngine Concepts](Engine-Concepts)
+* [Compiler Overview](Compiler-Overview)
+* [Compiler Keyword Cookbook](Keyword-Cookbook)
+* [Ben's Compiler Notes to Self](Bens-Compiler-Notes)
+* [Feature Development](Feature-Development)
+* [Display Systems](Display-Systems)
 
 
 #### DEBUGGING NOTES
 
-* [Debugging Memory, Display Issues](Developer/@Memory-and-Display-Debugging)
+* [Debugging Memory, Display Issues](@Memory-and-Display-Debugging)
 
 #### TECHNICAL RESOURCES
 
-* [NPM Scripts](Deployment/npm-scripts)
-* Setting up a [Digital Ocean Server](Deployment/unsupported:-Digital-Ocean-Setup)
-* Setting up a [Linode Server](Deployment/unsupported:-Linode-Setup)
-* [Tagging Versions](Deployment/tagging)
+* [NPM Scripts](npm-scripts)
+* Setting up a [Digital Ocean Server](unsupported:-Digital-Ocean-Setup)
+* Setting up a [Linode Server](unsupported:-Linode-Setup)
+* [Tagging Versions](tagging)

@@ -27,7 +27,7 @@ Note: Try clicking **View All Pages** on the right sidebar if you can't find som
 1. [Quick Start Fresh Install](Quick-Start) -- Manual install on a new Mac for 2023.
 2. [Installation Overview](Installation-Overview) -- Updated detailed installation guide for 2022.
 ~1. [README](../blob/dev/README.md) -- The README file covers first time [installation](../blob/dev/docs/20-tooling/20-dev-install.md) and [daily running](../blob/dev/docs/20-tooling/20-dev-running.md).~
-3. [Contributor Introduction](CIntroduction) -- If you are planning on contributing code, please review this introduction.
+3. [Contributor Introduction](Introduction) -- If you are planning on contributing code, please review this introduction.
 4. [Report Bugs](Reporting-Bugs)
 
 ---
