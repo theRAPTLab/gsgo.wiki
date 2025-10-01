@@ -1,6 +1,6 @@
 # PTrack
 
-* [PTrack Setup)(PTrack-Setup) Oct 27, 2021
+* [PTrack Setup](PTrack-Setup) Oct 27, 2021
 * [Ben's PTrack Setup Notes](BenPTrack) Oct 21, 2021
 
 
